@@ -1,0 +1,3849 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="316.8pt" viewBox="0 0 720 316.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-03T07:43:42.670880</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>patentpipe</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 316.8 
+L 720 316.8 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 70.56 257.76 
+L 555.12 257.76 
+L 555.12 63.36 
+L 70.56 63.36 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 181.527939 257.76 
+L 403.463817 257.76 
+L 403.463817 63.36 
+L 181.527939 63.36 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #eef0f3; opacity: 0.55"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <!-- 0 -->
+      <g style="fill: #626b78" transform="translate(66.950742 271.118887) scale(0.095 -0.095)">
+       <defs>
+        <path id="BIZ-UDPGothic-4fa" d="M 2438 5125 
+Q 3341 5125 3856 4366 
+Q 4341 3653 4341 2434 
+Q 4341 1309 3931 609 
+Q 3416 -275 2431 -275 
+Q 1506 -275 991 519 
+Q 525 1234 525 2434 
+Q 525 3691 1041 4413 
+Q 1553 5125 2438 5125 
+z
+M 2428 4625 
+Q 1813 4625 1472 3978 
+Q 1166 3400 1166 2428 
+Q 1166 1531 1428 969 
+Q 1772 238 2434 238 
+Q 3038 238 3378 859 
+Q 3700 1441 3700 2425 
+Q 3700 3463 3353 4050 
+Q 3016 4625 2428 4625 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDPGothic-4fa"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <!-- 300 -->
+      <g style="fill: #626b78" transform="translate(170.700165 271.118887) scale(0.095 -0.095)">
+       <defs>
+        <path id="BIZ-UDPGothic-4fd" d="M 1553 2816 
+L 1956 2816 
+Q 2553 2816 2916 3006 
+Q 2997 3050 3069 3109 
+Q 3384 3375 3384 3769 
+Q 3384 4181 3053 4416 
+Q 2750 4625 2275 4625 
+Q 1563 4625 966 4063 
+L 600 4453 
+Q 850 4697 1169 4853 
+Q 1706 5119 2303 5119 
+Q 2916 5119 3363 4872 
+Q 4019 4509 4019 3819 
+Q 4019 3294 3634 2941 
+Q 3338 2663 2778 2591 
+L 2778 2566 
+Q 3441 2497 3806 2175 
+Q 4203 1822 4203 1231 
+Q 4203 488 3616 84 
+Q 3109 -263 2284 -263 
+Q 1141 -263 428 469 
+L 800 863 
+Q 1003 650 1253 516 
+Q 1738 250 2284 250 
+Q 2900 250 3250 531 
+Q 3563 784 3563 1241 
+Q 3563 2328 1944 2328 
+L 1553 2328 
+L 1553 2816 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDPGothic-4fd"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(75.984375 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(151.96875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <!-- 600 -->
+      <g style="fill: #626b78" transform="translate(281.668104 271.118887) scale(0.095 -0.095)">
+       <defs>
+        <path id="BIZ-UDPGothic-500" d="M 1222 2394 
+Q 1472 2816 1922 3013 
+Q 2253 3156 2597 3156 
+Q 3231 3156 3731 2716 
+Q 4256 2250 4256 1522 
+Q 4256 803 3803 281 
+Q 3325 -263 2522 -263 
+Q 1594 -263 1075 428 
+Q 822 763 713 1113 
+Q 588 1516 588 2059 
+Q 588 2556 794 3084 
+Q 1406 4666 3250 5241 
+L 3481 4794 
+Q 2384 4391 1866 3794 
+Q 1300 3141 1197 2394 
+L 1222 2394 
+z
+M 2484 2675 
+Q 1981 2675 1603 2278 
+Q 1284 1941 1284 1519 
+Q 1284 1131 1519 784 
+Q 1884 244 2494 244 
+Q 3022 244 3344 613 
+Q 3653 966 3653 1481 
+Q 3653 2044 3331 2350 
+Q 2991 2675 2484 2675 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDPGothic-500"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(75.984375 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(151.96875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <!-- 900 -->
+      <g style="fill: #626b78" transform="translate(392.636043 271.118887) scale(0.095 -0.095)">
+       <defs>
+        <path id="BIZ-UDPGothic-503" d="M 3609 2425 
+Q 3466 2138 3231 1944 
+Q 2794 1581 2222 1581 
+Q 1566 1581 1084 2009 
+Q 556 2472 556 3272 
+Q 556 4066 1103 4619 
+Q 1606 5125 2356 5125 
+Q 3241 5125 3741 4459 
+Q 4216 3831 4216 2769 
+Q 4216 1247 3441 484 
+Q 2775 -172 1369 -341 
+L 1106 153 
+Q 2366 231 2969 803 
+Q 3547 1350 3634 2425 
+L 3609 2425 
+z
+M 2350 4625 
+Q 1881 4625 1566 4313 
+Q 1166 3919 1166 3313 
+Q 1166 2756 1466 2434 
+Q 1800 2075 2300 2075 
+Q 2766 2075 3119 2409 
+Q 3525 2791 3525 3306 
+Q 3525 3975 3072 4372 
+Q 2784 4625 2350 4625 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDPGothic-503"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(75.984375 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(151.96875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <!-- 1,200日〜 -->
+      <g style="fill: #626b78" transform="translate(489.639724 271.118887) scale(0.095 -0.095)">
+       <defs>
+        <path id="BIZ-UDPGothic-4fb" d="M 1959 -159 
+L 1959 4469 
+Q 1438 4253 706 4091 
+L 578 4550 
+Q 1609 4806 2119 5119 
+L 2534 5119 
+L 2534 -159 
+L 1959 -159 
+z
+" transform="scale(0.015625)"/>
+        <path id="BIZ-UDPGothic-4f6" d="M 450 1019 
+L 1344 1019 
+L 1344 519 
+Q 1344 -263 800 -759 
+L 372 -759 
+Q 784 -353 859 134 
+L 450 134 
+L 450 1019 
+z
+" transform="scale(0.015625)"/>
+        <path id="BIZ-UDPGothic-4fc" d="M 622 -159 
+L 622 359 
+Q 916 1394 2222 2278 
+L 2400 2400 
+Q 2978 2791 3172 2984 
+Q 3522 3328 3522 3734 
+Q 3522 4116 3234 4356 
+Q 2928 4616 2431 4616 
+Q 1666 4616 1075 3944 
+L 672 4294 
+Q 1334 5122 2434 5122 
+Q 3044 5122 3484 4863 
+Q 4163 4466 4163 3709 
+Q 4163 3172 3734 2753 
+Q 3528 2553 2897 2116 
+L 2791 2041 
+L 2569 1888 
+Q 1388 1078 1231 384 
+L 4231 384 
+L 4231 -159 
+L 622 -159 
+z
+" transform="scale(0.015625)"/>
+        <path id="BIZ-UDPGothic-1098" d="M 5528 5106 
+L 5528 -481 
+L 4997 -481 
+L 4997 25 
+L 1388 25 
+L 1388 -475 
+L 856 -475 
+L 856 5106 
+L 5528 5106 
+z
+M 1388 4653 
+L 1388 2847 
+L 4997 2847 
+L 4997 4653 
+L 1388 4653 
+z
+M 1388 2413 
+L 1388 494 
+L 4997 494 
+L 4997 2413 
+L 1388 2413 
+z
+" transform="scale(0.015625)"/>
+        <path id="BIZ-UDPGothic-81" d="M 744 2541 
+Q 1384 3078 2084 3078 
+Q 2406 3078 2825 2884 
+Q 3066 2772 3494 2506 
+Q 3972 2213 4334 2213 
+Q 4991 2213 5659 2847 
+L 5659 2322 
+Q 5016 1784 4319 1784 
+Q 3828 1784 3003 2297 
+Q 2434 2650 2072 2650 
+Q 1413 2650 744 2016 
+L 744 2541 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDPGothic-4fb"/>
+       <use xlink:href="#BIZ-UDPGothic-4f6" transform="translate(62.984375 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(93.984375 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(169.96875 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(245.953125 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(321.9375 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-81" transform="translate(421.9375 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 70.56 257.76 
+L 555.12 257.76 
+" clip-path="url(#pc3b0f63949)" style="fill: none; stroke: #e8e8ea; stroke-width: 0.7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_7"/>
+     <g id="text_6">
+      <!-- 0 -->
+      <g style="fill: #626b78" transform="translate(58.341484 261.939443) scale(0.095 -0.095)">
+       <use xlink:href="#BIZ-UDPGothic-4fa"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 70.56 206.602105 
+L 555.12 206.602105 
+" clip-path="url(#pc3b0f63949)" style="fill: none; stroke: #e8e8ea; stroke-width: 0.7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_7">
+      <!-- 20 -->
+      <g style="fill: #626b78" transform="translate(51.122969 210.781549) scale(0.095 -0.095)">
+       <use xlink:href="#BIZ-UDPGothic-4fc"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(75.984375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 70.56 155.444211 
+L 555.12 155.444211 
+" clip-path="url(#pc3b0f63949)" style="fill: none; stroke: #e8e8ea; stroke-width: 0.7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_8">
+      <!-- 40 -->
+      <g style="fill: #626b78" transform="translate(51.122969 159.623654) scale(0.095 -0.095)">
+       <defs>
+        <path id="BIZ-UDPGothic-4fe" d="M 2741 5056 
+L 3444 5056 
+L 3444 1594 
+L 4434 1594 
+L 4434 1100 
+L 3444 1100 
+L 3444 -159 
+L 2881 -159 
+L 2881 1100 
+L 244 1100 
+L 244 1588 
+L 2741 5056 
+z
+M 2881 1594 
+L 2881 3438 
+Q 2881 3969 2913 4544 
+L 2888 4544 
+Q 2613 4000 2419 3731 
+L 897 1594 
+L 2881 1594 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDPGothic-4fe"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(75.984375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 70.56 104.286316 
+L 555.12 104.286316 
+" clip-path="url(#pc3b0f63949)" style="fill: none; stroke: #e8e8ea; stroke-width: 0.7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <!-- 60% -->
+      <g style="fill: #626b78" transform="translate(41.622969 108.465759) scale(0.095 -0.095)">
+       <defs>
+        <path id="BIZ-UDPGothic-4ee" d="M 4850 5025 
+L 5338 5025 
+L 1547 -159 
+L 1063 -159 
+L 4850 5025 
+z
+M 1609 5147 
+Q 2081 5147 2409 4809 
+Q 2784 4419 2784 3788 
+Q 2784 3356 2594 3013 
+Q 2259 2419 1600 2419 
+Q 1081 2419 744 2828 
+Q 428 3216 428 3791 
+Q 428 4456 841 4844 
+Q 1163 5147 1609 5147 
+z
+M 1603 4713 
+Q 1306 4713 1122 4466 
+Q 934 4213 934 3788 
+Q 934 3494 1028 3278 
+Q 1203 2866 1609 2866 
+Q 1900 2866 2081 3097 
+Q 2278 3350 2278 3784 
+Q 2278 4184 2116 4431 
+Q 1931 4713 1603 4713 
+z
+M 4800 2444 
+Q 5269 2444 5597 2106 
+Q 5972 1719 5972 1088 
+Q 5972 653 5781 313 
+Q 5447 -281 4791 -281 
+Q 4269 -281 3931 128 
+Q 3616 516 3616 1091 
+Q 3616 1753 4028 2141 
+Q 4350 2444 4800 2444 
+z
+M 4791 2009 
+Q 4494 2009 4309 1763 
+Q 4122 1509 4122 1088 
+Q 4122 794 4216 578 
+Q 4391 166 4797 166 
+Q 5088 166 5269 397 
+Q 5466 647 5466 1081 
+Q 5466 1481 5303 1728 
+Q 5119 2009 4791 2009 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BIZ-UDPGothic-500"/>
+       <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(75.984375 0)"/>
+       <use xlink:href="#BIZ-UDPGothic-4ee" transform="translate(151.96875 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_4">
+    <path d="M 71.299786 257.76 
+L 106.809527 257.76 
+L 106.809527 226.434244 
+L 71.299786 226.434244 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 108.289099 257.76 
+L 143.79884 257.76 
+L 143.79884 254.482493 
+L 108.289099 254.482493 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 145.278412 257.76 
+L 180.788153 257.76 
+L 180.788153 253.826588 
+L 145.278412 253.826588 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 182.267725 257.76 
+L 217.777466 257.76 
+L 217.777466 251.418573 
+L 182.267725 251.418573 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 219.257038 257.76 
+L 254.766779 257.76 
+L 254.766779 252.344789 
+L 219.257038 252.344789 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 256.246351 257.76 
+L 291.756092 257.76 
+L 291.756092 248.135021 
+L 256.246351 248.135021 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 293.235664 257.76 
+L 328.745405 257.76 
+L 328.745405 247.297708 
+L 293.235664 247.297708 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 330.224977 257.76 
+L 365.734718 257.76 
+L 365.734718 242.841014 
+L 330.224977 242.841014 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 367.21429 257.76 
+L 402.724031 257.76 
+L 402.724031 240.557438 
+L 367.21429 240.557438 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 404.203603 257.76 
+L 439.713344 257.76 
+L 439.713344 225.125305 
+L 404.203603 225.125305 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 441.192916 257.76 
+L 476.702656 257.76 
+L 476.702656 153.539828 
+L 441.192916 153.539828 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 478.182229 257.76 
+L 513.691969 257.76 
+L 513.691969 256.881105 
+L 478.182229 256.881105 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 515.171542 257.76 
+L 550.681282 257.76 
+L 550.681282 242.206847 
+L 515.171542 242.206847 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #7d8894"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 70.56 257.76 
+L 555.12 257.76 
+" style="fill: none; stroke: #8a94a0; stroke-width: 1.4; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 79.067542 257.76 
+L 99.041771 257.76 
+L 99.041771 217.991079 
+L 79.067542 217.991079 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 116.056855 257.76 
+L 136.031084 257.76 
+L 136.031084 252.871462 
+L 116.056855 252.871462 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 153.046168 257.76 
+L 173.020397 257.76 
+L 173.020397 254.060565 
+L 153.046168 254.060565 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 190.035481 257.76 
+L 210.00971 257.76 
+L 210.00971 255.381792 
+L 190.035481 255.381792 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 227.024794 257.76 
+L 246.999023 257.76 
+L 246.999023 253.664197 
+L 227.024794 253.664197 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 264.014107 257.76 
+L 283.988336 257.76 
+L 283.988336 253.532075 
+L 264.014107 253.532075 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 301.00342 257.76 
+L 320.977649 257.76 
+L 320.977649 252.739339 
+L 301.00342 252.739339 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 337.992733 257.76 
+L 357.966962 257.76 
+L 357.966962 252.342971 
+L 337.992733 252.342971 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 374.982046 257.76 
+L 394.956275 257.76 
+L 394.956275 255.117547 
+L 374.982046 255.117547 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 411.971359 257.76 
+L 431.945588 257.76 
+L 431.945588 252.607216 
+L 411.971359 252.607216 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 448.960672 257.76 
+L 468.934901 257.76 
+L 468.934901 90.096342 
+L 448.960672 90.096342 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 485.949985 257.76 
+L 505.924214 257.76 
+L 505.924214 257.363632 
+L 485.949985 257.363632 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 522.939298 257.76 
+L 542.913527 257.76 
+L 542.913527 247.32231 
+L 522.939298 247.32231 
+z
+" clip-path="url(#pc3b0f63949)" style="fill: #e12025"/>
+   </g>
+   <g id="text_10">
+    <!-- 出願から3年の期限＝1,095日  -->
+    <g style="fill: #333333" transform="translate(344.997006 75.115787) scale(0.09 -0.09)">
+     <defs>
+      <path id="BIZ-UDPGothic-d1e" d="M 3425 3244 
+L 5159 3244 
+L 5159 4888 
+L 5666 4888 
+L 5666 2791 
+L 3425 2791 
+L 3425 269 
+L 5369 269 
+L 5369 1856 
+L 5875 1856 
+L 5875 -606 
+L 5369 -606 
+L 5369 -191 
+L 1025 -191 
+L 1025 -606 
+L 513 -606 
+L 513 1856 
+L 1025 1856 
+L 1025 269 
+L 2925 269 
+L 2925 2791 
+L 719 2791 
+L 719 4888 
+L 1225 4888 
+L 1225 3244 
+L 2925 3244 
+L 2925 5472 
+L 3425 5472 
+L 3425 3244 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-9ea" d="M 2241 4050 
+L 3213 4050 
+L 3213 1656 
+L 2444 1656 
+L 2444 -219 
+Q 2444 -403 2369 -494 
+Q 2272 -609 1997 -609 
+Q 1766 -609 1531 -572 
+L 1459 -141 
+Q 1700 -175 1894 -175 
+Q 1988 -175 2006 -122 
+Q 2016 -88 2016 -22 
+L 2016 1656 
+L 1166 1656 
+L 1166 4050 
+L 1838 4050 
+Q 1928 4384 1994 4756 
+L 850 4756 
+L 850 2725 
+Q 850 1219 788 688 
+Q 713 34 453 -506 
+L 91 -169 
+Q 300 291 356 850 
+Q 403 1281 403 2828 
+L 403 5166 
+L 3263 5166 
+L 3263 4756 
+L 2438 4756 
+Q 2363 4388 2241 4050 
+z
+M 2791 3666 
+L 1588 3666 
+L 1588 3059 
+L 2791 3059 
+L 2791 3666 
+z
+M 1588 2681 
+L 1588 2047 
+L 2791 2047 
+L 2791 2681 
+L 1588 2681 
+z
+M 4794 4097 
+L 5928 4097 
+L 5928 697 
+L 3663 697 
+L 3663 4097 
+L 4378 4097 
+Q 4459 4400 4516 4744 
+L 3450 4744 
+L 3450 5166 
+L 6222 5166 
+L 6222 4744 
+L 4981 4744 
+L 4969 4694 
+Q 4894 4388 4794 4097 
+z
+M 5475 3700 
+L 4116 3700 
+L 4116 3091 
+L 5475 3091 
+L 5475 3700 
+z
+M 4116 2713 
+L 4116 2119 
+L 5475 2119 
+L 5475 2713 
+L 4116 2713 
+z
+M 4116 1747 
+L 4116 1088 
+L 5475 1088 
+L 5475 1747 
+L 4116 1747 
+z
+M 813 84 
+Q 1159 603 1300 1409 
+L 1697 1319 
+Q 1534 425 1178 -184 
+L 813 84 
+z
+M 3100 197 
+Q 2938 744 2638 1319 
+L 2978 1478 
+Q 3231 1059 3475 409 
+L 3100 197 
+z
+M 5875 -609 
+Q 5463 -28 5006 397 
+L 5344 659 
+Q 5816 272 6253 -288 
+L 5875 -609 
+z
+M 3125 -294 
+Q 3741 75 4141 647 
+L 4525 397 
+Q 4088 -216 3463 -634 
+L 3125 -294 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-58a" d="M 456 4006 
+L 1831 4006 
+Q 1956 4650 2056 5275 
+L 2559 5191 
+Q 2469 4641 2338 4006 
+L 2894 4006 
+Q 3694 4006 3984 3619 
+Q 4194 3344 4194 2738 
+Q 4194 1772 3991 916 
+Q 3866 384 3688 128 
+Q 3466 -191 3075 -191 
+Q 2594 -191 2034 122 
+L 2100 603 
+Q 2641 316 3013 316 
+Q 3188 316 3288 494 
+Q 3394 681 3481 1025 
+Q 3694 1834 3694 2759 
+Q 3694 3294 3438 3444 
+Q 3259 3547 2875 3547 
+L 2234 3547 
+Q 2044 2719 1922 2309 
+Q 1494 900 838 -203 
+L 384 47 
+Q 1297 1559 1734 3547 
+L 456 3547 
+L 456 4006 
+z
+M 5538 1650 
+Q 5084 3222 4306 4422 
+L 4738 4647 
+Q 5575 3334 6022 1863 
+L 5538 1650 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-5c8" d="M 4078 4128 
+Q 3006 4613 1641 4872 
+L 1838 5281 
+Q 3206 5025 4288 4569 
+L 4078 4128 
+z
+M 769 1759 
+Q 859 3116 1116 4184 
+L 1600 4084 
+Q 1384 3147 1300 2194 
+Q 1834 2631 2475 2838 
+Q 2956 2994 3409 2994 
+Q 4131 2994 4581 2713 
+Q 5159 2347 5159 1581 
+Q 5159 478 4034 47 
+Q 3309 -231 2063 -275 
+L 1888 197 
+Q 3066 200 3747 453 
+Q 4219 628 4419 919 
+Q 4603 1184 4603 1588 
+Q 4603 2147 4169 2397 
+Q 3859 2572 3384 2572 
+Q 2653 2572 1884 2113 
+Q 1484 1875 1191 1550 
+L 769 1759 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-10a9" d="M 3794 4322 
+L 3794 3163 
+L 5566 3163 
+L 5566 2728 
+L 3794 2728 
+L 3794 1459 
+L 6238 1459 
+L 6238 1019 
+L 3794 1019 
+L 3794 -606 
+L 3281 -606 
+L 3281 1019 
+L 159 1019 
+L 159 1459 
+L 1178 1459 
+L 1178 3163 
+L 3281 3163 
+L 3281 4322 
+L 1534 4322 
+Q 1216 3828 825 3419 
+L 478 3778 
+Q 1219 4506 1575 5500 
+L 2072 5372 
+Q 1925 5006 1794 4763 
+L 5884 4763 
+L 5884 4322 
+L 3794 4322 
+z
+M 3281 1459 
+L 3281 2728 
+L 1678 2728 
+L 1678 1459 
+L 3281 1459 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-5ad" d="M 3566 281 
+Q 4313 472 4781 872 
+Q 5409 1406 5409 2438 
+Q 5409 3116 5084 3631 
+Q 4641 4344 3622 4494 
+Q 3406 2434 2750 1163 
+Q 2472 622 2206 384 
+Q 1922 131 1613 131 
+Q 1197 131 863 538 
+Q 681 753 566 1081 
+Q 403 1531 403 2053 
+Q 403 2950 906 3684 
+Q 1403 4416 2184 4725 
+Q 2716 4934 3328 4934 
+Q 4278 4934 4963 4459 
+Q 5556 4044 5803 3353 
+Q 5953 2934 5953 2453 
+Q 5953 409 3834 -159 
+L 3566 281 
+z
+M 3150 4506 
+Q 2422 4463 1909 4072 
+Q 1131 3481 963 2544 
+Q 919 2303 919 2069 
+Q 919 1331 1241 916 
+Q 1428 675 1628 675 
+Q 1856 675 2084 1016 
+Q 2456 1575 2753 2525 
+Q 3003 3325 3150 4506 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-9fc" d="M 819 4609 
+L 819 5472 
+L 1288 5472 
+L 1288 4609 
+L 2450 4609 
+L 2450 5472 
+L 2909 5472 
+L 2909 4609 
+L 3344 4609 
+L 3344 4194 
+L 2909 4194 
+L 2909 1484 
+L 3416 1484 
+L 3416 1056 
+L 159 1056 
+L 159 1484 
+L 819 1484 
+L 819 4194 
+L 275 4194 
+L 275 4609 
+L 819 4609 
+z
+M 2450 4194 
+L 1288 4194 
+L 1288 3553 
+L 2450 3553 
+L 2450 4194 
+z
+M 2450 3175 
+L 1288 3175 
+L 1288 2534 
+L 2450 2534 
+L 2450 3175 
+z
+M 2450 2169 
+L 1288 2169 
+L 1288 1484 
+L 2450 1484 
+L 2450 2169 
+z
+M 5938 5203 
+L 5938 -38 
+Q 5938 -303 5813 -425 
+Q 5691 -544 5378 -544 
+Q 4966 -544 4631 -506 
+L 4544 -19 
+Q 4959 -72 5244 -72 
+Q 5397 -72 5434 -13 
+Q 5463 31 5463 147 
+L 5463 1691 
+L 4103 1691 
+Q 4072 938 3975 509 
+Q 3838 -97 3456 -622 
+L 3041 -250 
+Q 3459 263 3569 1028 
+Q 3628 1447 3628 2156 
+L 3628 5203 
+L 5938 5203 
+z
+M 5463 4763 
+L 4109 4763 
+L 4109 3669 
+L 5463 3669 
+L 5463 4763 
+z
+M 5463 3247 
+L 4109 3247 
+L 4109 2169 
+L 4109 2138 
+L 4109 2113 
+L 5463 2113 
+L 5463 3247 
+z
+M 191 -263 
+Q 728 194 1081 878 
+L 1516 659 
+Q 1122 -128 569 -609 
+L 191 -263 
+z
+M 2725 -191 
+Q 2459 309 2131 684 
+L 2497 947 
+Q 2813 631 3116 116 
+L 2725 -191 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-b3a" d="M 4525 2369 
+Q 4656 1772 4866 1359 
+Q 5394 1838 5800 2356 
+L 6175 2009 
+Q 5688 1481 5113 1038 
+L 5072 1006 
+Q 5475 388 6278 -75 
+L 5972 -525 
+Q 4856 159 4369 1356 
+Q 4172 1838 4072 2369 
+L 3272 2369 
+L 3272 100 
+Q 3916 272 4603 550 
+L 4675 128 
+Q 3666 -325 2509 -594 
+L 2322 -134 
+Q 2594 -78 2797 -25 
+L 2797 5216 
+L 5722 5216 
+L 5722 2369 
+L 4525 2369 
+z
+M 5263 4800 
+L 3272 4800 
+L 3272 4000 
+L 5263 4000 
+L 5263 4800 
+z
+M 5263 3597 
+L 3272 3597 
+L 3272 2759 
+L 5263 2759 
+L 5263 3597 
+z
+M 1759 3213 
+Q 2422 2450 2422 1463 
+Q 2422 1128 2313 966 
+Q 2153 731 1753 731 
+Q 1541 731 1247 769 
+L 1141 1250 
+Q 1500 1197 1694 1197 
+Q 1884 1197 1922 1319 
+Q 1944 1388 1944 1538 
+Q 1944 2284 1469 2913 
+Q 1434 2959 1269 3144 
+L 1303 3219 
+Q 1650 3963 1863 4763 
+L 934 4763 
+L 934 -606 
+L 453 -606 
+L 453 5203 
+L 2175 5203 
+L 2425 4972 
+Q 2159 4034 1759 3213 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-a0" d="M 1088 3391 
+L 5313 3391 
+L 5313 2969 
+L 1088 2969 
+L 1088 3391 
+z
+M 1088 1894 
+L 5313 1894 
+L 5313 1472 
+L 1088 1472 
+L 1088 1894 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-4ff" d="M 1050 5025 
+L 3963 5025 
+L 3963 4513 
+L 1556 4513 
+L 1350 2706 
+L 1375 2706 
+Q 1859 3125 2563 3125 
+Q 3234 3125 3700 2738 
+Q 4250 2278 4250 1472 
+Q 4250 953 3991 544 
+Q 3684 53 3103 -147 
+Q 2781 -256 2394 -256 
+Q 1322 -256 659 353 
+L 978 756 
+Q 1238 525 1591 400 
+Q 1994 256 2394 256 
+Q 2950 256 3306 631 
+Q 3628 972 3628 1472 
+Q 3628 1975 3331 2291 
+Q 3003 2644 2428 2644 
+Q 2016 2644 1656 2444 
+Q 1416 2309 1281 2113 
+L 750 2191 
+L 1050 5025 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-4e8" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDPGothic-d1e"/>
+     <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-58a" transform="translate(200 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-5c8" transform="translate(299.03125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4fd" transform="translate(391.03125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-10a9" transform="translate(467.015625 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(567.015625 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-9fc" transform="translate(667.015625 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-b3a" transform="translate(767.015625 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-a0" transform="translate(867.015625 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4fb" transform="translate(967.015625 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4f6" transform="translate(1030 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(1061 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-503" transform="translate(1136.984375 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ff" transform="translate(1212.96875 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(1288.953125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(1388.953125 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- 300〜899日 -->
+    <g style="fill: #0a0a12" transform="translate(261.668284 122.325701) scale(0.094 -0.094)">
+     <defs>
+      <path id="BIZ-UDPGothic-502" d="M 1722 2484 
+Q 1291 2644 991 2931 
+Q 666 3247 666 3750 
+Q 666 4413 1250 4806 
+Q 1725 5125 2409 5125 
+Q 3041 5125 3497 4850 
+Q 4134 4469 4134 3806 
+Q 4134 3228 3691 2884 
+Q 3359 2625 2981 2534 
+L 2981 2516 
+Q 3566 2347 3878 2047 
+Q 4300 1647 4300 1138 
+Q 4300 497 3753 103 
+Q 3234 -269 2406 -269 
+Q 1613 -269 1113 50 
+Q 519 428 519 1122 
+Q 519 1647 931 2022 
+Q 1241 2306 1722 2456 
+L 1722 2484 
+z
+M 2413 2725 
+Q 2941 2859 3241 3122 
+Q 3547 3397 3547 3750 
+Q 3547 4141 3241 4406 
+Q 2919 4684 2413 4684 
+Q 2000 4684 1706 4500 
+Q 1281 4238 1281 3750 
+Q 1281 3369 1575 3119 
+Q 1775 2953 2094 2828 
+Q 2375 2716 2413 2725 
+z
+M 2363 2291 
+Q 1791 2131 1438 1813 
+Q 1141 1544 1141 1159 
+Q 1141 678 1563 422 
+Q 1897 219 2406 219 
+Q 2897 219 3231 428 
+Q 3666 700 3666 1181 
+Q 3666 1656 3116 1991 
+Q 2872 2138 2503 2253 
+Q 2372 2294 2363 2291 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDPGothic-4fd"/>
+     <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(75.984375 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(151.96875 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-81" transform="translate(227.953125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-502" transform="translate(327.953125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-503" transform="translate(403.9375 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-503" transform="translate(479.921875 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(555.90625 0)"/>
+    </g>
+    <!-- 任天堂 9.3% -->
+    <g style="fill: #0a0a12" transform="translate(263.52919 136.618841) scale(0.094 -0.094)">
+     <defs>
+      <path id="BIZ-UDPGothic-109e" d="M 1544 3884 
+L 1544 -609 
+L 1044 -609 
+L 1044 2909 
+Q 753 2416 384 1953 
+L 141 2431 
+Q 709 3169 1103 4078 
+Q 1369 4697 1613 5516 
+L 2100 5381 
+Q 1819 4481 1544 3884 
+z
+M 4263 4500 
+L 4263 2741 
+L 6241 2741 
+L 6241 2300 
+L 4263 2300 
+L 4263 134 
+L 5919 134 
+L 5919 -319 
+L 2156 -319 
+L 2156 134 
+L 3756 134 
+L 3756 2300 
+L 1822 2300 
+L 1822 2741 
+L 3756 2741 
+L 3756 4397 
+Q 3022 4263 2309 4181 
+L 2097 4591 
+Q 4059 4813 5394 5288 
+L 5728 4897 
+Q 5109 4688 4263 4500 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-ff5" d="M 3559 2631 
+Q 3872 1809 4463 1181 
+Q 5175 419 6200 -31 
+L 5875 -513 
+Q 3925 466 3253 2231 
+Q 2719 269 647 -569 
+L 313 -128 
+Q 1453 269 2159 1106 
+Q 2747 1806 2884 2631 
+L 594 2631 
+L 594 3091 
+L 2919 3091 
+L 2919 4616 
+L 306 4616 
+L 306 5069 
+L 6084 5069 
+L 6084 4616 
+L 3438 4616 
+L 3438 3091 
+L 5809 3091 
+L 5809 2631 
+L 3559 2631 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-104e" d="M 3431 1972 
+L 3431 1300 
+L 5497 1300 
+L 5497 884 
+L 3431 884 
+L 3431 63 
+L 6156 63 
+L 6156 -359 
+L 238 -359 
+L 238 63 
+L 2919 63 
+L 2919 884 
+L 891 884 
+L 891 1300 
+L 2919 1300 
+L 2919 1972 
+L 1288 1972 
+L 1288 3531 
+L 5088 3531 
+L 5088 1972 
+L 3431 1972 
+z
+M 1794 3153 
+L 1794 2350 
+L 4588 2350 
+L 4588 3153 
+L 1794 3153 
+z
+M 3413 4459 
+L 4141 4459 
+Q 4481 4978 4691 5406 
+L 5184 5234 
+Q 4900 4763 4659 4459 
+L 6009 4459 
+L 6009 3166 
+L 5509 3166 
+L 5509 4056 
+L 872 4056 
+L 872 3166 
+L 378 3166 
+L 378 4459 
+L 1669 4459 
+Q 1422 4866 1159 5191 
+L 1594 5381 
+Q 1931 4956 2172 4459 
+L 2931 4459 
+L 2931 5472 
+L 3413 5472 
+L 3413 4459 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-4f8" d="M 447 738 
+L 1344 738 
+L 1344 -159 
+L 447 -159 
+L 447 738 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDPGothic-109e"/>
+     <use xlink:href="#BIZ-UDPGothic-ff5" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-104e" transform="translate(200 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(300 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-503" transform="translate(333.34375 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4f8" transform="translate(409.328125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4fd" transform="translate(440.328125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ee" transform="translate(516.3125 0)"/>
+    </g>
+    <!-- 全出願 25.0% -->
+    <g style="fill: #0a0a12" transform="translate(259.957925 150.668169) scale(0.094 -0.094)">
+     <defs>
+      <path id="BIZ-UDPGothic-e7a" d="M 3431 2925 
+L 3431 1816 
+L 5531 1816 
+L 5531 1381 
+L 3431 1381 
+L 3431 106 
+L 6144 106 
+L 6144 -341 
+L 250 -341 
+L 250 106 
+L 2925 106 
+L 2925 1381 
+L 872 1381 
+L 872 1816 
+L 2925 1816 
+L 2925 2925 
+L 1484 2925 
+L 1484 3234 
+Q 1022 2909 447 2609 
+L 122 3022 
+Q 969 3413 1569 3906 
+Q 2319 4522 2875 5472 
+L 3419 5472 
+Q 4063 4641 4759 4094 
+Q 5394 3600 6284 3181 
+L 5984 2747 
+Q 5406 3044 4947 3356 
+L 4947 2925 
+L 3431 2925 
+z
+M 4931 3366 
+Q 3925 4059 3169 5038 
+Q 2603 4081 1663 3366 
+L 4931 3366 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDPGothic-e7a"/>
+     <use xlink:href="#BIZ-UDPGothic-d1e" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(200 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(300 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(333.34375 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ff" transform="translate(409.328125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4f8" transform="translate(485.3125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(516.3125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ee" transform="translate(592.296875 0)"/>
+    </g>
+   </g>
+   <g id="patch_31">
+    <path d="M 125.941214 184.300476 
+Q 108.266781 198.972789 90.592347 213.645102 
+" style="fill: none; stroke: #626b78; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <!-- すぐ請求 -->
+    <g style="fill: #0a0a12" transform="translate(114.947176 163.444424) scale(0.094 -0.094)">
+     <defs>
+      <path id="BIZ-UDPGothic-598" d="M 3453 5275 
+L 3959 5275 
+L 3959 4372 
+L 5797 4372 
+L 5797 3931 
+L 3959 3931 
+L 3959 2503 
+Q 4050 2219 4050 1897 
+Q 4050 828 3613 319 
+Q 3125 -253 2066 -488 
+L 1803 -91 
+Q 2650 75 3075 441 
+Q 3428 747 3538 1275 
+Q 3200 856 2709 856 
+Q 2200 856 1881 1175 
+Q 1553 1500 1553 2109 
+Q 1553 2491 1756 2828 
+Q 1838 2959 1950 3063 
+Q 2300 3384 2778 3384 
+Q 3153 3384 3453 3169 
+L 3453 3931 
+L 331 3931 
+L 331 4372 
+L 3453 4372 
+L 3453 5275 
+z
+M 3466 2144 
+L 3466 2247 
+Q 3466 2481 3344 2663 
+Q 3141 2963 2784 2963 
+Q 2572 2963 2391 2828 
+Q 2053 2578 2053 2113 
+Q 2053 1759 2213 1541 
+Q 2400 1278 2769 1278 
+Q 3150 1278 3350 1641 
+Q 3466 1856 3466 2144 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-58f" d="M 4541 -325 
+Q 3159 756 1000 2047 
+Q 603 2284 603 2516 
+Q 603 2722 816 2878 
+Q 875 2922 1169 3081 
+Q 2031 3544 3434 4484 
+Q 3975 4850 4419 5178 
+L 4719 4781 
+Q 2919 3491 1456 2706 
+Q 1238 2591 1238 2534 
+Q 1238 2459 1463 2338 
+Q 3238 1347 4841 141 
+L 4541 -325 
+z
+M 4463 2478 
+Q 4253 3000 3906 3500 
+L 4284 3653 
+Q 4647 3134 4847 2631 
+L 4463 2478 
+z
+M 5263 2816 
+Q 5022 3400 4706 3853 
+L 5078 3994 
+Q 5425 3525 5634 2988 
+L 5263 2816 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-e29" d="M 2269 1491 
+L 2269 -269 
+L 825 -269 
+L 825 -609 
+L 378 -609 
+L 378 1491 
+L 2269 1491 
+z
+M 825 1081 
+L 825 141 
+L 1816 141 
+L 1816 1081 
+L 825 1081 
+z
+M 4050 5013 
+L 4050 5472 
+L 4525 5472 
+L 4525 5013 
+L 6034 5013 
+L 6034 4641 
+L 4525 4641 
+L 4525 4250 
+L 5816 4250 
+L 5816 3884 
+L 4525 3884 
+L 4525 3475 
+L 6241 3475 
+L 6241 3084 
+L 2431 3084 
+L 2431 3475 
+L 4050 3475 
+L 4050 3884 
+L 2803 3884 
+L 2803 4250 
+L 4050 4250 
+L 4050 4641 
+L 2597 4641 
+L 2597 5013 
+L 4050 5013 
+z
+M 5728 2688 
+L 5728 -103 
+Q 5728 -328 5625 -447 
+Q 5509 -578 5219 -578 
+Q 4944 -578 4525 -544 
+L 4434 -103 
+Q 4822 -147 5091 -147 
+Q 5206 -147 5228 -88 
+Q 5241 -50 5241 31 
+L 5241 691 
+L 3359 691 
+L 3359 -609 
+L 2891 -609 
+L 2891 2688 
+L 5728 2688 
+z
+M 3359 2328 
+L 3359 1881 
+L 5241 1881 
+L 5241 2328 
+L 3359 2328 
+z
+M 3359 1522 
+L 3359 1050 
+L 5241 1050 
+L 5241 1522 
+L 3359 1522 
+z
+M 459 5209 
+L 2188 5209 
+L 2188 4806 
+L 459 4806 
+L 459 5209 
+z
+M 159 4288 
+L 2438 4288 
+L 2438 3866 
+L 159 3866 
+L 159 4288 
+z
+M 459 3347 
+L 2188 3347 
+L 2188 2944 
+L 459 2944 
+L 459 3347 
+z
+M 459 2431 
+L 2188 2431 
+L 2188 2034 
+L 459 2034 
+L 459 2431 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-a3f" d="M 3475 3716 
+Q 3484 3681 3500 3628 
+Q 3700 2941 4125 2278 
+Q 4719 2788 5288 3456 
+L 5697 3119 
+Q 5153 2528 4366 1938 
+Q 5034 1069 6206 422 
+L 5869 -6 
+Q 4181 1019 3475 2625 
+L 3475 -91 
+Q 3475 -406 3319 -509 
+Q 3225 -572 3063 -588 
+Q 2975 -597 2603 -597 
+Q 2247 -597 1969 -569 
+L 1850 -63 
+Q 2584 -134 2806 -134 
+Q 2931 -134 2959 -66 
+Q 2975 -19 2975 66 
+L 2975 3841 
+L 363 3841 
+L 363 4281 
+L 2975 4281 
+L 2975 5472 
+L 3475 5472 
+L 3475 4281 
+L 6081 4281 
+L 6081 3841 
+L 3475 3841 
+L 3475 3716 
+z
+M 1894 2081 
+Q 1444 2597 794 3084 
+L 1153 3425 
+Q 1744 2994 2278 2450 
+L 1894 2081 
+z
+M 275 500 
+Q 1463 1106 2559 2028 
+L 2747 1600 
+Q 1628 656 544 50 
+L 275 500 
+z
+M 5119 4359 
+Q 4738 4866 4331 5209 
+L 4716 5453 
+Q 5128 5106 5509 4634 
+L 5119 4359 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDPGothic-598"/>
+     <use xlink:href="#BIZ-UDPGothic-58f" transform="translate(95.015625 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-e29" transform="translate(190.03125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-a3f" transform="translate(290.03125 0)"/>
+    </g>
+    <!-- 任天堂 15.5% -->
+    <g style="fill: #0a0a12" transform="translate(114.947176 177.576736) scale(0.094 -0.094)">
+     <use xlink:href="#BIZ-UDPGothic-109e"/>
+     <use xlink:href="#BIZ-UDPGothic-ff5" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-104e" transform="translate(200 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(300 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4fb" transform="translate(333.34375 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ff" transform="translate(396.328125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4f8" transform="translate(472.3125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ff" transform="translate(503.3125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ee" transform="translate(579.296875 0)"/>
+    </g>
+   </g>
+   <g id="patch_32">
+    <path d="M 402.98681 94.639096 
+Q 424.431747 91.245009 445.876684 87.850921 
+" style="fill: none; stroke: #626b78; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <!-- 期限ぎりぎり -->
+    <g style="fill: #0a0a12" transform="translate(339.403973 96.943567) scale(0.094 -0.094)">
+     <defs>
+      <path id="BIZ-UDPGothic-58d" d="M 691 4494 
+L 2650 4494 
+Q 2509 4884 2406 5238 
+L 2903 5269 
+Q 2994 4947 3159 4494 
+L 4666 4494 
+L 4666 4059 
+L 3322 4059 
+Q 3522 3538 3781 3022 
+L 5766 3022 
+L 5766 2588 
+L 4013 2588 
+Q 4341 1991 4728 1475 
+L 4228 1306 
+Q 3806 1891 3456 2588 
+L 581 2588 
+L 581 3022 
+L 3238 3022 
+Q 3056 3409 2803 4059 
+L 691 4059 
+L 691 4494 
+z
+M 5100 4178 
+Q 4903 4675 4550 5216 
+L 4928 5363 
+Q 5291 4847 5484 4341 
+L 5100 4178 
+z
+M 4691 -219 
+Q 4141 -253 3656 -253 
+Q 2353 -253 1778 -28 
+Q 953 291 953 1025 
+Q 953 1428 1156 1663 
+L 1553 1441 
+Q 1459 1216 1459 1022 
+Q 1459 603 1981 403 
+Q 2459 216 3538 216 
+Q 4038 216 4644 269 
+L 4691 -219 
+z
+M 5900 4313 
+Q 5681 4863 5350 5350 
+L 5722 5491 
+Q 6069 5022 6278 4481 
+L 5900 4313 
+z
+" transform="scale(0.015625)"/>
+      <path id="BIZ-UDPGothic-5c9" d="M 2413 2591 
+Q 2122 2075 1822 1797 
+Q 1559 1556 1366 1556 
+Q 788 1556 788 3281 
+Q 788 4141 988 5141 
+L 1484 5069 
+Q 1294 4006 1294 3269 
+Q 1294 2169 1463 2169 
+Q 1519 2169 1653 2309 
+Q 1919 2591 2113 2988 
+L 2413 2591 
+z
+M 2150 84 
+Q 3097 347 3591 922 
+Q 4166 1591 4166 2922 
+Q 4166 3878 3969 5159 
+L 4488 5209 
+Q 4697 3956 4697 2897 
+Q 4697 1275 3938 519 
+Q 3403 -16 2425 -347 
+L 2150 84 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BIZ-UDPGothic-9fc"/>
+     <use xlink:href="#BIZ-UDPGothic-b3a" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-58d" transform="translate(200 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-5c9" transform="translate(300 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-58d" transform="translate(387.984375 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-5c9" transform="translate(487.984375 0)"/>
+    </g>
+    <!-- 任天堂 65.5% -->
+    <g style="fill: #0a0a12" transform="translate(333.936551 111.071473) scale(0.094 -0.094)">
+     <use xlink:href="#BIZ-UDPGothic-109e"/>
+     <use xlink:href="#BIZ-UDPGothic-ff5" transform="translate(100 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-104e" transform="translate(200 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(300 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-500" transform="translate(333.34375 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ff" transform="translate(409.328125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4f8" transform="translate(485.3125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ff" transform="translate(516.3125 0)"/>
+     <use xlink:href="#BIZ-UDPGothic-4ee" transform="translate(592.296875 0)"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 475.592977 257.76 
+L 475.592977 63.36 
+" clip-path="url(#pc3b0f63949)" style="fill: none; stroke: #626b78; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="patch_33">
+   <path d="M 579.6 72.846 
+L 589.32 72.846 
+L 589.32 66.726 
+L 579.6 66.726 
+z
+" style="fill: #e12025"/>
+  </g>
+  <g id="patch_34">
+   <path d="M 579.6 89.766 
+L 589.32 89.766 
+L 589.32 83.646 
+L 579.6 83.646 
+z
+" style="fill: #7d8894"/>
+  </g>
+  <g id="line2d_15">
+   <path d="M 70.56 41.76 
+L 695.52 41.76 
+" style="fill: none; stroke: #e8e8ea; stroke-width: 0.9"/>
+  </g>
+  <g id="text_14">
+   <!-- 出願から審査請求までの日数（100日刻み）。中央値は任天堂1,052日、全出願982日 -->
+   <g style="fill: #333333" transform="translate(70.56 30.398828) scale(0.1 -0.1)">
+    <defs>
+     <path id="BIZ-UDPGothic-dbd" d="M 1106 1519 
+Q 822 1394 391 1228 
+L 116 1613 
+Q 1519 2022 2425 2706 
+L 203 2706 
+L 203 3091 
+L 1659 3091 
+Q 1528 3353 1388 3553 
+L 1828 3666 
+Q 1997 3431 2153 3091 
+L 2956 3091 
+L 2956 3791 
+Q 2238 3731 1253 3713 
+L 1094 4081 
+Q 3319 4138 4916 4384 
+L 5209 4025 
+Q 4234 3894 3409 3825 
+L 3409 3091 
+L 4216 3091 
+Q 4434 3444 4569 3788 
+L 5044 3653 
+Q 4900 3356 4716 3091 
+L 6178 3091 
+L 6178 2706 
+L 3938 2706 
+Q 4819 2141 6288 1728 
+L 5991 1319 
+Q 5503 1497 5275 1591 
+L 5275 -606 
+L 4800 -606 
+L 4800 -281 
+L 1581 -281 
+L 1581 -606 
+L 1106 -606 
+L 1106 1519 
+z
+M 1756 1831 
+L 2956 1831 
+L 2956 2666 
+Q 2475 2209 1797 1853 
+Q 1775 1841 1756 1831 
+z
+M 4800 91 
+L 4800 634 
+L 3409 634 
+L 3409 91 
+L 4800 91 
+z
+M 4800 994 
+L 4800 1472 
+L 3409 1472 
+L 3409 994 
+L 4800 994 
+z
+M 4719 1831 
+Q 3938 2188 3409 2647 
+L 3409 1831 
+L 4719 1831 
+z
+M 1581 1472 
+L 1581 994 
+L 2950 994 
+L 2950 1472 
+L 1581 1472 
+z
+M 1581 634 
+L 1581 91 
+L 2950 91 
+L 2950 634 
+L 1581 634 
+z
+M 3419 4953 
+L 5991 4953 
+L 5991 3953 
+L 5497 3953 
+L 5497 4569 
+L 884 4569 
+L 884 3953 
+L 397 3953 
+L 397 4953 
+L 2931 4953 
+L 2931 5472 
+L 3419 5472 
+L 3419 4953 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-bee" d="M 3425 2853 
+L 5172 2853 
+L 5172 -6 
+L 6241 -6 
+L 6241 -422 
+L 159 -422 
+L 159 -6 
+L 1222 -6 
+L 1222 2794 
+Q 900 2622 519 2463 
+L 231 2834 
+Q 1622 3334 2550 4359 
+L 366 4359 
+L 366 4775 
+L 2931 4775 
+L 2931 5472 
+L 3425 5472 
+L 3425 4775 
+L 6044 4775 
+L 6044 4359 
+L 3844 4359 
+Q 4756 3522 6203 2994 
+L 5894 2597 
+Q 4281 3266 3425 4253 
+L 3425 2853 
+z
+M 2931 2853 
+L 2931 4247 
+Q 2328 3422 1375 2878 
+L 1331 2853 
+L 2931 2853 
+z
+M 1716 2481 
+L 1716 1900 
+L 4678 1900 
+L 4678 2481 
+L 1716 2481 
+z
+M 1716 1528 
+L 1716 953 
+L 4678 953 
+L 4678 1528 
+L 1716 1528 
+z
+M 1716 581 
+L 1716 -6 
+L 4678 -6 
+L 4678 581 
+L 1716 581 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-5bd" d="M 2944 5259 
+L 3444 5259 
+L 3444 4403 
+L 5422 4403 
+L 5422 3963 
+L 3444 3963 
+L 3444 3103 
+L 5313 3103 
+L 5313 2669 
+L 3444 2669 
+L 3444 1619 
+Q 4594 1231 5600 500 
+L 5325 63 
+Q 4519 691 3444 1166 
+L 3444 1075 
+Q 3444 303 2994 -13 
+Q 2672 -241 2066 -241 
+Q 1553 -241 1166 -47 
+Q 594 234 594 772 
+Q 594 1363 1194 1625 
+Q 1609 1806 2266 1806 
+Q 2578 1806 2944 1747 
+L 2944 2669 
+L 709 2669 
+L 709 3103 
+L 2944 3103 
+L 2944 3963 
+L 594 3963 
+L 594 4403 
+L 2944 4403 
+L 2944 5259 
+z
+M 2944 1313 
+Q 2550 1397 2175 1397 
+Q 1731 1397 1456 1266 
+Q 1113 1103 1113 781 
+Q 1113 506 1384 347 
+Q 1647 197 2066 197 
+Q 2588 197 2794 494 
+Q 2944 709 2944 1100 
+L 2944 1313 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-5a6" d="M 372 4594 
+Q 3056 4628 5606 4744 
+L 5641 4288 
+Q 4591 4250 3950 3953 
+Q 3172 3591 2797 2909 
+Q 2528 2422 2528 1856 
+Q 2528 1138 3072 769 
+Q 3572 431 4678 275 
+L 4569 -225 
+Q 3147 -25 2581 491 
+Q 2009 1016 2009 1881 
+Q 2009 2306 2191 2738 
+Q 2622 3763 3809 4250 
+L 3509 4238 
+Q 2197 4188 681 4122 
+L 397 4109 
+L 372 4594 
+z
+M 4831 2138 
+Q 4638 2650 4281 3163 
+L 4659 3309 
+Q 5019 2806 5222 2297 
+L 4831 2138 
+z
+M 5613 2438 
+Q 5403 2991 5063 3469 
+L 5434 3609 
+Q 5772 3166 5991 2606 
+L 5613 2438 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-dfe" d="M 4428 1200 
+Q 3938 2059 3713 2966 
+Q 3525 2588 3334 2291 
+L 3022 2681 
+Q 3675 3688 3988 5438 
+L 4463 5350 
+Q 4341 4766 4213 4319 
+L 6209 4319 
+L 6209 3872 
+L 5688 3872 
+L 5684 3828 
+Q 5534 2322 4975 1191 
+Q 5469 509 6284 -116 
+L 5997 -575 
+Q 5259 -19 4753 703 
+Q 4738 725 4722 747 
+Q 4166 -84 3372 -616 
+L 3053 -238 
+Q 3941 344 4428 1200 
+z
+M 4669 1672 
+Q 5081 2628 5209 3872 
+L 4072 3872 
+Q 4038 3769 3978 3606 
+Q 4172 2591 4669 1672 
+z
+M 2956 1556 
+Q 2763 925 2413 484 
+Q 2772 306 3109 128 
+L 2822 -281 
+Q 2509 -81 2097 144 
+Q 2081 131 2056 106 
+Q 1569 -325 544 -569 
+L 263 -166 
+Q 1150 9 1647 372 
+Q 1059 638 666 778 
+L 581 806 
+L 619 863 
+Q 800 1131 1031 1556 
+L 184 1556 
+L 184 1953 
+L 1222 1953 
+Q 1331 2197 1466 2534 
+L 1606 2513 
+L 1606 3497 
+Q 1134 2850 409 2422 
+L 122 2766 
+Q 822 3138 1391 3803 
+L 172 3803 
+L 172 4206 
+L 1606 4206 
+L 1606 5472 
+L 2066 5472 
+L 2066 4206 
+L 3294 4206 
+L 3294 3803 
+L 2066 3803 
+L 2066 3672 
+Q 2666 3406 3084 3144 
+L 2809 2747 
+Q 2494 3003 2066 3275 
+L 2066 2434 
+L 1903 2434 
+L 1881 2378 
+Q 1816 2203 1713 1953 
+L 3453 1953 
+L 3453 1556 
+L 2956 1556 
+z
+M 2450 1556 
+L 1534 1556 
+Q 1391 1253 1231 988 
+Q 1569 872 1975 691 
+Q 2284 1056 2450 1556 
+z
+M 788 4288 
+Q 616 4772 403 5153 
+L 781 5325 
+Q 1009 4950 1203 4469 
+L 788 4288 
+z
+M 2425 4469 
+Q 2659 4853 2828 5338 
+L 3244 5166 
+Q 3044 4659 2797 4306 
+L 2425 4469 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-4e1" d="M 2284 -609 
+Q 1713 -94 1347 650 
+Q 897 1566 897 2434 
+Q 897 3419 1463 4438 
+Q 1806 5050 2284 5472 
+L 2753 5472 
+Q 2331 4991 2078 4584 
+Q 1428 3547 1428 2428 
+Q 1428 1372 2009 391 
+Q 2281 -72 2753 -609 
+L 2284 -609 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-bc5" d="M 1897 2500 
+Q 2397 3009 2834 3744 
+L 3244 3506 
+Q 2222 1838 522 928 
+L 197 1300 
+Q 950 1653 1566 2184 
+Q 1550 2200 1531 2219 
+Q 1006 2784 422 3231 
+L 747 3559 
+Q 925 3425 1072 3300 
+Q 1403 3678 1697 4159 
+L 184 4159 
+L 184 4581 
+L 1797 4581 
+L 1797 5472 
+L 2297 5472 
+L 2297 4581 
+L 3884 4581 
+L 3884 4159 
+L 2256 4159 
+Q 1909 3588 1388 3016 
+Q 1606 2809 1897 2500 
+z
+M 2781 1091 
+Q 3275 706 3853 109 
+L 3488 -275 
+Q 3053 272 2481 769 
+Q 1644 -53 544 -575 
+L 228 -184 
+Q 1528 381 2431 1394 
+Q 2841 1850 3238 2491 
+L 3634 2278 
+Q 3231 1613 2781 1091 
+z
+M 4266 4934 
+L 4741 4934 
+L 4741 969 
+L 4266 969 
+L 4266 4934 
+z
+M 5488 5325 
+L 5963 5325 
+L 5963 25 
+Q 5963 -281 5803 -409 
+Q 5663 -525 5319 -525 
+Q 4925 -525 4547 -488 
+L 4444 13 
+Q 4938 -50 5272 -50 
+Q 5428 -50 5463 22 
+Q 5488 69 5488 166 
+L 5488 5325 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-5be" d="M 941 4909 
+L 3328 4909 
+L 3666 4641 
+L 3631 4516 
+Q 3322 3419 3147 2938 
+Q 3853 2850 4759 2459 
+Q 4800 2900 4800 3356 
+Q 4800 3525 4794 3784 
+L 5291 3725 
+Q 5288 2841 5222 2241 
+Q 5616 2041 6053 1769 
+L 5841 1281 
+Q 5459 1538 5144 1722 
+Q 4984 1038 4681 594 
+Q 4263 -19 3428 -372 
+L 3134 13 
+Q 4025 394 4406 1122 
+Q 4594 1478 4691 1972 
+Q 3816 2416 2994 2522 
+Q 2450 1063 1941 403 
+Q 1559 -84 1125 -84 
+Q 772 -84 553 247 
+Q 334 581 334 1075 
+Q 334 1794 803 2303 
+Q 1409 2959 2663 2978 
+Q 2931 3691 3116 4463 
+L 941 4463 
+L 941 4909 
+z
+M 2500 2547 
+Q 2222 2547 1894 2456 
+Q 1344 2303 1056 1894 
+Q 813 1544 813 1081 
+Q 813 800 916 606 
+Q 1009 428 1156 428 
+Q 1638 428 2500 2547 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-4e2" d="M 447 -609 
+Q 866 -128 1122 281 
+Q 1772 1316 1772 2428 
+Q 1772 3491 1191 4472 
+Q 919 4928 447 5472 
+L 916 5472 
+Q 1488 4953 1853 4213 
+Q 2303 3297 2303 2431 
+Q 2303 1447 1734 428 
+Q 1394 -188 916 -609 
+L 447 -609 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-553" d="M 1406 1453 
+Q 1584 1453 1763 1381 
+Q 1991 1284 2144 1094 
+Q 2366 822 2366 481 
+Q 2366 244 2247 25 
+Q 2131 -184 1931 -316 
+Q 1684 -481 1394 -481 
+Q 1113 -481 869 -316 
+Q 434 -25 434 491 
+Q 434 722 550 931 
+Q 759 1322 1178 1425 
+Q 1291 1453 1406 1453 
+z
+M 1394 1056 
+Q 1241 1056 1100 969 
+Q 831 800 831 481 
+Q 831 263 984 97 
+Q 1153 -84 1403 -84 
+Q 1544 -84 1669 -16 
+Q 1969 147 1969 488 
+Q 1969 750 1766 922 
+Q 1609 1056 1394 1056 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-f68" d="M 2925 4250 
+L 2925 5472 
+L 3431 5472 
+L 3431 4250 
+L 5816 4250 
+L 5816 1069 
+L 5309 1069 
+L 5309 1516 
+L 3431 1516 
+L 3431 -609 
+L 2925 -609 
+L 2925 1516 
+L 1081 1516 
+L 1081 1034 
+L 569 1034 
+L 569 4250 
+L 2925 4250 
+z
+M 1081 3781 
+L 1081 1984 
+L 2925 1984 
+L 2925 3781 
+L 1081 3781 
+z
+M 5309 1984 
+L 5309 3781 
+L 3431 3781 
+L 3431 1984 
+L 5309 1984 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-8e1" d="M 3600 1838 
+Q 3947 1219 4609 700 
+Q 5181 253 6194 -63 
+L 5900 -538 
+Q 4013 88 3234 1600 
+Q 2941 731 2191 153 
+Q 1600 -300 588 -581 
+L 306 -153 
+Q 1344 106 2003 659 
+Q 2588 1153 2838 1838 
+L 159 1838 
+L 159 2291 
+L 972 2291 
+L 972 4403 
+L 2931 4403 
+L 2931 5472 
+L 3425 5472 
+L 3425 4403 
+L 5419 4403 
+L 5419 2291 
+L 6238 2291 
+L 6238 1838 
+L 3600 1838 
+z
+M 2931 3963 
+L 1466 3963 
+L 1466 2291 
+L 2931 2291 
+L 2931 3963 
+z
+M 3425 3963 
+L 3425 2291 
+L 4919 2291 
+L 4919 3963 
+L 3425 3963 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-f4f" d="M 4194 3884 
+L 5641 3884 
+L 5641 672 
+L 2931 672 
+L 2931 3884 
+L 3709 3884 
+Q 3750 4081 3803 4409 
+L 1925 4409 
+L 1925 4825 
+L 3863 4825 
+Q 3903 5122 3944 5484 
+L 4450 5447 
+Q 4403 5081 4363 4825 
+L 6159 4825 
+L 6159 4409 
+L 4294 4409 
+Q 4266 4231 4206 3950 
+L 4194 3884 
+z
+M 5159 3494 
+L 3384 3494 
+L 3384 2944 
+L 5159 2944 
+L 5159 3494 
+z
+M 3384 2572 
+L 3384 2028 
+L 5159 2028 
+L 5159 2572 
+L 3384 2572 
+z
+M 3384 1656 
+L 3384 1063 
+L 5159 1063 
+L 5159 1656 
+L 3384 1656 
+z
+M 1341 3975 
+L 1341 -609 
+L 866 -609 
+L 866 2909 
+Q 616 2428 316 1991 
+L 91 2497 
+Q 863 3666 1316 5509 
+L 1794 5388 
+Q 1559 4541 1341 3975 
+z
+M 2363 147 
+L 6272 147 
+L 6272 -275 
+L 2363 -275 
+L 2363 -609 
+L 1888 -609 
+L 1888 3297 
+L 2363 3297 
+L 2363 147 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-5ae" d="M 4119 5172 
+L 4619 5172 
+L 4619 4013 
+L 5925 4013 
+L 5925 3566 
+L 4619 3566 
+L 4619 1506 
+Q 5369 1159 6084 538 
+L 5816 97 
+Q 5238 625 4619 1000 
+Q 4603 353 4334 66 
+Q 4044 -250 3419 -250 
+Q 2834 -250 2453 -6 
+Q 2019 272 2019 778 
+Q 2019 1253 2419 1528 
+Q 2794 1788 3378 1788 
+Q 3709 1788 4119 1684 
+L 4119 3566 
+L 2019 3566 
+L 2019 4013 
+L 4119 4013 
+L 4119 5172 
+z
+M 4119 1228 
+Q 3734 1366 3366 1366 
+Q 2997 1366 2769 1234 
+Q 2506 1081 2506 794 
+Q 2506 475 2813 325 
+Q 3044 209 3422 209 
+Q 4119 209 4119 1050 
+L 4119 1228 
+z
+M 741 -238 
+Q 631 797 631 1878 
+Q 631 3597 856 5147 
+L 1350 5069 
+Q 1122 3772 1122 2100 
+Q 1122 938 1247 -153 
+L 741 -238 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-552" d="M 1644 -513 
+Q 1119 228 447 922 
+L 831 1269 
+Q 1503 616 2053 -147 
+L 1644 -513 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#BIZ-UDPGothic-d1e"/>
+    <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(100 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-58a" transform="translate(200 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5c8" transform="translate(299.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-dbd" transform="translate(391.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-bee" transform="translate(491.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-e29" transform="translate(591.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-a3f" transform="translate(691.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5bd" transform="translate(791.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5a6" transform="translate(885.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(983.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(1083.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-dfe" transform="translate(1183.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e1" transform="translate(1283.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fb" transform="translate(1333.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(1396.015625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(1472 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(1547.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-bc5" transform="translate(1647.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5be" transform="translate(1747.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e2" transform="translate(1845.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-553" transform="translate(1895.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-f68" transform="translate(1956 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-8e1" transform="translate(2056 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-f4f" transform="translate(2156 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ae" transform="translate(2256 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-109e" transform="translate(2355.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-ff5" transform="translate(2455.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-104e" transform="translate(2555.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fb" transform="translate(2655.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4f6" transform="translate(2718.015625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(2749.015625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4ff" transform="translate(2825 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(2900.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(2976.96875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-552" transform="translate(3076.96875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-e7a" transform="translate(3136.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-d1e" transform="translate(3236.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(3336.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-503" transform="translate(3436.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-502" transform="translate(3512.96875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(3588.953125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(3664.9375 0)"/>
+   </g>
+  </g>
+  <g id="text_15">
+   <!-- 任天堂 1,936件 -->
+   <g style="fill: #333333" transform="translate(594.72 70.092) scale(0.092 -0.092)">
+    <defs>
+     <path id="BIZ-UDPGothic-b09" d="M 3800 3694 
+L 2697 3694 
+Q 2475 3113 2169 2675 
+L 1784 2975 
+Q 2363 3859 2609 5131 
+L 3063 5038 
+Q 2966 4509 2850 4134 
+L 3800 4134 
+L 3800 5472 
+L 4306 5472 
+L 4306 4134 
+L 5866 4134 
+L 5866 3694 
+L 4306 3694 
+L 4306 2188 
+L 6238 2188 
+L 6238 1741 
+L 4306 1741 
+L 4306 -609 
+L 3800 -609 
+L 3800 1741 
+L 1791 1741 
+L 1791 2188 
+L 3800 2188 
+L 3800 3694 
+z
+M 1506 3966 
+L 1506 -609 
+L 1013 -609 
+L 1013 2947 
+Q 753 2472 366 1966 
+L 122 2450 
+Q 666 3178 1047 4094 
+Q 1291 4684 1531 5522 
+L 2013 5394 
+Q 1772 4597 1506 3966 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#BIZ-UDPGothic-109e"/>
+    <use xlink:href="#BIZ-UDPGothic-ff5" transform="translate(100 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-104e" transform="translate(200 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(300 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fb" transform="translate(333.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4f6" transform="translate(396.328125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-503" transform="translate(427.328125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fd" transform="translate(503.3125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-500" transform="translate(579.296875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-b09" transform="translate(655.28125 0)"/>
+   </g>
+  </g>
+  <g id="text_16">
+   <!-- 全出願 418.9万件 -->
+   <g style="fill: #333333" transform="translate(594.72 87.012) scale(0.092 -0.092)">
+    <defs>
+     <path id="BIZ-UDPGothic-126e" d="M 2903 4584 
+L 2903 4538 
+Q 2872 3781 2791 3194 
+L 5541 3194 
+Q 5456 828 5206 91 
+Q 5094 -234 4872 -363 
+Q 4672 -481 4294 -481 
+Q 3691 -481 3153 -409 
+L 3078 103 
+Q 3722 6 4191 6 
+Q 4466 6 4575 119 
+Q 4725 272 4816 844 
+Q 4941 1622 4991 2747 
+L 2722 2747 
+Q 2606 2116 2438 1666 
+Q 1941 334 728 -488 
+L 331 -109 
+Q 1606 706 2031 2109 
+Q 2266 2878 2356 3991 
+Q 2388 4384 2391 4584 
+L 197 4584 
+L 197 5031 
+L 6200 5031 
+L 6200 4584 
+L 2903 4584 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#BIZ-UDPGothic-e7a"/>
+    <use xlink:href="#BIZ-UDPGothic-d1e" transform="translate(100 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(200 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(300 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fe" transform="translate(333.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fb" transform="translate(409.328125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-502" transform="translate(472.3125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4f8" transform="translate(548.296875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-503" transform="translate(579.296875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-126e" transform="translate(655.28125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-b09" transform="translate(755.28125 0)"/>
+   </g>
+  </g>
+  <g id="text_17">
+   <!-- 全出願＝日本の全特許出願 ・ 右端の棒は1,200日以上の合計 ・ 全出願の負値7件（データ異常）は除いた -->
+   <g style="fill: #626b78" transform="translate(70.56 299.52) scale(0.08 -0.08)">
+    <defs>
+     <path id="BIZ-UDPGothic-124e" d="M 3609 3788 
+Q 4066 2997 4759 2281 
+Q 5431 1581 6259 1081 
+L 5931 641 
+Q 4963 1294 4216 2194 
+Q 3744 2759 3425 3341 
+L 3425 1138 
+L 4697 1138 
+L 4697 684 
+L 3438 684 
+L 3438 -609 
+L 2919 -609 
+L 2919 684 
+L 1722 684 
+L 1722 1138 
+L 2931 1138 
+L 2931 3300 
+Q 2541 2459 1828 1666 
+Q 1247 1013 506 500 
+L 166 909 
+Q 1775 1916 2747 3788 
+L 313 3788 
+L 313 4256 
+L 2919 4256 
+L 2919 5472 
+L 3438 5472 
+L 3438 4256 
+L 6084 4256 
+L 6084 3788 
+L 3609 3788 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-105f" d="M 897 4103 
+L 1294 4103 
+L 1294 5472 
+L 1769 5472 
+L 1769 4103 
+L 2478 4103 
+L 2478 3656 
+L 1769 3656 
+L 1769 2391 
+Q 2069 2500 2556 2709 
+L 2600 2300 
+Q 2294 2156 1769 1925 
+L 1769 -606 
+L 1294 -606 
+L 1294 1734 
+Q 703 1509 288 1384 
+L 141 1850 
+Q 638 1991 1197 2184 
+L 1294 2216 
+L 1294 3656 
+L 822 3656 
+Q 716 3088 544 2619 
+L 141 2888 
+Q 431 3694 544 4928 
+L 978 4872 
+Q 944 4463 897 4103 
+z
+M 3941 4691 
+L 3941 5472 
+L 4428 5472 
+L 4428 4691 
+L 5869 4691 
+L 5869 4269 
+L 4428 4269 
+L 4428 3397 
+L 6241 3397 
+L 6241 2969 
+L 5294 2969 
+L 5294 2131 
+L 6094 2131 
+L 6094 1703 
+L 5294 1703 
+L 5294 -81 
+Q 5294 -413 5094 -522 
+Q 4956 -600 4641 -600 
+Q 4250 -600 3966 -563 
+L 3869 -100 
+Q 4334 -153 4600 -153 
+Q 4738 -153 4775 -97 
+Q 4806 -53 4806 41 
+L 4806 1703 
+L 2378 1703 
+L 2378 2131 
+L 4806 2131 
+L 4806 2969 
+L 2231 2969 
+L 2231 3397 
+L 3941 3397 
+L 3941 4269 
+L 2569 4269 
+L 2569 4691 
+L 3941 4691 
+z
+M 3569 206 
+Q 3184 875 2841 1281 
+L 3231 1538 
+Q 3622 1088 3984 481 
+L 3569 206 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-a54" d="M 2428 1491 
+L 2428 -269 
+L 875 -269 
+L 875 -609 
+L 416 -609 
+L 416 1491 
+L 2428 1491 
+z
+M 875 1081 
+L 875 141 
+L 1969 141 
+L 1969 1081 
+L 875 1081 
+z
+M 3659 4588 
+L 5950 4588 
+L 5950 4147 
+L 4709 4147 
+L 4709 2516 
+L 6231 2516 
+L 6231 2069 
+L 4709 2069 
+L 4709 -606 
+L 4228 -606 
+L 4228 2069 
+L 2622 2069 
+L 2622 2516 
+L 4228 2516 
+L 4228 4147 
+L 3513 4147 
+Q 3313 3597 2975 3072 
+L 2591 3372 
+Q 3150 4209 3403 5484 
+L 3863 5400 
+Q 3778 5000 3659 4588 
+z
+M 519 5209 
+L 2328 5209 
+L 2328 4806 
+L 519 4806 
+L 519 5209 
+z
+M 172 4288 
+L 2656 4288 
+L 2656 3866 
+L 172 3866 
+L 172 4288 
+z
+M 519 3347 
+L 2328 3347 
+L 2328 2944 
+L 519 2944 
+L 519 3347 
+z
+M 519 2431 
+L 2328 2431 
+L 2328 2034 
+L 519 2034 
+L 519 2431 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-554" d="M 1606 3009 
+Q 1847 3009 2022 2822 
+Q 2178 2659 2178 2431 
+Q 2178 2269 2088 2125 
+Q 1916 1856 1597 1856 
+Q 1459 1856 1334 1922 
+Q 1025 2088 1025 2438 
+Q 1025 2728 1269 2903 
+Q 1419 3009 1606 3009 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-88c" d="M 1838 2444 
+L 5563 2444 
+L 5563 -609 
+L 5044 -609 
+L 5044 -128 
+L 2041 -128 
+L 2041 -609 
+L 1528 -609 
+L 1528 2009 
+Q 1006 1316 453 888 
+L 134 1278 
+Q 1450 2347 2053 3919 
+L 306 3919 
+L 306 4372 
+L 2216 4372 
+Q 2397 4953 2475 5466 
+L 2981 5403 
+Q 2878 4838 2731 4372 
+L 6209 4372 
+L 6209 3919 
+L 2578 3919 
+Q 2303 3150 1838 2444 
+z
+M 2041 2009 
+L 2041 325 
+L 5044 325 
+L 5044 2009 
+L 2041 2009 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-f3e" d="M 4059 2150 
+L 5997 2150 
+L 5997 -103 
+Q 5997 -356 5897 -463 
+Q 5806 -563 5597 -563 
+Q 5413 -563 5209 -531 
+L 5116 -63 
+Q 5331 -103 5438 -103 
+Q 5550 -103 5550 38 
+L 5550 1734 
+L 4928 1734 
+L 4928 -447 
+L 4519 -447 
+L 4519 1734 
+L 3956 1734 
+L 3956 -447 
+L 3547 -447 
+L 3547 1734 
+L 2991 1734 
+L 2991 -609 
+L 2544 -609 
+L 2544 2150 
+L 3609 2150 
+Q 3725 2447 3816 2809 
+L 2281 2809 
+L 2281 3238 
+L 6241 3238 
+L 6241 2809 
+L 4297 2809 
+Q 4203 2491 4059 2150 
+z
+M 1456 4409 
+L 2306 4409 
+L 2306 3956 
+L 156 3956 
+L 156 4409 
+L 981 4409 
+L 981 5472 
+L 1456 5472 
+L 1456 4409 
+z
+M 1272 784 
+Q 1491 2038 1581 3628 
+L 2063 3541 
+Q 1897 1891 1713 972 
+Q 1991 1091 2281 1234 
+L 2344 819 
+Q 1300 281 291 -103 
+L 72 353 
+Q 741 563 1272 784 
+z
+M 4450 4206 
+L 5450 4206 
+L 5450 5116 
+L 5903 5116 
+L 5903 3797 
+L 2606 3797 
+L 2606 5116 
+L 3066 5116 
+L 3066 4206 
+L 3991 4206 
+L 3991 5472 
+L 4450 5472 
+L 4450 4206 
+z
+M 572 1044 
+Q 419 2672 303 3413 
+L 756 3513 
+Q 938 2244 1000 1166 
+L 572 1044 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-1232" d="M 4769 3678 
+Q 4872 3453 5044 3181 
+L 6222 3181 
+L 6222 2778 
+L 5328 2778 
+Q 5747 2269 6303 1869 
+L 6022 1472 
+Q 5306 2044 4816 2778 
+L 3616 2778 
+Q 3181 1981 2297 1338 
+L 2009 1697 
+Q 2678 2134 3109 2778 
+L 2241 2778 
+L 2241 3181 
+L 3325 3181 
+Q 3413 3378 3516 3678 
+L 2559 3678 
+L 2559 4056 
+L 3628 4056 
+Q 3703 4356 3734 4538 
+L 2450 4538 
+L 2450 4934 
+L 3800 4934 
+Q 3834 5153 3866 5491 
+L 4341 5453 
+Q 4306 5128 4278 4934 
+L 6003 4934 
+L 6003 4538 
+L 4216 4538 
+Q 4169 4288 4125 4106 
+L 4113 4056 
+L 5803 4056 
+L 5803 3678 
+L 4769 3678 
+z
+M 4344 3678 
+L 4006 3678 
+Q 3934 3444 3819 3181 
+L 4578 3181 
+Q 4438 3450 4344 3678 
+z
+M 1128 2616 
+Q 806 1597 334 834 
+L 103 1347 
+Q 750 2325 1075 3656 
+L 188 3656 
+L 188 4103 
+L 1128 4103 
+L 1128 5472 
+L 1603 5472 
+L 1603 4103 
+L 2294 4103 
+L 2294 3656 
+L 1603 3656 
+L 1603 3163 
+Q 2028 2806 2378 2422 
+L 2109 2000 
+Q 1891 2319 1603 2644 
+L 1603 -606 
+L 1128 -606 
+L 1128 2616 
+z
+M 3897 1906 
+L 3897 2509 
+L 4378 2509 
+L 4378 1906 
+L 5331 1906 
+L 5331 1503 
+L 4378 1503 
+L 4378 884 
+L 5947 884 
+L 5947 469 
+L 4378 469 
+L 4378 -606 
+L 3897 -606 
+L 3897 469 
+L 2366 469 
+L 2366 884 
+L 3897 884 
+L 3897 1503 
+L 2994 1503 
+L 2994 1906 
+L 3897 1906 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-852" d="M 4450 1003 
+Q 4056 491 3503 125 
+Q 2944 -244 2097 -544 
+L 1803 -122 
+Q 3738 456 4331 1800 
+Q 4631 2472 4728 3559 
+Q 4788 4219 4788 5153 
+L 4788 5253 
+L 5297 5253 
+L 5297 5159 
+Q 5297 3616 5131 2694 
+Q 4994 1928 4709 1409 
+Q 5803 584 6284 19 
+L 5919 -409 
+Q 5350 281 4450 1003 
+z
+M 1416 1034 
+Q 2506 1550 3188 2028 
+L 3328 1613 
+Q 2722 1175 1809 703 
+Q 1094 334 434 78 
+L 172 525 
+Q 541 663 919 816 
+L 844 5088 
+L 1350 5088 
+L 1416 1034 
+z
+M 3359 3078 
+Q 2700 3950 2200 4366 
+L 2559 4703 
+Q 3259 4103 3744 3431 
+L 3359 3078 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-d91" d="M 3256 3525 
+L 5638 3525 
+L 5638 3056 
+L 3256 3056 
+L 3256 297 
+L 6244 297 
+L 6244 -172 
+L 153 -172 
+L 153 297 
+L 2725 297 
+L 2725 5419 
+L 3256 5419 
+L 3256 3525 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-bbd" d="M 1756 3463 
+L 4738 3463 
+L 4738 3028 
+L 1747 3028 
+L 1747 3456 
+Q 1191 3025 441 2656 
+L 122 3078 
+Q 1113 3519 1803 4141 
+Q 2419 4691 2869 5472 
+L 3438 5472 
+Q 4147 4516 5031 3906 
+Q 5547 3553 6284 3206 
+L 5984 2753 
+Q 4875 3325 4119 4000 
+Q 3631 4438 3169 5025 
+Q 2644 4156 1756 3463 
+z
+M 5306 2175 
+L 5306 -609 
+L 4788 -609 
+L 4788 -206 
+L 1672 -206 
+L 1672 -609 
+L 1153 -609 
+L 1153 2175 
+L 5306 2175 
+z
+M 1672 1741 
+L 1672 234 
+L 4788 234 
+L 4788 1741 
+L 1672 1741 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-af1" d="M 2794 1491 
+L 2794 -269 
+L 975 -269 
+L 975 -609 
+L 494 -609 
+L 494 1491 
+L 2794 1491 
+z
+M 975 1081 
+L 975 141 
+L 2319 141 
+L 2319 1081 
+L 975 1081 
+z
+M 4384 3341 
+L 4384 5472 
+L 4884 5472 
+L 4884 3341 
+L 6241 3341 
+L 6241 2872 
+L 4884 2872 
+L 4884 -609 
+L 4384 -609 
+L 4384 2872 
+L 3003 2872 
+L 3003 3341 
+L 4384 3341 
+z
+M 622 5209 
+L 2663 5209 
+L 2663 4806 
+L 622 4806 
+L 622 5209 
+z
+M 206 4288 
+L 3088 4288 
+L 3088 3866 
+L 206 3866 
+L 206 4288 
+z
+M 622 3347 
+L 2669 3347 
+L 2669 2944 
+L 622 2944 
+L 622 3347 
+z
+M 622 2431 
+L 2669 2431 
+L 2669 2034 
+L 622 2034 
+L 622 2431 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-119f" d="M 3650 4063 
+L 5459 4063 
+L 5459 666 
+L 934 666 
+L 934 3788 
+Q 713 3647 441 3506 
+L 141 3869 
+Q 1341 4453 2028 5422 
+L 2344 5191 
+L 4213 5191 
+L 4488 4934 
+Q 4091 4450 3650 4063 
+z
+M 3047 4063 
+Q 3472 4441 3744 4788 
+L 2131 4788 
+Q 1791 4409 1331 4063 
+L 3047 4063 
+z
+M 1441 3672 
+L 1441 3066 
+L 4947 3066 
+L 4947 3672 
+L 1441 3672 
+z
+M 1441 2694 
+L 1441 2094 
+L 4947 2094 
+L 4947 2694 
+L 1441 2694 
+z
+M 1441 1716 
+L 1441 1056 
+L 4947 1056 
+L 4947 1716 
+L 1441 1716 
+z
+M 225 -219 
+Q 1297 84 2094 641 
+L 2491 319 
+Q 1634 -303 588 -634 
+L 225 -219 
+z
+M 5759 -628 
+Q 4984 -159 3834 306 
+L 4172 647 
+Q 5259 247 6131 -219 
+L 5759 -628 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-501" d="M 672 5025 
+L 4397 5025 
+L 4397 4556 
+Q 3800 3503 3288 2094 
+Q 2878 969 2650 -159 
+L 2034 -159 
+Q 2275 1075 2822 2431 
+Q 3384 3828 3756 4494 
+L 1228 4494 
+L 1228 3347 
+L 672 3347 
+L 672 5025 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-5fc" d="M 313 3128 
+L 5734 3128 
+L 5734 2669 
+L 3391 2669 
+Q 3338 1359 2969 738 
+Q 2584 91 1619 -319 
+L 1291 91 
+Q 2275 478 2603 1163 
+Q 2838 1647 2872 2669 
+L 313 2669 
+L 313 3128 
+z
+M 997 4850 
+L 4472 4850 
+L 4472 4397 
+L 997 4397 
+L 997 4850 
+z
+M 5125 4141 
+Q 4922 4728 4644 5178 
+L 5028 5294 
+Q 5319 4841 5516 4269 
+L 5125 4141 
+z
+M 5894 4378 
+Q 5716 4931 5413 5416 
+L 5784 5522 
+Q 6103 5050 6278 4513 
+L 5894 4378 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-55b" d="M 359 2797 
+L 5753 2797 
+L 5753 2303 
+L 359 2303 
+L 359 2797 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-5f4" d="M 4819 4538 
+L 5166 4238 
+Q 4753 2306 3778 1231 
+Q 3259 659 2447 216 
+Q 1847 -113 1153 -306 
+L 891 141 
+Q 2538 603 3419 1588 
+Q 2603 2334 1741 2844 
+L 2038 3206 
+Q 2972 2675 3725 1991 
+Q 4394 3003 4591 4084 
+L 2284 4084 
+Q 1572 2950 566 2319 
+L 225 2675 
+Q 759 2991 1194 3447 
+Q 1978 4263 2300 5253 
+L 2791 5125 
+L 2781 5103 
+Q 2647 4766 2534 4538 
+L 4819 4538 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-863" d="M 4563 2828 
+L 4563 2272 
+L 5841 2272 
+L 5841 1869 
+L 4563 1869 
+L 4563 1191 
+L 6238 1191 
+L 6238 775 
+L 159 775 
+L 159 1191 
+L 1778 1191 
+L 1778 1869 
+L 556 1869 
+L 556 2272 
+L 1778 2272 
+L 1778 2828 
+L 781 2828 
+L 781 5259 
+L 5613 5259 
+L 5613 2828 
+L 4563 2828 
+z
+M 4056 2828 
+L 2272 2828 
+L 2272 2272 
+L 4056 2272 
+L 4056 2828 
+z
+M 4056 1869 
+L 2272 1869 
+L 2272 1191 
+L 4056 1191 
+L 4056 1869 
+z
+M 1269 4875 
+L 1269 4244 
+L 2938 4244 
+L 2938 4875 
+L 1269 4875 
+z
+M 1269 3872 
+L 1269 3213 
+L 2938 3213 
+L 2938 3872 
+L 1269 3872 
+z
+M 5119 3213 
+L 5119 3872 
+L 3419 3872 
+L 3419 3213 
+L 5119 3213 
+z
+M 5119 4244 
+L 5119 4875 
+L 3419 4875 
+L 3419 4244 
+L 5119 4244 
+z
+M 259 -238 
+Q 1300 41 2078 666 
+L 2475 384 
+Q 1672 -278 606 -653 
+L 259 -238 
+z
+M 5753 -628 
+Q 4994 -122 3891 353 
+L 4247 666 
+Q 5247 278 6116 -244 
+L 5753 -628 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-d9b" d="M 3413 4575 
+L 4159 4575 
+Q 4453 4988 4666 5413 
+L 5150 5247 
+Q 4925 4872 4691 4575 
+L 6016 4575 
+L 6016 3359 
+L 5516 3359 
+L 5516 4178 
+L 866 4178 
+L 866 3359 
+L 366 3359 
+L 366 4575 
+L 1653 4575 
+Q 1450 4919 1197 5216 
+L 1641 5400 
+Q 1919 5063 2169 4575 
+L 2931 4575 
+L 2931 5472 
+L 3413 5472 
+L 3413 4575 
+z
+M 5088 3719 
+L 5088 2353 
+L 3425 2353 
+L 3425 1791 
+L 5747 1791 
+L 5747 359 
+Q 5747 103 5619 -6 
+Q 5491 -116 5138 -116 
+Q 4866 -116 4372 -72 
+L 4288 391 
+Q 4741 325 5066 325 
+Q 5194 325 5228 369 
+Q 5253 403 5253 478 
+L 5253 1388 
+L 3425 1388 
+L 3425 -609 
+L 2931 -609 
+L 2931 1388 
+L 1225 1388 
+L 1225 -147 
+L 725 -147 
+L 725 1791 
+L 2931 1791 
+L 2931 2353 
+L 1281 2353 
+L 1281 3719 
+L 5088 3719 
+z
+M 1763 3353 
+L 1763 2713 
+L 4594 2713 
+L 4594 3353 
+L 1763 3353 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-d4a" d="M 2956 3538 
+Q 2644 3256 2272 3016 
+L 1991 3413 
+Q 3153 4069 3825 5453 
+L 4359 5453 
+Q 4731 4825 5191 4375 
+Q 5638 3934 6297 3547 
+L 6047 3113 
+Q 5684 3331 5344 3609 
+L 5344 3247 
+L 4384 3247 
+L 4384 2328 
+L 6163 2328 
+L 6163 1900 
+L 4384 1900 
+L 4384 -141 
+Q 4384 -366 4294 -472 
+Q 4191 -591 3931 -591 
+Q 3578 -591 3181 -550 
+L 3097 -84 
+Q 3438 -134 3747 -134 
+Q 3869 -134 3894 -78 
+Q 3909 -41 3909 38 
+L 3909 1900 
+L 2169 1900 
+L 2169 2328 
+L 3909 2328 
+L 3909 3247 
+L 2956 3247 
+L 2956 3538 
+z
+M 3097 3669 
+L 5275 3669 
+Q 4597 4238 4103 5000 
+Q 3713 4272 3097 3669 
+z
+M 366 5197 
+L 1909 5197 
+L 2166 4966 
+Q 1828 3819 1528 3200 
+Q 1781 2897 1928 2491 
+Q 2094 2031 2094 1556 
+Q 2094 1178 2009 981 
+Q 1878 678 1444 678 
+Q 1244 678 1059 713 
+L 956 1178 
+Q 1219 1141 1381 1141 
+Q 1563 1141 1600 1269 
+Q 1631 1378 1631 1634 
+Q 1631 2463 1078 3144 
+Q 1422 3941 1628 4756 
+L 834 4756 
+L 834 -606 
+L 366 -606 
+L 366 5197 
+z
+M 1966 134 
+Q 2506 706 2797 1538 
+L 3213 1363 
+Q 2884 375 2331 -206 
+L 1966 134 
+z
+M 5813 -97 
+Q 5388 775 4953 1356 
+L 5338 1594 
+Q 5800 981 6216 213 
+L 5813 -97 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-583" d="M 3122 1391 
+Q 2866 656 2525 191 
+Q 2256 -175 1947 -175 
+Q 1484 -175 1147 522 
+Q 869 1091 775 1791 
+Q 663 2613 663 3672 
+Q 663 4209 703 4781 
+L 1222 4744 
+Q 1188 4234 1188 3759 
+Q 1188 2313 1353 1553 
+Q 1481 950 1681 653 
+Q 1831 428 1944 428 
+Q 2056 428 2219 672 
+Q 2469 1041 2719 1709 
+L 3122 1391 
+z
+M 5272 775 
+Q 5109 2028 4881 2863 
+Q 4647 3709 4256 4519 
+L 4728 4634 
+Q 5178 3753 5431 2869 
+Q 5647 2103 5797 903 
+L 5272 775 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-59e" d="M 416 4269 
+L 1863 4269 
+Q 1984 4813 2066 5275 
+L 2578 5209 
+L 2569 5166 
+Q 2444 4559 2375 4269 
+L 4519 4269 
+L 4519 3822 
+L 2266 3822 
+Q 1656 1369 891 -313 
+L 403 -128 
+Q 1216 1700 1753 3822 
+L 416 3822 
+L 416 4269 
+z
+M 2975 2828 
+Q 4106 2972 5247 2972 
+Q 5322 2972 5534 2969 
+L 5569 2503 
+Q 5347 2506 5216 2506 
+Q 4122 2506 3041 2381 
+L 2975 2828 
+z
+M 5778 -134 
+Q 5313 -203 4713 -203 
+Q 3734 -203 3231 -38 
+Q 2669 150 2669 716 
+Q 2669 1091 2888 1344 
+L 3291 1094 
+Q 3188 966 3188 781 
+Q 3188 478 3475 400 
+Q 3888 288 4528 288 
+Q 5138 288 5722 378 
+L 5778 -134 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#BIZ-UDPGothic-e7a"/>
+    <use xlink:href="#BIZ-UDPGothic-d1e" transform="translate(100 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(200 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-a0" transform="translate(300 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(400 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-124e" transform="translate(500 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(600 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-e7a" transform="translate(700 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-105f" transform="translate(800 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-a54" transform="translate(900 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-d1e" transform="translate(1000 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(1100 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(1200 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-554" transform="translate(1233.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(1283.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-88c" transform="translate(1316.6875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-f3e" transform="translate(1416.6875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(1516.6875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-1232" transform="translate(1616.6875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ae" transform="translate(1716.6875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fb" transform="translate(1815.71875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4f6" transform="translate(1878.703125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(1909.703125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(1985.6875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(2061.671875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(2137.65625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-852" transform="translate(2237.65625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-d91" transform="translate(2337.65625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(2437.65625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-bbd" transform="translate(2537.65625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-af1" transform="translate(2637.65625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(2737.65625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-554" transform="translate(2771 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e8" transform="translate(2821 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-e7a" transform="translate(2854.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-d1e" transform="translate(2954.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(3054.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(3154.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-119f" transform="translate(3254.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-f4f" transform="translate(3354.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-501" transform="translate(3454.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-b09" transform="translate(3530.328125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e1" transform="translate(3630.328125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5fc" transform="translate(3680.328125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-55b" transform="translate(3779.359375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5f4" transform="translate(3875.359375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-863" transform="translate(3963.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-d9b" transform="translate(4063.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e2" transform="translate(4163.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ae" transform="translate(4213.34375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-d4a" transform="translate(4312.375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-583" transform="translate(4412.375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-59e" transform="translate(4512.375 0)"/>
+   </g>
+  </g>
+  <g id="text_18">
+   <!-- 出所｜特許庁の特許データ（2026年2月28日時点）。2000〜2016年の出願で審査請求があったもの -->
+   <g style="fill: #626b78" transform="translate(70.56 290.16) scale(0.08 -0.08)">
+    <defs>
+     <path id="BIZ-UDPGothic-d38" d="M 3872 2894 
+Q 3869 1744 3725 1066 
+Q 3538 191 2938 -538 
+L 2559 -197 
+Q 2934 256 3109 734 
+Q 3378 1484 3378 3053 
+L 3378 4966 
+Q 4634 5094 5653 5453 
+L 5966 5063 
+Q 4959 4709 3872 4578 
+L 3872 3347 
+L 6241 3347 
+L 6241 2894 
+L 5391 2894 
+L 5391 -606 
+L 4897 -606 
+L 4897 2894 
+L 3872 2894 
+z
+M 2850 3938 
+L 2850 1575 
+L 2369 1575 
+L 2369 1922 
+L 1022 1922 
+Q 1022 1897 1022 1859 
+Q 1013 853 869 288 
+Q 766 -113 513 -534 
+L 116 -197 
+Q 444 425 509 1213 
+Q 544 1609 544 2247 
+L 544 3938 
+L 2850 3938 
+z
+M 2369 3522 
+L 1025 3522 
+L 1025 2338 
+L 2369 2338 
+L 2369 3522 
+z
+M 294 5172 
+L 3150 5172 
+L 3150 4738 
+L 294 4738 
+L 294 5172 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-83" d="M 3047 5631 
+L 3353 5631 
+L 3353 -769 
+L 3047 -769 
+L 3047 5631 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-f83" d="M 3575 4616 
+L 6091 4616 
+L 6091 4163 
+L 1150 4163 
+L 1150 2928 
+Q 1150 1569 1028 794 
+Q 913 72 588 -553 
+L 178 -184 
+Q 484 453 575 1266 
+Q 647 1906 647 2959 
+L 647 4616 
+L 3066 4616 
+L 3066 5472 
+L 3575 5472 
+L 3575 4616 
+z
+M 4047 2613 
+L 4047 -44 
+Q 4047 -378 3866 -506 
+Q 3722 -603 3413 -603 
+Q 2994 -603 2441 -544 
+L 2366 -50 
+Q 2900 -128 3344 -128 
+Q 3488 -128 3516 -72 
+Q 3538 -34 3538 56 
+L 3538 2613 
+L 1384 2613 
+L 1384 3066 
+L 6225 3066 
+L 6225 2613 
+L 4047 2613 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-b08" d="M 5294 5216 
+L 5294 63 
+Q 5294 -344 5059 -459 
+Q 4906 -538 4519 -538 
+Q 4016 -538 3359 -500 
+L 3253 19 
+Q 3988 -44 4472 -44 
+Q 4672 -44 4722 -6 
+Q 4775 31 4775 153 
+L 4775 1678 
+L 1772 1678 
+Q 1734 1088 1616 666 
+Q 1425 -3 878 -603 
+L 481 -219 
+Q 1019 375 1169 1094 
+Q 1263 1550 1263 2234 
+L 1263 5216 
+L 5294 5216 
+z
+M 1788 4775 
+L 1788 3706 
+L 4775 3706 
+L 4775 4775 
+L 1788 4775 
+z
+M 1788 3266 
+L 1788 2247 
+Q 1788 2150 1788 2119 
+L 4775 2119 
+L 4775 3266 
+L 1788 3266 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-c90" d="M 2222 4941 
+L 2222 634 
+L 825 634 
+L 825 128 
+L 366 128 
+L 366 4941 
+L 2222 4941 
+z
+M 825 4500 
+L 825 3066 
+L 1747 3066 
+L 1747 4500 
+L 825 4500 
+z
+M 825 2631 
+L 825 1088 
+L 1747 1088 
+L 1747 2631 
+L 825 2631 
+z
+M 3969 4691 
+L 3969 5472 
+L 4463 5472 
+L 4463 4691 
+L 5881 4691 
+L 5881 4269 
+L 4463 4269 
+L 4463 3397 
+L 6241 3397 
+L 6241 2969 
+L 5300 2969 
+L 5300 2131 
+L 6094 2131 
+L 6094 1703 
+L 5300 1703 
+L 5300 -81 
+Q 5300 -406 5106 -519 
+Q 4969 -600 4659 -600 
+Q 4266 -600 3975 -563 
+L 3878 -94 
+Q 4313 -153 4606 -153 
+Q 4747 -153 4784 -97 
+Q 4813 -53 4813 41 
+L 4813 1703 
+L 2484 1703 
+L 2484 2131 
+L 4813 2131 
+L 4813 2969 
+L 2363 2969 
+L 2363 3397 
+L 3969 3397 
+L 3969 4269 
+L 2644 4269 
+L 2644 4691 
+L 3969 4691 
+z
+M 3609 206 
+Q 3259 834 2888 1281 
+L 3278 1538 
+Q 3622 1147 4025 488 
+L 3609 206 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-ffe" d="M 3303 4728 
+L 5875 4728 
+L 5875 4306 
+L 3303 4306 
+L 3303 3513 
+L 5484 3513 
+L 5484 1453 
+L 934 1453 
+L 934 3513 
+L 2791 3513 
+L 2791 5472 
+L 3303 5472 
+L 3303 4728 
+z
+M 1441 3103 
+L 1441 1869 
+L 4972 1869 
+L 4972 3103 
+L 1441 3103 
+z
+M 231 -300 
+Q 694 213 994 1044 
+L 1453 856 
+Q 1128 -94 691 -603 
+L 231 -300 
+z
+M 2419 -538 
+Q 2309 213 2150 756 
+L 2619 872 
+Q 2838 241 2938 -391 
+L 2419 -538 
+z
+M 3950 -447 
+Q 3756 253 3481 800 
+L 3931 966 
+Q 4234 438 4456 -256 
+L 3950 -447 
+z
+M 5759 -525 
+Q 5434 159 4884 934 
+L 5300 1159 
+Q 5825 503 6228 -250 
+L 5759 -525 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-58b" d="M 391 4006 
+L 1766 4006 
+Q 1891 4650 1991 5275 
+L 2494 5191 
+Q 2403 4641 2272 4006 
+L 2775 4006 
+Q 3575 4006 3869 3619 
+Q 4075 3344 4075 2738 
+Q 4075 1772 3872 916 
+Q 3747 378 3559 116 
+Q 3341 -191 2959 -191 
+Q 2478 -191 1919 122 
+L 1981 603 
+Q 2525 316 2897 316 
+Q 3069 316 3163 478 
+Q 3281 681 3384 1125 
+Q 3575 1922 3575 2763 
+Q 3575 3297 3322 3444 
+Q 3141 3547 2756 3547 
+L 2169 3547 
+Q 1978 2719 1856 2309 
+Q 1428 900 772 -203 
+L 319 47 
+Q 1231 1559 1669 3547 
+L 391 3547 
+L 391 4006 
+z
+M 5503 1216 
+Q 5109 2572 4344 3744 
+L 4778 3950 
+Q 5613 2628 5997 1428 
+L 5503 1216 
+z
+M 5094 4006 
+Q 4894 4516 4538 5044 
+L 4922 5191 
+Q 5256 4706 5484 4166 
+L 5094 4006 
+z
+M 5875 4288 
+Q 5625 4884 5316 5325 
+L 5688 5459 
+Q 6034 5006 6244 4453 
+L 5875 4288 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-581" d="M 775 4453 
+L 2350 4453 
+Q 2378 4778 2453 5284 
+L 2950 5222 
+Q 2878 4759 2844 4453 
+L 5422 4453 
+L 5422 4013 
+L 2797 4013 
+Q 2753 3591 2722 3169 
+Q 3166 3244 3578 3244 
+Q 4694 3244 5291 2697 
+Q 5781 2250 5781 1544 
+Q 5781 19 3628 -306 
+L 3406 103 
+Q 5263 372 5263 1559 
+Q 5263 2378 4525 2681 
+Q 3884 1550 2903 763 
+Q 2356 322 1947 147 
+Q 1644 16 1344 16 
+Q 947 16 725 275 
+Q 506 531 506 1003 
+Q 506 1725 1091 2328 
+Q 1556 2806 2222 3041 
+Q 2253 3528 2303 4013 
+L 775 4013 
+L 775 4453 
+z
+M 2203 2578 
+Q 1650 2347 1313 1894 
+Q 975 1434 975 1000 
+Q 975 447 1391 447 
+Q 1738 447 2297 850 
+Q 2197 1472 2197 2213 
+Q 2197 2375 2203 2578 
+z
+M 2681 2731 
+Q 2678 2472 2678 2291 
+Q 2678 1678 2734 1197 
+Q 3622 1997 4066 2809 
+Q 3875 2838 3619 2838 
+Q 3097 2838 2681 2731 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-5a2" d="M 525 3219 
+L 728 3253 
+Q 2669 3559 3313 3559 
+Q 4147 3559 4578 3138 
+Q 5025 2697 5025 1953 
+Q 5025 1203 4444 681 
+Q 3769 78 1928 -97 
+L 1772 359 
+Q 3094 472 3713 769 
+Q 3981 897 4175 1100 
+Q 4525 1472 4525 1997 
+Q 4525 2563 4216 2850 
+Q 4041 3013 3819 3069 
+Q 3631 3119 3322 3119 
+Q 2578 3119 628 2759 
+L 525 3219 
+z
+" transform="scale(0.015625)"/>
+     <path id="BIZ-UDPGothic-5c1" d="M 2209 5278 
+L 2716 5222 
+L 2556 4288 
+L 4500 4288 
+L 4500 3841 
+L 2478 3841 
+L 2281 2706 
+L 4163 2706 
+L 4163 2272 
+L 2203 2272 
+Q 2109 1681 2109 1353 
+Q 2109 847 2363 591 
+Q 2716 231 3494 231 
+Q 4225 231 4628 525 
+Q 5013 806 5013 1344 
+Q 5013 1791 4822 2234 
+L 5288 2278 
+Q 5531 1772 5531 1319 
+Q 5531 559 4994 159 
+Q 4444 -250 3472 -250 
+Q 2469 -250 1972 222 
+Q 1575 600 1575 1288 
+Q 1575 1647 1684 2272 
+L 469 2272 
+L 469 2706 
+L 1763 2706 
+L 1959 3841 
+L 559 3841 
+L 559 4288 
+L 2038 4288 
+L 2209 5278 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#BIZ-UDPGothic-d1e"/>
+    <use xlink:href="#BIZ-UDPGothic-d38" transform="translate(100 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-83" transform="translate(200 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-105f" transform="translate(300 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-a54" transform="translate(400 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-f83" transform="translate(500 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(600 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-105f" transform="translate(700 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-a54" transform="translate(800 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5fc" transform="translate(900 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-55b" transform="translate(999.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5f4" transform="translate(1095.03125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e1" transform="translate(1183.015625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(1233.015625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(1309 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(1384.984375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-500" transform="translate(1460.96875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-10a9" transform="translate(1536.953125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(1636.953125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-b08" transform="translate(1712.9375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(1812.9375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-502" transform="translate(1888.921875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-1098" transform="translate(1964.90625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-c90" transform="translate(2064.90625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-ffe" transform="translate(2164.90625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4e2" transform="translate(2264.90625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-553" transform="translate(2314.90625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(2374.921875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(2450.90625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(2526.890625 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(2602.875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-81" transform="translate(2678.859375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fc" transform="translate(2778.859375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fa" transform="translate(2854.84375 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-4fb" transform="translate(2930.828125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-500" transform="translate(2993.8125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-10a9" transform="translate(3069.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(3169.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-d1e" transform="translate(3269.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-9ea" transform="translate(3369.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5a6" transform="translate(3469.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-dbd" transform="translate(3567.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-bee" transform="translate(3667.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-e29" transform="translate(3767.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-a3f" transform="translate(3867.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-58b" transform="translate(3967.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-581" transform="translate(4067.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5a2" transform="translate(4165.796875 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-59e" transform="translate(4255.78125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5c1" transform="translate(4353.78125 0)"/>
+    <use xlink:href="#BIZ-UDPGothic-5ad" transform="translate(4448.796875 0)"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc3b0f63949">
+   <rect x="70.56" y="63.36" width="484.56" height="194.4"/>
+  </clipPath>
+ </defs>
+</svg>
