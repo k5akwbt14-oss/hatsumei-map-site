@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
-<script src="/assets/wbr.js" defer></script>
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
 
@@ -25,10 +25,11 @@
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="8" width="14" height="14" rx="2" fill="none" stroke="#0f2a4a" stroke-width="2.5"/><rect x="12" y="4" width="14" height="14" rx="2" fill="none" stroke="#f28c28" stroke-width="2.2" stroke-dasharray="6 2 1.5 2"/></svg>
       <span>KF Research</span>
     </a>
-    <nav aria-label="ページ内">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav"><span class="bars" aria-hidden="true"></span><span class="mt">メニュー</span></button>
+    <nav id="gnav" aria-label="ページ内">
       <a href="#service">できること</a>
-      <a href="#reason">選ばれる理由</a>
-      <a href="#case">支援の例</a>
+      <a href="#reason">強み</a>
+      <a href="#case">モデルケース</a>
       <a href="about/">運営者について</a>
       <a href="#flow">進め方</a>
       <a href="#faq">よくある質問</a>
@@ -48,7 +49,7 @@
         <p class="lead">図面どおりに作る仕事の先へ。御社の加工技術が活きる新しい製品・用途を、他社特許に書かれた課題と製造方法を手がかりに探し、製品化まで伴走します。</p>
         <div class="cta">
           <a class="btn lg" href="#contact">無料相談を申し込む<svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-          <a class="btn ghost" href="#case">支援の例を見る</a>
+          <a class="btn ghost" href="#case">モデルケースを見る</a>
         </div>
         <ul class="points">
           <li><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg>相談は無料です</li>
@@ -88,7 +89,7 @@
           <span class="map-lab lab-next" aria-hidden="true"><b>次に作るもの</b><small>他社がまだ手薄な領域</small></span>
           <span class="map-cap" aria-hidden="true">パテントマップのイメージ</span>
         </div>
-        <div class="float f2" aria-hidden="true"><small>支援の例での絞り込み</small><span class="num">2,326件 → <b>9</b><small>案</small></span></div>
+        <div class="float f2" aria-hidden="true"><small>モデルケースでの絞り込み</small><span class="num">2,326件 → <b>9</b><small>案</small></span></div>
         <div class="float f1"><small>扱える日本特許</small><span class="num">約2,047<small>万件</small></span></div>
       </div>
     </div>
@@ -157,12 +158,12 @@
         <span class="t">日本特許を扱える自作の分析基盤（Python、DuckDB／Polars）</span>
       </div>
       <div class="stat hl">
-        <span class="k">支援の例での絞り込み</span>
+        <span class="k">モデルケースでの絞り込み</span>
         <span class="seq"><span class="num">2,326<small>件</small></span><i aria-hidden="true">→</i><span class="num">689<small>件</small></span><i aria-hidden="true">→</i><span class="num on">9<small>案</small></span></span>
         <span class="t">アルミ箔×グラビアの登録特許から、A社の工程で完結する製品案まで</span>
       </div>
       <div class="stat">
-        <span class="k">運営者の開発実績</span>
+        <span class="k">運営者の開発経験</span>
         <div class="trio">
           <div><span class="num">3<small>件</small></span><span class="t">特許の出願</span></div>
           <div><span class="num">4<small>つ</small></span><span class="t">開発に関わった製品</span></div>
@@ -208,8 +209,8 @@
 <section class="band bg-navy dots" id="reason" aria-labelledby="reason-h">
   <div class="wrap">
     <div class="sh">
-      <p class="eyebrow">Why KF Research</p>
-      <h2 id="reason-h">選ばれる理由</h2>
+      <p class="eyebrow">Strengths</p>
+      <h2 id="reason-h">お役に立てる理由</h2>
     </div>
     <div class="reasons">
       <div>
@@ -238,10 +239,10 @@
 <section class="band bg-mist" id="case" aria-labelledby="case-h">
   <div class="wrap">
     <div class="sh">
-      <p class="eyebrow">Case</p>
-      <h2 id="case-h"><span class="nw">支援の例：</span><span class="nw">アルミ箔加工メーカーの</span><span class="nw">次の製品を、</span><span class="nw">特許から探す</span></h2>
+      <p class="eyebrow">Model case</p>
+      <h2 id="case-h"><span class="nw">モデルケース：</span><span class="nw">アルミ箔加工メーカーの</span><span class="nw">次の製品を、</span><span class="nw">特許から探す</span></h2>
     </div>
-    <p class="case-note"><svg aria-hidden="true"><use href="assets/icons.svg#info"/></svg><span>公開情報をもとに、実在の企業が特定されないよう内容を改変した想定例です。特許の件数は実際の日本の登録特許を集計したものです。</span></p>
+    <p class="case-note"><svg aria-hidden="true"><use href="assets/icons.svg#info"/></svg><span><b>実際の受注案件ではなく、進め方を示すための想定例です。</b>公開情報をもとに、実在の企業が特定されないよう内容を改変しています。特許の件数は実際の日本の登録特許を集計したものです。</span></p>
     <div class="case">
       <div class="panel p-left">
         <h3><span class="nw">A社の技術と相性のよい</span><span class="nw">特許を絞り込み</span></h3>

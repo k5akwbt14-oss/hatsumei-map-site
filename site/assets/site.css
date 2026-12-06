@@ -29,7 +29,7 @@
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--white);color:var(--ink);font:16px/1.8 "IBM Plex Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-x:clip;line-break:strict;overflow-wrap:anywhere;word-break:auto-phrase;text-spacing-trim:trim-start}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.8 "IBM Plex Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-x:clip;line-break:strict;overflow-wrap:anywhere;word-break:normal;text-spacing-trim:trim-start}
 p,li,dd,.stn span,.tl div>span,.dl span,.prof .v,.stat .t{text-wrap:pretty}
 p{margin:0}
 a{color:inherit}
@@ -71,7 +71,6 @@ header{background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);
 .logo{display:flex;align-items:center;gap:10px;font:700 19px/1 "Inter Tight","IBM Plex Sans JP",sans-serif;letter-spacing:.01em;color:var(--navy);text-decoration:none;margin-right:auto}
 nav{display:flex;gap:4px 22px;overflow-x:auto;scrollbar-width:none;font-size:15px;order:3;flex-basis:100%}
 nav::-webkit-scrollbar{display:none}
-@media(max-width:1039px){nav{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent)}nav::after{content:"";flex:none;width:32px}}
 nav a{flex:none;text-decoration:none;padding:8px 0;color:var(--sub);font-weight:500}
 nav a:hover,nav a[aria-current=page]{color:var(--navy)}
 nav a[aria-current=page]{box-shadow:inset 0 -3px 0 var(--accent)}
@@ -451,5 +450,31 @@ footer .copy{color:#8ea3bd}
 .mailline a.nw{white-space:nowrap}
 @media(max-width:420px){.chips{gap:6px}.chips label{padding:0 12px;gap:6px}}
 
-/* 文節単位の折り返し（assets/wbr.js が <wbr> を入れたあとに有効）。長すぎる語は overflow-wrap:anywhere で救済 */
-html.wbr body{word-break:keep-all}
+/* 文節単位の折り返しは見出し・キャッチ・引用・ボタンなど短い文だけ（assets/site.js が <wbr> を入れて .ph を付ける）。
+   本文の段落は通常の折り返し＋line-break:strict（句読点の行頭を防ぐ）＋text-wrap:pretty（最終行の1〜2文字残りを防ぐ）。 */
+h1,h2,h3,h4,.btn,.pull,.motto{word-break:auto-phrase}
+.ph{word-break:keep-all}
+@media(min-width:761px){.ph-pc{word-break:keep-all}}
+
+/* ---- スマホ幅のメニュー ---- */
+.menu-btn{display:none}
+@media(max-width:1039px){
+  .menu-btn{display:inline-flex;align-items:center;gap:8px;order:2;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--white);color:var(--navy);font-family:inherit;font-size:14px;font-weight:600;line-height:1;cursor:pointer}
+  .menu-btn .bars,.menu-btn .bars::before,.menu-btn .bars::after{display:block;width:16px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .2s}
+  .menu-btn .bars::before,.menu-btn .bars::after{content:"";position:absolute;left:0}
+  .menu-btn .bars::before{top:-5px}.menu-btn .bars::after{top:5px}
+  header.open .menu-btn .bars{background:transparent}
+  header.open .menu-btn .bars::before{transform:translateY(5px) rotate(45deg)}
+  header.open .menu-btn .bars::after{transform:translateY(-5px) rotate(-45deg)}
+  .hd .btn{order:1}
+  .logo{order:0}
+  nav{display:none;-webkit-mask-image:none;mask-image:none;flex-direction:column;gap:0;order:3;flex-basis:100%;padding:6px 0 4px;border-top:1px solid var(--line);margin-top:6px}
+  nav::after{display:none}
+  header.open nav{display:flex}
+  nav a{padding:12px 4px;font-size:16px;border-bottom:1px solid var(--line)}
+  nav a:last-child{border-bottom:0}
+  nav a[aria-current=page]{box-shadow:none;color:var(--navy);font-weight:700}
+}
+@media(max-width:1039px){header{position:sticky;top:0}}
+@media(max-width:560px){.hd{gap:6px 10px}.menu-btn{width:44px;padding:0;justify-content:center}.menu-btn .mt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+@media(max-width:380px){.hd .btn{padding:0 14px}.logo span{font-size:17px}}

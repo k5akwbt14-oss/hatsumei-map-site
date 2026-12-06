@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
-<script src="/assets/wbr.js" defer></script>
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
 
@@ -25,10 +25,11 @@
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="8" width="14" height="14" rx="2" fill="none" stroke="#0f2a4a" stroke-width="2.5"/><rect x="12" y="4" width="14" height="14" rx="2" fill="none" stroke="#f28c28" stroke-width="2.2" stroke-dasharray="6 2 1.5 2"/></svg>
       <span>KF Research</span>
     </a>
-    <nav aria-label="ページ内">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav"><span class="bars" aria-hidden="true"></span><span class="mt">メニュー</span></button>
+    <nav id="gnav" aria-label="ページ内">
       <a href="../#service">できること</a>
-      <a href="../#reason">選ばれる理由</a>
-      <a href="../#case">支援の例</a>
+      <a href="../#reason">強み</a>
+      <a href="../#case">モデルケース</a>
       <a href="./" aria-current="page">運営者について</a>
       <a href="../#flow">進め方</a>
       <a href="../#faq">よくある質問</a>
@@ -76,7 +77,7 @@
 </section>
 
 <!-- PROFILE + NUMBERS -->
-<section class="band bg-mist ab-prof" aria-label="プロフィールと実績" style="padding-top:0;display:flow-root">
+<section class="band bg-mist ab-prof" aria-label="プロフィールと開発経験" style="padding-top:0;display:flow-root">
   <div class="wrap ab-top">
     <aside class="card" aria-label="プロフィール概要" style="margin-top:0">
       <p class="card-h"><svg aria-hidden="true"><use href="../assets/icons.svg#user"/></svg>プロフィール</p>
@@ -91,7 +92,7 @@
     </aside>
     <div class="numbox">
       <p class="eyebrow">Numbers</p>
-      <h2 class="h2s">数字で見る実績</h2>
+      <h2 class="h2s">数字で見る開発経験</h2>
       <ul class="nums">
         <li><span class="ic"><svg aria-hidden="true"><use href="../assets/icons.svg#patent"/></svg></span><span class="n num">3<small>件</small></span><span class="t">特許の出願</span></li>
         <li><span class="ic"><svg aria-hidden="true"><use href="../assets/icons.svg#box"/></svg></span><span class="n num">4<small>つ</small></span><span class="t"><span class="nw">開発に</span><span class="nw">関わった製品</span></span></li>
