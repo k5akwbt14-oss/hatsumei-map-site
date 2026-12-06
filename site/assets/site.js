@@ -49,7 +49,7 @@
       }
     }
   }
-  var TARGET = 'h1,h2,h3,h4,summary,.tl b,.mode span,.btn,.pull,.motto,.eyebrow,.worries li,.solve p,.lab,label,dt,.k,.chips li,.points li,.crumb,.case-note b,.float small';
+  var TARGET = 'h1,h2,h3,h4,.ttl,.cands li,.fact .n,.checks li,.docs li,.cta-row p,.doc figcaption,.tag,summary,.tl b,.mode span,.btn,.pull,.motto,.eyebrow,.worries li,.solve p,.lab,label,dt,.k,.chips li,.points li,.crumb,.case-note b,.float small';
   function run() {
     var els = document.querySelectorAll(TARGET);
     for (var i = 0; i < els.length; i++) { walk(els[i]); els[i].classList.add('ph'); }
