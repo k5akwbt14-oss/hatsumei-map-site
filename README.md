@@ -23,3 +23,6 @@ Formspree などのフォームサービスの送信先URLを `FORM_ENDPOINT` �
 ## 公開
 
 Cloudflare Pages で、ビルドコマンドなし・出力フォルダ `site` として公開する想定です。
+
+Cloudflare Pages のプロジェクト名は `hatsumei-map-site`(本番ブランチ `main`、ビルドコマンドなし、出力ディレクトリ `site`)。
+旧サイトは Pages プロジェクト `hatsumei-map`(直接アップロード)に残しています。
