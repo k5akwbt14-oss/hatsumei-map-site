@@ -3,7 +3,6 @@
 /guides/*     /   301
 /data/*       /   301
 /services/*   /#service   301
-/about/*      /#about     301
 /contact/*    /#contact   301
 /policy/*     /privacy/   301
 /citation/*   /privacy/   301

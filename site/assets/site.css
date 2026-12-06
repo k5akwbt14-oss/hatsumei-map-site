@@ -180,3 +180,28 @@ nav::-webkit-scrollbar{display:none}
 .statement .note{color:var(--bg);opacity:.75;margin-top:20px}
 .statement .btn{margin-top:20px}
 @media(max-width:760px){.pc{display:none}}
+/* about page */
+.more{margin-top:20px;font-weight:700}
+.more a{color:var(--red);text-decoration:none}
+.more a:hover{text-decoration:underline}
+nav a[aria-current=page]{color:var(--ink)}
+.crumb{font-size:14px;color:var(--sub);margin-bottom:16px}
+.crumb a{color:var(--sub)}
+.about-hero h1{max-width:20em}
+.about-hero .lead{font-size:17px;margin-top:20px;max-width:42em}
+ul.plain{margin:0;padding-left:1.2em}
+.prose-in{max-width:40em}
+.prose-in p+p{margin-top:16px}
+.prose-in .pt b{display:block;margin-bottom:4px}
+.style3{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1.5px solid var(--ink)}
+.style3 li{padding:20px 24px 20px 0}
+.style3 li+li{border-left:1px solid var(--line);padding-left:24px}
+.style3 .num{color:var(--red);font-size:20px}
+.style3 h3{margin:6px 0 8px}
+.style3 p{color:var(--sub);font-size:15px}
+@media(max-width:760px){.style3{grid-template-columns:minmax(0,1fr)}.style3 li+li{border-left:0;border-top:1px solid var(--line);padding-left:0}}
+.sanngen{margin-top:36px;border:1.5px solid var(--ink);padding:20px 24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:start}
+.sanngen .k{font-weight:700;font-size:20px;color:var(--red);white-space:nowrap}
+@media(max-width:600px){.sanngen{grid-template-columns:minmax(0,1fr)}}
+.motto{margin-top:20px;font-size:clamp(22px,2.6vw,28px);font-weight:700}
+.motto span{display:block;font-size:14px;font-weight:500;color:var(--sub);margin-bottom:4px}
