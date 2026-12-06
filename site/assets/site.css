@@ -53,10 +53,6 @@ nav a:hover{color:var(--ink)}
 .stn span{font-size:14px;color:var(--sub);line-height:1.6}
 .arr{display:flex;align-items:center;justify-content:center;padding-bottom:70px}
 .arr svg{width:40px;height:20px}
-.tb{display:grid;grid-template-columns:auto auto auto;border:1.5px solid var(--ink);font-size:13px;margin-top:24px;margin-left:auto;width:max-content;max-width:100%;position:relative}
-.tb div{padding:4px 12px;border-left:1px solid var(--line)}
-.tb div:first-child{border-left:0}
-.tb em{font-style:normal;color:var(--sub);margin-right:8px}
 svg .k{stroke:var(--ink);fill:none;stroke-width:2}
 svg .f{fill:var(--steel);stroke:var(--ink);stroke-width:2}
 svg .h{stroke:var(--sub);stroke-width:1}
@@ -173,3 +169,14 @@ footer a{color:var(--bg)}
 .prose .date{margin-top:32px;color:var(--sub);font-size:14px}
 nav::-webkit-scrollbar{display:none}
 .prose ul+p{margin-top:12px}
+/* statement band: the key message */
+.statement{background:var(--ink);color:var(--bg);border-top:0}
+.statement h2{font-size:clamp(20px,2.2vw,24px);color:var(--bg);opacity:.85}
+.statement .worry{margin-top:20px;border-top:1px solid color-mix(in srgb,var(--bg) 35%,transparent)}
+.statement .worry li{border-color:color-mix(in srgb,var(--bg) 25%,transparent);color:var(--bg)}
+.statement .big{margin-top:clamp(36px,5vw,56px);font-size:clamp(24px,3.6vw,42px);font-weight:700;line-height:1.5;letter-spacing:-.01em;text-wrap:balance}
+.statement mark{background:none;color:inherit;box-shadow:inset 0 -.32em 0 var(--red);padding:0 .05em}
+.statement .big2{margin-top:12px;font-size:clamp(20px,2.6vw,30px);font-weight:700}
+.statement .note{color:var(--bg);opacity:.75;margin-top:20px}
+.statement .btn{margin-top:20px}
+@media(max-width:760px){.pc{display:none}}
