@@ -12,7 +12,9 @@ hatsumei-map.com のサイト一式です。
 | `site/index.html` | トップ(1枚で完結。無料相談フォームを含む) |
 | `site/privacy/index.html` | プライバシーポリシー |
 | `site/404.html` | ページが見つからないとき |
-| `site/assets/site.css` | 共通のスタイル |
+| `site/about/index.html` | 運営者について |
+| `site/assets/site.css` | 共通のスタイル(単一のライトテーマ。色・改行ルールの説明は冒頭コメント) |
+| `site/assets/icons.svg` | 共通のアイコン(`<use href="assets/icons.svg#名前">` で参照) |
 | `site/_redirects` | 旧サイトのURLを新サイトへ転送(Cloudflare Pages 用) |
 
 ## 問い合わせフォーム
