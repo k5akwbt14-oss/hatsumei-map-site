@@ -250,3 +250,12 @@ ul.plain{margin:0;padding-left:1.2em}
 .qa dt{font-weight:700;padding-right:24px;white-space:nowrap}
 @media(max-width:600px){.qa{grid-template-columns:minmax(0,1fr)}.qa dt{border-bottom:0;padding-bottom:0}}
 .ab-cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.nums-band{padding-block:clamp(24px,3vw,36px)}
+.nums{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.nums li{padding:18px 20px;display:flex;flex-direction:column;gap:4px}
+.nums li+li{border-left:1px solid var(--line)}
+.nums .n{font-size:clamp(40px,5vw,56px);line-height:1;color:var(--red)}
+.nums .n small{font-size:18px;margin-left:4px;color:var(--ink)}
+.nums .t{font-size:15px;font-weight:500}
+@media(max-width:600px){.nums{grid-template-columns:minmax(0,1fr)}.nums li+li{border-left:0;border-top:1px solid var(--line)}}
+.motto-note{margin-top:14px;font-size:15px;color:var(--sub);max-width:28em}
