@@ -3,370 +3,385 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KF Research｜加工メーカーの新製品開発支援</title>
+<title>MI Research｜加工メーカーの新製品開発支援</title>
+<meta name="description" content="加工メーカーの「次に作るもの」を、特許データと開発経験から一緒に見つけます。まずは無料相談から。">
+<link rel="canonical" href="https://hatsumei-map.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="KF Research｜加工メーカーの新製品開発支援">
-<meta property="og:description" content="加工メーカーの次に作るものを、特許データと開発経験から一緒に見つけます。まずは無料相談から。">
+<meta property="og:site_name" content="MI Research">
+<meta property="og:title" content="MI Research｜加工メーカーの新製品開発支援">
+<meta property="og:description" content="加工メーカーの「次に作るもの」を、特許データと開発経験から一緒に見つけます。まずは無料相談から。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hatsumei-map.com/">
-<meta name="description" content="加工メーカーの次に作るものを、特許データと開発経験から一緒に見つけます。まずは無料相談から。">
-<meta name="theme-color" content="#0f2a4a">
+<meta name="theme-color" content="#ffffff">
+<!-- js クラスの付与（メニューの開閉用）。後半の ?logo=a2 はロゴの差し色を青にする確認用。差し色が決まったら ?logo=a2 の部分は消す -->
+<script>(function(d){d.className+=' js';if(/[?&]logo=a2(?:&|$)/.test(location.search))d.setAttribute('data-logo','a2');})(document.documentElement);</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
-<script src="/assets/site.js" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/sample-p1.jpg" fetchpriority="high">
+<link rel="stylesheet" href="assets/mi.css">
+<script src="assets/mi.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">本文へ移動</a>
 
-<header>
-  <div class="hd">
-    <a class="logo" href="#top" aria-label="KF Research トップへ">
-      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="8" width="14" height="14" rx="2" fill="none" stroke="#0f2a4a" stroke-width="2.5"/><rect x="12" y="4" width="14" height="14" rx="2" fill="none" stroke="#f28c28" stroke-width="2.2" stroke-dasharray="6 2 1.5 2"/></svg>
-      <span>KF Research</span>
+<header class="site-header">
+  <div class="wrap hd">
+    <a class="logo" href="./">
+      <svg viewBox="0 0 588 118" width="140" height="28" role="img" aria-label="MI Research" focusable="false"><path fill="#1a1c21" fill-rule="evenodd" d="M0 28H90V118H0Z M11 39V107H79V39Z"/><path class="accent" fill="#e4351e" d="M51 0H123V72H97V61H112V11H62V21H51Z"/><path fill="#1a1c21" d="M158.43 94V39.4H170.05L185.96 62.96L201.87 39.4H213.42V94H202.81V56.09L185.96 80.9L169.11 56.17V94Z M225.27 94V39.4H235.96V94Z M266.38 94V39.4H286.66Q292.43 39.4 296.88 41.66Q301.32 43.92 303.82 47.86Q306.32 51.8 306.32 57.03Q306.32 62.41 303.43 66.5Q300.54 70.6 295.86 72.71L308.5 94H296.41L285.26 74.66Q284.79 74.66 284.28 74.66Q283.77 74.66 283.23 74.66H277.07V94ZM277.07 64.91H286.74Q289.16 64.91 291.07 63.89Q292.98 62.88 294.11 61.08Q295.24 59.29 295.24 57.03Q295.24 53.52 292.71 51.33Q290.17 49.15 286.19 49.15H277.07Z M332.84 94.94Q327.06 94.94 322.62 92.32Q318.17 89.71 315.64 85.11Q313.1 80.51 313.1 74.5Q313.1 68.49 315.71 63.89Q318.33 59.29 322.89 56.68Q327.45 54.06 333.38 54.06Q338.53 54.06 342.86 56.75Q347.19 59.45 349.8 64.63Q352.41 69.82 352.41 77.23H323.87Q324.26 81.13 327.22 83.43Q330.18 85.73 333.93 85.73Q337.13 85.73 339.15 84.37Q341.18 83 342.27 80.82L351.48 84.41Q349.84 87.68 347.23 90.06Q344.61 92.44 341.03 93.69Q337.44 94.94 332.84 94.94ZM324.41 69.59H341.26Q341.03 67.17 339.7 65.69Q338.37 64.2 336.58 63.5Q334.79 62.8 333.07 62.8Q331.43 62.8 329.52 63.46Q327.61 64.13 326.17 65.61Q324.72 67.09 324.41 69.59Z M373.01 94.94Q369.26 94.94 365.99 93.81Q362.71 92.67 360.21 90.53Q357.72 88.38 356.31 85.26L365.13 81.21Q366.3 83.08 368.33 84.44Q370.35 85.81 373.01 85.81Q375.58 85.81 376.98 85.07Q378.39 84.33 378.39 82.92Q378.39 81.52 377.26 80.86Q376.13 80.19 374.18 79.73L370.59 78.79Q364.97 77.31 361.74 74.07Q358.5 70.83 358.5 66.62Q358.5 60.62 362.36 57.34Q366.22 54.06 373.32 54.06Q376.98 54.06 380.14 55.16Q383.3 56.25 385.56 58.2Q387.83 60.15 388.68 62.72L380.18 66.62Q379.64 65.06 377.53 64.09Q375.42 63.11 373.32 63.11Q371.21 63.11 370.08 64.01Q368.95 64.91 368.95 66.47Q368.95 67.48 370.04 68.14Q371.13 68.81 373.16 69.27L378.23 70.52Q382.05 71.46 384.36 73.53Q386.66 75.59 387.71 78.13Q388.76 80.66 388.76 83.08Q388.76 86.59 386.69 89.28Q384.63 91.97 381.08 93.45Q377.53 94.94 373.01 94.94Z M412.4 94.94Q406.62 94.94 402.18 92.32Q397.73 89.71 395.2 85.11Q392.66 80.51 392.66 74.5Q392.66 68.49 395.27 63.89Q397.89 59.29 402.45 56.68Q407.01 54.06 412.94 54.06Q418.09 54.06 422.42 56.75Q426.75 59.45 429.36 64.63Q431.97 69.82 431.97 77.23H403.43Q403.82 81.13 406.78 83.43Q409.74 85.73 413.49 85.73Q416.69 85.73 418.71 84.37Q420.74 83 421.83 80.82L431.04 84.41Q429.4 87.68 426.79 90.06Q424.17 92.44 420.59 93.69Q417 94.94 412.4 94.94ZM403.97 69.59H420.82Q420.59 67.17 419.26 65.69Q417.93 64.2 416.14 63.5Q414.35 62.8 412.63 62.8Q410.99 62.8 409.08 63.46Q407.17 64.13 405.73 65.61Q404.28 67.09 403.97 69.59Z M450.62 94.94Q443.6 94.94 439.74 91.82Q435.87 88.7 435.87 83Q435.87 76.76 440.05 73.6Q444.22 70.44 451.79 70.44H460.99Q460.44 66.86 458.73 64.94Q457.01 63.03 453.81 63.03Q451.32 63.03 449.29 64.13Q447.26 65.22 445.86 67.48L436.81 64.36Q437.9 61.86 440.01 59.48Q442.11 57.11 445.51 55.59Q448.9 54.06 453.81 54.06Q459.74 54.06 463.68 56.33Q467.62 58.59 469.53 62.68Q471.44 66.78 471.36 72.39L471.13 94H461.54L461.38 89.48Q459.9 92.13 457.21 93.53Q454.52 94.94 450.62 94.94ZM452.33 86.36Q454.83 86.36 456.86 85.19Q458.88 84.02 460.05 82.14Q461.22 80.27 461.22 78.24V78.09H455.37Q450.3 78.09 448.35 79.3Q446.4 80.51 446.4 82.69Q446.4 84.41 447.96 85.38Q449.52 86.36 452.33 86.36Z M479.55 94V55H489.85V62.18Q492.27 58.51 495.97 56.68Q499.68 54.84 503.66 54.84V64.83Q500.07 64.83 496.91 65.69Q493.75 66.54 491.8 68.49Q489.85 70.44 489.85 73.49V94Z M527.91 94.94Q521.83 94.94 517.07 92.32Q512.31 89.71 509.66 85.07Q507.01 80.43 507.01 74.5Q507.01 68.49 509.66 63.89Q512.31 59.29 516.99 56.68Q521.67 54.06 527.76 54.06Q533.61 54.06 538.44 56.95Q543.28 59.84 545.46 65.3L535.79 68.73Q534.7 66.47 532.4 65.1Q530.1 63.74 527.29 63.74Q524.4 63.74 522.22 65.1Q520.04 66.47 518.79 68.88Q517.54 71.3 517.54 74.5Q517.54 77.7 518.79 80.08Q520.04 82.46 522.3 83.86Q524.56 85.26 527.45 85.26Q530.25 85.26 532.56 83.78Q534.86 82.3 535.95 79.88L545.7 83.31Q543.44 88.85 538.64 91.89Q533.84 94.94 527.91 94.94Z M551.78 94V39.4H562.08V59.99Q564.03 57.11 566.91 55.59Q569.8 54.06 573.39 54.06Q578.07 54.06 581.31 55.94Q584.54 57.81 586.26 61.75Q587.97 65.69 587.97 71.93V94H577.68V74.03Q577.68 70.05 576.74 67.87Q575.81 65.69 574.17 64.71Q572.53 63.74 570.35 63.74Q566.37 63.66 564.22 66.15Q562.08 68.65 562.08 73.56V94Z"/></svg>
     </a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav"><span class="bars" aria-hidden="true"></span><span class="mt">メニュー</span></button>
-    <nav id="gnav" aria-label="ページ内">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav"><span class="bars" aria-hidden="true"></span><span class="vh">メニュー</span></button>
+    <nav class="gnav" id="gnav" aria-label="ページ内">
       <a href="#service">できること</a>
-      <a href="#reason">強み</a>
       <a href="#case">モデルケース</a>
-      <a href="about/">運営者について</a>
+      <a href="#reason">強み</a>
+      <a href="#about">運営者について</a>
       <a href="#flow">進め方</a>
       <a href="#faq">よくある質問</a>
     </nav>
-    <a class="btn" href="#contact">無料相談</a>
+    <a class="btn" href="#contact">無料で相談する</a>
   </div>
 </header>
 
-<main id="top">
-<!-- HERO -->
-<section class="band hero bg-navy dots">
+<main id="main">
+
+<!-- 1. ヒーロー：誰に・何を・次に何をすればよいか -->
+<section class="hero" aria-labelledby="hero-h">
   <div class="wrap">
     <div class="hero-grid">
-      <div>
-        <p class="tag"><svg aria-hidden="true"><use href="assets/icons.svg#factory"/></svg>加工メーカーの新製品開発支援</p>
-        <h1><span class="nw">加工メーカーの</span><span class="nw"><em>「次に作るもの」</em>を、</span><span class="nw">特許と開発経験から</span><span class="nw">一緒に見つけます</span></h1>
+      <div class="hero-left">
+      <div class="hero-head">
+        <p class="tag">加工メーカー向け｜新製品開発の支援</p>
+        <h1 id="hero-h"><span class="nw">加工メーカーの</span><span class="nw"><em class="mk">「次に作るもの」</em>を、</span><span class="nw">特許と開発経験から</span><span class="nw">一緒に見つけます</span></h1>
+      </div>
+      <div class="hero-body">
         <p class="lead">図面どおりに作る仕事の先へ。御社の加工技術が活きる新しい製品・用途を、他社特許に書かれた課題と製造方法を手がかりに探し、製品化まで伴走します。</p>
-        <div class="cta">
-          <a class="btn lg" href="#contact">無料相談を申し込む<svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-          <a class="btn ghost" href="#case">モデルケースを見る</a>
+        <div class="ctas">
+          <a class="btn" href="#contact">無料で相談する</a>
+          <a class="btn btn-sub" href="files/mi-research-sample.pdf" target="_blank" rel="noopener">資料の見本を見る（PDF）</a>
         </div>
-        <ul class="points">
-          <li><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg>相談は無料です</li>
-          <li><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg>技術の詳細は NDA 締結後に伺います</li>
-          <li><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><span class="nw">関東圏は訪問、</span><span class="nw">オンラインは全国対応</span></span></li>
-        </ul>
       </div>
-      <div class="hero-art">
-<div class="map-box">
-<svg class="map" viewBox="0 0 560 430" role="img" aria-label="パテントマップのイメージ図。他社特許の点が集まる領域の間に、他社がまだ手薄な空きの領域があり、そこを御社の「次に作るもの」として狙う">
-<defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b4472"/><stop offset="1" stop-color="#123459"/></linearGradient><radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f28c28" stop-opacity=".35"/><stop offset="1" stop-color="#f28c28" stop-opacity="0"/></radialGradient></defs>
-<rect width="560" height="430" rx="20" fill="url(#mg)"/>
-<path d="M40 20V410M80 20V410M120 20V410M160 20V410M200 20V410M240 20V410M280 20V410M320 20V410M360 20V410M400 20V410M440 20V410M480 20V410M520 20V410M20 40H540M20 80H540M20 120H540M20 160H540M20 200H540M20 240H540M20 280H540M20 320H540M20 360H540M20 400H540" stroke="#ffffff" stroke-opacity=".06" stroke-width="1"/>
-<ellipse cx="140" cy="130" rx="101" ry="74" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="3 5"/>
-<ellipse cx="140" cy="130" rx="64" ry="48" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-dasharray="3 5"/>
-<g fill="#7fb0e6" fill-opacity=".85"><circle cx="126" cy="150" r="2.9"/><circle cx="158" cy="102" r="2.9"/><circle cx="113" cy="152" r="2.9"/><circle cx="153" cy="136" r="4.7"/><circle cx="169" cy="140" r="5.7"/><circle cx="155" cy="141" r="3.4"/><circle cx="132" cy="124" r="5.7"/><circle cx="135" cy="133" r="3.4"/><circle cx="158" cy="134" r="3.4"/><circle cx="117" cy="126" r="5.7"/><circle cx="137" cy="136" r="5.7"/><circle cx="121" cy="123" r="3.4"/><circle cx="131" cy="137" r="2.9"/><circle cx="137" cy="128" r="4.7"/><circle cx="128" cy="111" r="5.7"/><circle cx="152" cy="125" r="3.9"/><circle cx="135" cy="141" r="3.4"/><circle cx="187" cy="150" r="3.9"/><circle cx="99" cy="125" r="3.9"/><circle cx="108" cy="111" r="2.9"/><circle cx="179" cy="156" r="3.4"/><circle cx="167" cy="121" r="4.7"/><circle cx="169" cy="135" r="5.7"/><circle cx="153" cy="92" r="3.9"/><circle cx="127" cy="146" r="4.7"/><circle cx="171" cy="141" r="2.9"/><circle cx="190" cy="117" r="2.9"/><circle cx="139" cy="124" r="3.9"/><circle cx="100" cy="90" r="3.9"/><circle cx="139" cy="128" r="3.9"/><circle cx="161" cy="132" r="2.9"/><circle cx="135" cy="130" r="3.4"/><circle cx="142" cy="116" r="4.7"/><circle cx="157" cy="123" r="4.7"/><circle cx="178" cy="146" r="3.4"/><circle cx="146" cy="120" r="5.7"/><circle cx="135" cy="151" r="4.7"/><circle cx="157" cy="127" r="3.4"/><circle cx="167" cy="141" r="2.9"/><circle cx="97" cy="133" r="5.7"/><circle cx="142" cy="133" r="5.7"/><circle cx="126" cy="141" r="5.7"/><circle cx="119" cy="164" r="5.7"/><circle cx="111" cy="99" r="2.9"/><circle cx="81" cy="142" r="5.7"/><circle cx="90" cy="160" r="4.7"/><circle cx="111" cy="147" r="3.4"/><circle cx="144" cy="131" r="3.4"/><circle cx="105" cy="140" r="2.9"/><circle cx="171" cy="130" r="3.4"/><circle cx="94" cy="122" r="2.9"/><circle cx="151" cy="122" r="5.7"/><circle cx="97" cy="161" r="5.7"/><circle cx="96" cy="168" r="2.9"/><circle cx="215" cy="179" r="4.7"/><circle cx="133" cy="131" r="2.9"/><circle cx="140" cy="130" r="4.7"/><circle cx="168" cy="91" r="3.4"/><circle cx="115" cy="128" r="3.9"/><circle cx="192" cy="180" r="5.7"/><circle cx="141" cy="129" r="2.9"/><circle cx="130" cy="109" r="3.9"/><circle cx="112" cy="128" r="3.4"/></g>
-<ellipse cx="400" cy="110" rx="86" ry="64" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="3 5"/>
-<ellipse cx="400" cy="110" rx="55" ry="41" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-dasharray="3 5"/>
-<g fill="#9cc3ef" fill-opacity=".85"><circle cx="384" cy="108" r="5.7"/><circle cx="395" cy="116" r="3.4"/><circle cx="419" cy="71" r="4.7"/><circle cx="400" cy="106" r="3.9"/><circle cx="396" cy="83" r="2.9"/><circle cx="405" cy="96" r="5.7"/><circle cx="403" cy="109" r="4.7"/><circle cx="402" cy="107" r="3.9"/><circle cx="425" cy="120" r="2.9"/><circle cx="401" cy="115" r="5.7"/><circle cx="420" cy="109" r="5.7"/><circle cx="424" cy="82" r="2.9"/><circle cx="403" cy="106" r="2.9"/><circle cx="409" cy="106" r="4.7"/><circle cx="439" cy="86" r="4.7"/><circle cx="407" cy="90" r="4.7"/><circle cx="353" cy="118" r="2.9"/><circle cx="399" cy="104" r="3.4"/><circle cx="388" cy="104" r="4.7"/><circle cx="412" cy="86" r="4.7"/><circle cx="375" cy="81" r="3.9"/><circle cx="403" cy="114" r="2.9"/><circle cx="398" cy="110" r="3.4"/><circle cx="363" cy="122" r="3.4"/><circle cx="441" cy="115" r="3.4"/><circle cx="399" cy="112" r="3.9"/><circle cx="360" cy="102" r="3.4"/><circle cx="404" cy="111" r="5.7"/><circle cx="426" cy="65" r="5.7"/><circle cx="372" cy="121" r="5.7"/><circle cx="410" cy="121" r="5.7"/><circle cx="418" cy="112" r="2.9"/><circle cx="401" cy="105" r="3.4"/><circle cx="423" cy="142" r="5.7"/><circle cx="408" cy="112" r="5.7"/><circle cx="348" cy="102" r="5.7"/><circle cx="406" cy="112" r="3.4"/><circle cx="399" cy="114" r="5.7"/><circle cx="436" cy="115" r="2.9"/><circle cx="374" cy="117" r="5.7"/><circle cx="407" cy="127" r="3.9"/><circle cx="367" cy="118" r="3.4"/><circle cx="398" cy="105" r="3.9"/><circle cx="414" cy="104" r="4.7"/><circle cx="408" cy="117" r="2.9"/><circle cx="385" cy="119" r="4.7"/><circle cx="438" cy="124" r="3.9"/><circle cx="403" cy="100" r="3.9"/><circle cx="407" cy="116" r="3.4"/><circle cx="414" cy="108" r="4.7"/><circle cx="456" cy="73" r="3.4"/><circle cx="409" cy="110" r="4.7"/><circle cx="416" cy="110" r="4.7"/><circle cx="395" cy="116" r="3.9"/></g>
-<ellipse cx="130" cy="320" rx="89" ry="66" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="3 5"/>
-<ellipse cx="130" cy="320" rx="57" ry="42" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-dasharray="3 5"/>
-<g fill="#6ea3dd" fill-opacity=".85"><circle cx="156" cy="322" r="5.7"/><circle cx="121" cy="322" r="5.7"/><circle cx="108" cy="304" r="5.7"/><circle cx="183" cy="310" r="3.4"/><circle cx="176" cy="314" r="2.9"/><circle cx="138" cy="324" r="3.4"/><circle cx="121" cy="371" r="3.4"/><circle cx="142" cy="301" r="3.9"/><circle cx="98" cy="336" r="5.7"/><circle cx="169" cy="304" r="2.9"/><circle cx="126" cy="336" r="3.4"/><circle cx="69" cy="343" r="2.9"/><circle cx="141" cy="297" r="2.9"/><circle cx="127" cy="318" r="2.9"/><circle cx="106" cy="325" r="3.9"/><circle cx="192" cy="318" r="5.7"/><circle cx="154" cy="339" r="5.7"/><circle cx="110" cy="264" r="3.9"/><circle cx="160" cy="327" r="3.4"/><circle cx="155" cy="312" r="3.4"/><circle cx="123" cy="340" r="5.7"/><circle cx="127" cy="315" r="3.9"/><circle cx="186" cy="330" r="2.9"/><circle cx="128" cy="305" r="4.7"/><circle cx="130" cy="325" r="4.7"/><circle cx="141" cy="327" r="4.7"/><circle cx="100" cy="313" r="4.7"/><circle cx="138" cy="319" r="3.4"/><circle cx="119" cy="333" r="3.4"/><circle cx="125" cy="323" r="3.4"/><circle cx="139" cy="321" r="3.9"/><circle cx="90" cy="334" r="4.7"/><circle cx="141" cy="311" r="3.9"/><circle cx="127" cy="319" r="3.4"/><circle cx="135" cy="326" r="4.7"/><circle cx="149" cy="320" r="5.7"/><circle cx="120" cy="334" r="2.9"/><circle cx="141" cy="318" r="2.9"/><circle cx="116" cy="338" r="2.9"/><circle cx="109" cy="323" r="5.7"/><circle cx="130" cy="320" r="2.9"/><circle cx="128" cy="340" r="2.9"/><circle cx="116" cy="328" r="3.9"/><circle cx="128" cy="323" r="5.7"/><circle cx="156" cy="295" r="3.4"/><circle cx="122" cy="311" r="4.7"/><circle cx="136" cy="273" r="4.7"/><circle cx="134" cy="324" r="2.9"/><circle cx="151" cy="290" r="5.7"/><circle cx="126" cy="317" r="3.4"/><circle cx="179" cy="297" r="5.7"/><circle cx="128" cy="319" r="5.7"/><circle cx="132" cy="316" r="3.4"/><circle cx="168" cy="337" r="2.9"/><circle cx="122" cy="326" r="4.7"/></g>
-<ellipse cx="420" cy="330" rx="79" ry="58" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="3 5"/>
-<ellipse cx="420" cy="330" rx="51" ry="37" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-dasharray="3 5"/>
-<g fill="#b5d3f3" fill-opacity=".85"><circle cx="394" cy="323" r="3.4"/><circle cx="391" cy="331" r="2.9"/><circle cx="362" cy="342" r="5.7"/><circle cx="444" cy="341" r="5.7"/><circle cx="422" cy="331" r="2.9"/><circle cx="432" cy="317" r="3.4"/><circle cx="418" cy="320" r="4.7"/><circle cx="375" cy="331" r="4.7"/><circle cx="438" cy="337" r="2.9"/><circle cx="411" cy="324" r="3.4"/><circle cx="432" cy="335" r="3.9"/><circle cx="407" cy="321" r="3.4"/><circle cx="441" cy="331" r="2.9"/><circle cx="417" cy="324" r="4.7"/><circle cx="412" cy="353" r="4.7"/><circle cx="420" cy="328" r="5.7"/><circle cx="441" cy="376" r="2.9"/><circle cx="418" cy="337" r="2.9"/><circle cx="433" cy="310" r="3.9"/><circle cx="415" cy="333" r="3.4"/><circle cx="456" cy="343" r="3.9"/><circle cx="444" cy="325" r="3.4"/><circle cx="408" cy="323" r="2.9"/><circle cx="415" cy="318" r="3.4"/><circle cx="400" cy="330" r="3.4"/><circle cx="440" cy="330" r="4.7"/><circle cx="404" cy="304" r="4.7"/><circle cx="406" cy="346" r="3.9"/><circle cx="429" cy="336" r="3.9"/><circle cx="432" cy="316" r="2.9"/><circle cx="421" cy="330" r="3.9"/><circle cx="420" cy="333" r="2.9"/><circle cx="390" cy="347" r="3.9"/><circle cx="420" cy="330" r="3.9"/><circle cx="421" cy="329" r="3.9"/><circle cx="414" cy="325" r="3.4"/><circle cx="420" cy="332" r="3.4"/><circle cx="425" cy="305" r="4.7"/><circle cx="431" cy="323" r="5.7"/><circle cx="385" cy="322" r="2.9"/><circle cx="423" cy="331" r="3.4"/><circle cx="401" cy="312" r="3.9"/><circle cx="390" cy="332" r="3.4"/><circle cx="401" cy="332" r="3.9"/><circle cx="420" cy="331" r="3.9"/><circle cx="381" cy="349" r="3.4"/><circle cx="412" cy="349" r="3.4"/><circle cx="414" cy="324" r="2.9"/><circle cx="427" cy="350" r="3.4"/></g>
-<ellipse cx="275" cy="60" rx="50" ry="37" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="3 5"/>
-<ellipse cx="275" cy="60" rx="32" ry="24" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-dasharray="3 5"/>
-<g fill="#7fb0e6" fill-opacity=".85"><circle cx="264" cy="63" r="3.9"/><circle cx="284" cy="60" r="3.4"/><circle cx="275" cy="62" r="3.4"/><circle cx="269" cy="67" r="3.9"/><circle cx="278" cy="55" r="3.4"/><circle cx="275" cy="60" r="4.7"/><circle cx="275" cy="46" r="3.4"/><circle cx="273" cy="62" r="3.9"/><circle cx="270" cy="58" r="3.9"/><circle cx="293" cy="73" r="3.4"/><circle cx="275" cy="60" r="3.4"/><circle cx="266" cy="66" r="3.9"/><circle cx="284" cy="51" r="2.9"/><circle cx="294" cy="75" r="4.7"/><circle cx="289" cy="58" r="4.7"/><circle cx="307" cy="60" r="5.7"/><circle cx="291" cy="45" r="4.7"/><circle cx="275" cy="66" r="5.7"/><circle cx="282" cy="59" r="2.9"/><circle cx="279" cy="59" r="4.7"/><circle cx="297" cy="70" r="2.9"/><circle cx="292" cy="60" r="2.9"/><circle cx="265" cy="50" r="3.9"/><circle cx="290" cy="57" r="4.7"/><circle cx="270" cy="49" r="2.9"/><circle cx="286" cy="66" r="3.4"/><circle cx="244" cy="80" r="3.4"/><circle cx="281" cy="44" r="4.7"/><circle cx="275" cy="60" r="3.9"/><circle cx="266" cy="51" r="3.4"/><circle cx="262" cy="57" r="2.9"/></g>
-<g fill="#ffffff" fill-opacity=".35"><circle cx="510" cy="291" r="2.6"/><circle cx="184" cy="38" r="2.6"/><circle cx="240" cy="125" r="2.6"/><circle cx="364" cy="372" r="2.6"/><circle cx="143" cy="43" r="2.6"/><circle cx="199" cy="186" r="2.6"/><circle cx="371" cy="103" r="2.6"/><circle cx="429" cy="303" r="2.6"/><circle cx="282" cy="106" r="2.6"/><circle cx="515" cy="145" r="2.6"/><circle cx="440" cy="115" r="2.6"/><circle cx="141" cy="311" r="2.6"/><circle cx="177" cy="382" r="2.6"/><circle cx="278" cy="99" r="2.6"/><circle cx="142" cy="184" r="2.6"/><circle cx="363" cy="381" r="2.6"/><circle cx="103" cy="176" r="2.6"/><circle cx="136" cy="390" r="2.6"/><circle cx="101" cy="49" r="2.6"/><circle cx="60" cy="176" r="2.6"/><circle cx="479" cy="357" r="2.6"/><circle cx="396" cy="399" r="2.6"/><circle cx="496" cy="152" r="2.6"/><circle cx="123" cy="376" r="2.6"/><circle cx="403" cy="42" r="2.6"/><circle cx="362" cy="170" r="2.6"/><circle cx="217" cy="153" r="2.6"/><circle cx="115" cy="31" r="2.6"/><circle cx="170" cy="160" r="2.6"/><circle cx="508" cy="76" r="2.6"/><circle cx="512" cy="107" r="2.6"/><circle cx="208" cy="334" r="2.6"/><circle cx="441" cy="190" r="2.6"/><circle cx="55" cy="205" r="2.6"/><circle cx="216" cy="370" r="2.6"/><circle cx="127" cy="165" r="2.6"/><circle cx="478" cy="41" r="2.6"/><circle cx="235" cy="330" r="2.6"/><circle cx="413" cy="45" r="2.6"/></g>
-<circle cx="285" cy="225" r="112" fill="url(#gl)"/>
-<circle cx="285" cy="225" r="80" fill="#f28c28" fill-opacity=".1"/>
-<circle class="pulse" cx="285" cy="225" r="80" fill="none" stroke="#f28c28" stroke-width="3.5" stroke-dasharray="11 7"/>
-<g transform="translate(255 192)" fill="none" stroke="#f28c28" stroke-width="3" stroke-linejoin="round"><path d="M30 2l26 14v28L30 58 4 44V16z" fill="#0f2a4a"/><path d="M4 16l26 14 26-14M30 30v28"/></g>
-<path d="M118 50L130 84" stroke="#ffffff" stroke-opacity=".6" stroke-width="1.5"/>
-</svg>
-          <span class="map-lab lab-other" aria-hidden="true">他社特許の集まり</span>
-          <span class="map-lab lab-next" aria-hidden="true"><b>次に作るもの</b><small>他社がまだ手薄な領域</small></span>
-          <span class="map-cap" aria-hidden="true">パテントマップのイメージ</span>
-        </div>
-        <div class="float f2" aria-hidden="true"><small>モデルケースでの絞り込み</small><span class="num">2,326件 → <b>9</b><small>案</small></span></div>
-        <div class="float f1"><small>扱える日本特許</small><span class="num">約2,047<small>万件</small></span></div>
+      <ul class="checks">
+        <li>相談は無料</li>
+        <li>技術の詳細は秘密保持契約（NDA）の締結後に伺います</li>
+        <li>関東圏は訪問、オンラインは全国対応</li>
+      </ul>
       </div>
+      <figure class="doc">
+        <a class="pages" href="files/mi-research-sample.pdf" target="_blank" rel="noopener" aria-label="資料の見本（PDF・全4ページ）を開く">
+          <img class="p3" src="assets/img/sample-p3.jpg" width="1404" height="992" alt="" loading="lazy" decoding="async">
+          <img class="p1" src="assets/img/sample-p1.jpg" width="1404" height="992" fetchpriority="high" alt="資料の見本 1ページ目。アルミ箔を加工する中小メーカーの「次に作るもの」を特許から探す、という見本の冒頭と、STEPごとの進め方">
+        </a>
+        <figcaption><span class="badge">モデルケース（想定例）</span> <span class="ttl">実際にお渡しする資料の体裁</span><span class="nw pc-only">（A4・全4ページ）</span><span class="fnote">A社は実在の企業ではありません。進め方を示すための想定例で、特許の件数は実際の日本の登録特許を集計したものです。</span><a class="sp-link" href="files/mi-research-sample.pdf" target="_blank" rel="noopener">資料の見本を開く（A4・全4ページ）</a></figcaption>
+      </figure>
     </div>
 
-    <div class="stations" aria-label="支援の考え方">
-      <div class="stn">
-        <div class="ill"><svg aria-hidden="true"><use href="assets/icons.svg#gear"/></svg></div>
-        <span class="st">STEP 1</span>
-        <b>御社の加工技術</b>
-        <span>いま作れるもの、設備、得意な材料や精度を棚卸しします。</span>
-      </div>
-      <div class="arr" aria-hidden="true"><svg><use href="assets/icons.svg#arrow"/></svg></div>
-      <div class="stn">
-        <div class="ill"><svg aria-hidden="true"><use href="assets/icons.svg#patent"/></svg></div>
-        <span class="st">STEP 2</span>
-        <b>他社特許を読む</b>
-        <span>特許に書かれた「課題」と「製造方法」から、市場の空きと求められている性能を探します。</span>
-      </div>
-      <div class="arr" aria-hidden="true"><svg><use href="assets/icons.svg#arrow"/></svg></div>
-      <div class="stn">
-        <div class="ill"><svg aria-hidden="true"><use href="assets/icons.svg#box"/></svg></div>
-        <span class="st">STEP 3</span>
-        <b>次に作るもの</b>
-        <span>既存の設備で作れる製品案を、測定方法と目標値まで添えてご提案します。</span>
+    <div class="facts">
+      <h2 class="facts-h">数字で見る、支援の土台</h2>
+      <div class="facts-grid">
+        <div class="fact">
+          <p class="k">分析に使える日本の特許</p>
+          <p class="v">約2,047<small>万件</small></p>
+          <p class="n">特許庁のデータから自作した分析基盤で、全件を対象に調べます</p>
+        </div>
+        <div class="fact">
+          <p class="k">モデルケース（想定例）での絞り込み</p>
+          <p class="v"><span class="nw">2,326<small>件</small><span class="ar" aria-hidden="true">→</span></span><span class="nw">689<small>件</small><span class="ar" aria-hidden="true">→</span></span><span class="nw">9<small>案</small></span></p>
+          <p class="n">アルミ箔×グラビアの登録特許2,326件から、A社の設備だけで作れる689件、製品案9案へ</p>
+        </div>
+        <div class="fact">
+          <p class="k">運営者の開発経験</p>
+          <ul class="trio">
+            <li><span class="tv">3<small>件</small></span><span class="t">特許の出願</span></li>
+            <li><span class="tv">4<small>つ</small></span><span class="t">開発に関わった製品</span></li>
+            <li><span class="tv">2<small>件</small></span><span class="t"><span class="nw">プロジェクト</span><span class="nw">リーダーとして</span><span class="nw">進めた開発</span></span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WORRIES -->
-<section class="band bg-mist" aria-labelledby="worry-h" style="padding-top:clamp(56px,7vw,88px)">
+<!-- 2. 自分に関係あるか（淡い生成りの帯） -->
+<section class="sec sec-cream" id="worry" aria-labelledby="worry-h">
   <div class="wrap">
-    <div class="sh center">
-      <p class="eyebrow">Issues</p>
-      <h2 id="worry-h">こんな悩みはありませんか</h2>
+    <div class="sec-head">
+      <p class="eyebrow">加工メーカーの方へ</p>
+      <h2 class="sec-h" id="worry-h">こんな悩みはありませんか</h2>
     </div>
-    <ul class="worries">
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#drawing"/></svg></span><span><span class="nw">取引先の図面どおりに</span><span class="nw">作るだけになっている</span></span></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#route"/></svg></span><span><span class="nw">自社の加工技術の、</span><span class="nw">別の売り先が分からない</span></span></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#hourglass"/></svg></span><span><span class="nw">新製品を考える人も</span><span class="nw">時間もない</span></span></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#question"/></svg></span><span><span class="nw">何から始めればいいか</span><span class="nw">分からない</span></span></li>
-    </ul>
-    <div class="solve">
-      <div class="down" aria-hidden="true"><svg><use href="assets/icons.svg#down"/></svg></div>
-      <div>
-        <p class="big"><span class="nw">下請け加工で<mark>確かな技術</mark>を</span><span class="nw">持ちながら、</span><span class="nw">それを<mark>自社の製品</mark>に</span><span class="nw">つなげる手が回らない。</span></p>
-        <p class="big2"><span class="nw">そうした会社の</span><span class="nw">お手伝いをします。</span></p>
+    <div class="worry-grid">
+      <ul class="worries">
+        <li>取引先の図面どおりに作るだけになっている</li>
+        <li>自社の加工技術の、別の売り先が分からない</li>
+        <li>新製品を考える人も時間もない</li>
+        <li>何から始めればいいか分からない</li>
+      </ul>
+      <div class="solve">
+        <p class="big">下請け加工で<em class="mk nw">確かな技術</em>を持ちながら、それを<em class="mk nw">自社の製品</em>につなげる手が回らない。</p>
+        <p class="big2">そうした会社のお手伝いをします。</p>
         <p class="note">どれか一つでも当てはまれば、まずは無料相談でお話を聞かせてください。</p>
+        <a class="btn btn-wide-sp" href="#contact">無料で相談する</a>
       </div>
-      <a class="btn" href="#contact">無料相談を申し込む</a>
     </div>
   </div>
 </section>
 
-<!-- NUMBERS -->
-<section class="band bg-sky dots-light" aria-labelledby="num-h" style="padding-block:clamp(48px,6vw,80px)">
+<!-- 3. 何をしてくれるか -->
+<section class="sec" id="service" aria-labelledby="service-h">
   <div class="wrap">
-    <div class="sh">
-      <p class="eyebrow">Numbers</p>
-      <h2 id="num-h">数字で見る、支援の土台</h2>
+    <div class="sec-head">
+      <p class="eyebrow">できること</p>
+      <h2 class="sec-h" id="service-h">段階ごとに、<em class="mk-b nw">形に残るもの</em>をお渡しします</h2>
+      <p class="intro">各段階の「お渡しするもの」は、モデルケース（想定例）のA社の場合です。</p>
     </div>
-    <div class="stats">
-      <div class="stat">
-        <span class="k">分析基盤</span>
-        <span class="v num"><span class="pre">約</span>2,047<small>万件</small></span>
-        <span class="t">日本特許を扱える自作の分析基盤（Python、DuckDB／Polars）</span>
+    <ol class="steps">
+      <li class="step">
+        <div class="l">
+          <p class="no"><small>STEP</small>01</p>
+          <h3>自社技術の棚卸し</h3>
+          <p class="d">加工方法、設備、扱える材料、精度など、強みになっている工夫を聞き取り、工程ごとに整理します。</p>
+          <p class="res"><b>この段階のゴール</b>何を武器に探すかが決まる</p>
+        </div>
+        <div class="out"><p class="ol">お渡しするもの <span class="badge">想定例（A社）</span></p>
+          <div class="box"><div class="sheet"><p class="ttl">技術の棚卸し表 <a class="pg" href="files/mi-research-sample.pdf#page=2" target="_blank" rel="noopener">資料の見本 2ページ</a></p>
+            <table class="tbl"><tbody>
+              <tr><th scope="row">刷る・焼く</th><td>アルミ箔の表と裏の柄を高い精度で合わせて両面に印刷し、高温で焼き付ける</td></tr>
+              <tr><th scope="row">刷る</th><td>樹脂フィルムへの多色グラビア印刷（食品包材など）</td></tr>
+              <tr><th scope="row">塗る・貼る</th><td>印刷・塗工・貼り合わせを1台で行える兼用機。ヒートシール剤の塗工</td></tr>
+              <tr><th scope="row">守る</th><td>製造ライン上での全数検査（インライン検査）と異物対策、クリーンルーム</td></tr>
+            </tbody></table>
+          </div></div></div>
+      </li>
+      <li class="step">
+        <div class="l">
+          <p class="no"><small>STEP</small>02</p>
+          <h3>特許から用途を探す</h3>
+          <p class="d">他社特許を全件から集め、御社の設備で作れるものに絞り込み、どの用途で開発が活発かを件数で示します。</p>
+          <p class="res"><b>この段階のゴール</b>狙える分野の候補が見える</p>
+        </div>
+        <div class="out"><p class="ol">お渡しするもの <span class="badge">想定例（A社）</span></p>
+          <div class="box"><div class="sheet"><p class="ttl">用途別の特許件数 <a class="pg" href="files/mi-research-sample.pdf#page=3" target="_blank" rel="noopener">資料の見本 3ページ</a></p>
+            <p class="sub-ttl">A社の設備で作れる689件のうち、上位5用途</p>
+            <ul class="bars">
+              <li><span class="lb">電池外装材</span><span class="bar" style="width:100%"></span><span class="num">125</span></li>
+              <li><span class="lb">包装袋・パウチ</span><span class="bar" style="width:99%"></span><span class="num">124</span></li>
+              <li><span class="lb">ヒートシール剤・塗料等</span><span class="bar" style="width:65%"></span><span class="num">81</span></li>
+              <li><span class="lb">医薬品PTP・ブリスター</span><span class="bar" style="width:59%"></span><span class="num">74</span></li>
+              <li><span class="lb">食品容器の蓋材</span><span class="bar" style="width:53%"></span><span class="num">66</span></li>
+            </ul>
+            <p class="src">日本の登録特許を集計。件数は開発の活発さの目安で、<span class="nw">市場の大きさではありません。</span></p>
+          </div></div></div>
+      </li>
+      <li class="step">
+        <div class="l">
+          <p class="no"><small>STEP</small>03</p>
+          <h3>製品案と、確かめる点の提案</h3>
+          <p class="d">他社特許の実施例（特許に書かれた試作の条件と結果）から、製造条件を集めます。すでに知られた理論式で性能を左右する条件を見極め、御社のラインで作れる製品案と試作条件にまとめます。</p>
+          <p class="res"><b>この段階のゴール</b>次に作るものの案と目標値</p>
+        </div>
+        <div class="out"><p class="ol">お渡しするもの <span class="badge">想定例（A社）</span></p>
+          <div class="box"><div class="sheet"><p class="ttl">製品候補（9案のうち3つ） <a class="pg" href="files/mi-research-sample.pdf#page=4" target="_blank" rel="noopener">資料の見本 4ページ</a></p>
+            <ul class="cands">
+              <li><b>遮熱シートの表面材</b>アルミの反射性とラミネート技術を活かす<span class="chk">確かめる点：求められる耐候性、施工現場での扱いやすさ、既存品の単価</span></li>
+              <li><b>カーボンコート集電箔</b>金属箔への塗工と高温焼付を活かす<span class="chk">確かめる点：塗工の厚みの精度、異物の管理水準、電池メーカーの調達条件</span></li>
+              <li><b>食品蓋材の機能塗工</b>ヒートシール剤の塗工経験を活かす<span class="chk">確かめる点：衛生区分（既存ラインと併用できるか）、売り先の調達状況と単価</span></li>
+            </ul>
+          </div></div></div>
+      </li>
+      <li class="step">
+        <div class="l">
+          <p class="no"><small>STEP</small>04</p>
+          <h3>製品化・量産への伴走</h3>
+          <p class="d">試作は御社の設備で行います。評価から量産に向けた文書づくりまで、一緒に進めます。</p>
+          <p class="res"><b>この段階のゴール</b>自社製品として世に出す</p>
+        </div>
+        <div class="out"><p class="ol">お渡しするもの</p>
+          <div class="box"><div class="sheet"><p class="ttl">量産に向けた文書</p>
+            <dl class="docs">
+              <div><dt>作業指示書</dt><dd>現場で同じ品質を出すための、作業の手順と条件</dd></div>
+              <div><dt>工程FMEA</dt><dd>工程で起こりうる不具合と、その原因・対策を洗い出した表</dd></div>
+              <div><dt>コントロールプラン</dt><dd>工程ごとに、何をどの頻度で検査・管理するかの計画</dd></div>
+            </dl>
+          </div></div></div>
+      </li>
+    </ol>
+    <div class="cta-band">
+      <div>
+        <p class="t">どこから始めるかも、無料相談で一緒に決めます</p>
+        <p class="s">必要な段階だけのご依頼もできます。</p>
       </div>
-      <div class="stat hl">
-        <span class="k">モデルケースでの絞り込み</span>
-        <span class="seq"><span class="num">2,326<small>件</small></span><i aria-hidden="true">→</i><span class="num">689<small>件</small></span><i aria-hidden="true">→</i><span class="num on">9<small>案</small></span></span>
-        <span class="t">アルミ箔×グラビアの登録特許から、A社の工程で完結する製品案まで</span>
+      <a class="btn" href="#contact">無料で相談する</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 本当にできるのか：具体例 -->
+<section class="sec sec-alt" id="case" aria-labelledby="case-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow pill">モデルケース（想定例）</p>
+      <h2 class="sec-h" id="case-h">アルミ箔加工メーカーの<em class="mk-b nw">次の製品</em>を、特許から探す</h2>
+    </div>
+    <div class="case-grid">
+      <div class="card">
+        <h3>A社の技術と相性のよい特許を絞り込み</h3>
+        <div class="fun">
+          <div class="row"><span class="lab">アルミ箔×グラビアの登録特許（全件から抽出）</span><span class="fnum">2,326<small>件</small></span><span class="bar" style="width:100%"></span><span class="how">登録公報の本文を全件読み、アルミ箔とグラビアが近くに出てくる特許を抽出</span></div>
+          <p class="dn">設備で絞る</p>
+          <div class="row"><span class="lab">A社の設備だけで納品できるもの</span><span class="fnum">689<small>件</small></span><span class="bar" style="width:29.6%"></span><span class="how">1件ずつ一次判定。押出ラミネート・蒸着・エッチングなどが必要な用途は除外</span></div>
+          <p class="dn">工程で絞る</p>
+          <div class="row"><span class="lab">A社の工程で完結する製品案</span><span class="fnum">9<small>案</small></span><span class="bar" style="width:1%;min-width:8px"></span><span class="how">ここから具体的な製品の形に落とし込む</span></div>
+        </div>
       </div>
-      <div class="stat">
-        <span class="k">運営者の開発経験</span>
-        <div class="trio">
-          <div><span class="num">3<small>件</small></span><span class="t">特許の出願</span></div>
-          <div><span class="num">4<small>つ</small></span><span class="t">開発に関わった製品</span></div>
-          <div><span class="num">2<small>件</small></span><span class="t"><span class="nw">プロジェクト</span><span class="nw">リーダーとして</span><span class="nw">進めた開発</span></span></div>
+      <div class="case-side">
+        <p class="case-note"><b>実際の受注案件ではなく、進め方を示すための想定例です。</b>A社は実在の企業ではありません。公開情報をもとに、実在の企業が特定されないよう内容を改変しています。特許の件数は、実際の日本の登録特許を集計したものです。</p>
+        <div class="share">
+          <p class="k">689件のうち最も多かった用途</p>
+          <p class="v"><span class="fnum">204<small>件</small></span><b>電池関連</b></p>
+          <p class="sub">外装材・集電体・キャパシタなど</p>
+          <p class="note">件数は開発の活発さの目安で、<span class="nw">市場の大きさではありません。</span></p>
         </div>
       </div>
     </div>
+    <div class="gallery">
+      <div class="gh">
+        <h3>資料の見本（A4・全4ページ）</h3>
+        <a class="btn btn-sub btn-wide-sp" href="files/mi-research-sample.pdf" target="_blank" rel="noopener">資料の見本を見る（PDF）</a>
+      </div>
+      <ol class="pg-list">
+        <li><a href="files/mi-research-sample.pdf" target="_blank" rel="noopener"><img src="assets/img/sample-p1.jpg" width="1404" height="992" loading="lazy" decoding="async" alt="1ページ目：見本の冒頭と、STEP 1〜5の進め方"><span class="c"><b>1</b>進め方の全体</span></a></li>
+        <li><a href="files/mi-research-sample.pdf#page=2" target="_blank" rel="noopener"><img src="assets/img/sample-p2.jpg" width="1404" height="992" loading="lazy" decoding="async" alt="2ページ目：A社の得意技術を「刷る・焼く・塗る・貼る・守る」に整理した表"><span class="c"><b>2</b>技術の棚卸し</span></a></li>
+        <li><a href="files/mi-research-sample.pdf#page=3" target="_blank" rel="noopener"><img src="assets/img/sample-p3.jpg" width="1404" height="992" loading="lazy" decoding="async" alt="3ページ目：2,326件から689件、9案への絞り込みと、用途別の件数のグラフ"><span class="c"><b>3</b>用途の絞り込み</span></a></li>
+        <li><a href="files/mi-research-sample.pdf#page=4" target="_blank" rel="noopener"><img src="assets/img/sample-p4.jpg" width="1404" height="992" loading="lazy" decoding="async" alt="4ページ目：製品候補3つと、それぞれの確かめる点"><span class="c"><b>4</b>製品候補と確かめる点</span></a></li>
+      </ol>
+      <div class="g-cta"><a class="btn btn-wide-sp" href="#contact">無料で相談する</a></div>
+    </div>
   </div>
 </section>
 
-<!-- SERVICE -->
-<section class="band" id="service" aria-labelledby="service-h">
+<!-- 5. 本当にできるのか：根拠 -->
+<section class="sec" id="reason" aria-labelledby="reason-h">
   <div class="wrap">
-    <div class="sh">
-      <p class="eyebrow">Service</p>
-      <h2 id="service-h">できること</h2>
-      <p class="lead">必要な段階だけのご依頼もできます。どこから始めるかは、無料相談でご一緒に決めます。</p>
-    </div>
-    <ol class="route">
-      <li><div class="top"><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#clipboard"/></svg></span><span class="no" aria-hidden="true">01</span></div><b>自社技術の棚卸し</b><p>加工方法、設備、扱える材料、精度、強みになっている工夫を整理します。</p><span class="out"><span><span class="nw">何を武器に探すかが</span><span class="nw">決まる</span></span></span></li>
-      <li><div class="top"><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#map"/></svg></span><span class="no" aria-hidden="true">02</span></div><b>パテントマップで探す</b><p>他社特許から、市場の空きと、どんな課題が増えている・減っているかの推移を探します。</p><span class="out"><span><span class="nw">狙える分野の候補が</span><span class="nw">見える</span></span></span></li>
-      <li><div class="top"><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#bulb"/></svg></span><span class="no" aria-hidden="true">03</span></div><b><span class="nw">開発テーマ・</span><span class="nw">製品案の提案</span></b><p>他社特許の実施例から製造条件を集め、公知の理論式によるシミュレーションで効く因子を見極めて、御社のラインで作れる製品案と試作条件に落とし込みます。</p><span class="out"><span><span class="nw">次に作るものの案と</span><span class="nw">目標値</span></span></span></li>
-      <li><div class="top"><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg></span><span class="no" aria-hidden="true">04</span></div><b><span class="nw">製品化・</span><span class="nw">新分野進出への伴走</span></b><p>試作は御社の設備で行い、評価から量産に向けた作業指示書・工程FMEAなどの文書づくりまで一緒に進めます。</p><span class="out">自社製品として世に出す</span></li>
-    </ol>
-  </div>
-</section>
-
-<!-- CTA band 1 -->
-<section class="band ctaband" aria-label="無料相談のご案内">
-  <div class="wrap ctabox">
-    <div class="ic" aria-hidden="true"><svg><use href="assets/icons.svg#chat"/></svg></div>
-    <div>
-      <h2><span class="nw">どこから始めるかも、</span><span class="nw">無料相談で一緒に決めます</span></h2>
-      <p>何から始めればよいか分からない、という段階からのご相談を歓迎します。</p>
-    </div>
-    <div class="btns">
-      <a class="btn lg" href="#contact">無料相談を申し込む<svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- REASON -->
-<section class="band bg-navy dots" id="reason" aria-labelledby="reason-h">
-  <div class="wrap">
-    <div class="sh">
-      <p class="eyebrow">Strengths</p>
-      <h2 id="reason-h">お役に立てる理由</h2>
+    <div class="sec-head">
+      <p class="eyebrow">強み</p>
+      <h2 class="sec-h" id="reason-h">お役に立てる理由</h2>
     </div>
     <div class="reasons">
-      <div>
-        <span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#flask"/></svg></span>
-        <span class="big">試作〜量産</span>
-        <h3><span class="nw">製品開発から</span><span class="nw">量産立ち上げまでの経験</span></h3>
-        <p>素材メーカーで高分子材料の製品開発を担当し、量産の立ち上げまで見てきました。試作で終わらせない提案をします。</p>
+      <div class="reason">
+        <span class="big-k">試作〜量産</span>
+        <h3>製品開発から量産立ち上げまでの経験</h3>
+        <p>材料メーカーで高分子材料の製品開発を担当し、量産の立ち上げまで見てきました。試作で終わらせない提案をします。</p>
       </div>
-      <div>
-        <span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#db"/></svg></span>
-        <span class="big num"><span class="pre">約</span>2,047<small>万件</small></span>
-        <h3><span class="nw">日本特許を扱える</span><span class="nw">自作の分析基盤</span></h3>
-        <p>特許庁のデータを Python と DuckDB／Polars で処理。分類番号ではなく「技術の働き」で分野を分けて分析できます。</p>
+      <div class="reason">
+        <span class="big-k">約2,047<small>万件</small></span>
+        <h3>日本特許を扱える自作の分析基盤</h3>
+        <p>特許庁のデータを、自作のプログラムで処理します。特許の分類番号ではなく「技術の働き」で分野を分けて分析できます。</p>
       </div>
-      <div>
-        <span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#eye"/></svg></span>
-        <span class="big">作る側の目</span>
-        <h3><span class="nw">特許を</span><span class="nw">製造の視点で読む</span></h3>
+      <div class="reason">
+        <span class="big-k">作る側の目</span>
+        <h3>特許を製造の視点で読む</h3>
         <p>特許には、解こうとした課題と、その作り方が書かれています。開発・製造の経験から、御社の工程で再現できるかを見極めます。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CASE -->
-<section class="band bg-mist" id="case" aria-labelledby="case-h">
-  <div class="wrap">
-    <div class="sh">
-      <p class="eyebrow">Model case</p>
-      <h2 id="case-h"><span class="nw">モデルケース：</span><span class="nw">アルミ箔加工メーカーの</span><span class="nw">次の製品を、</span><span class="nw">特許から探す</span></h2>
-    </div>
-    <p class="case-note"><svg aria-hidden="true"><use href="assets/icons.svg#info"/></svg><span><b>実際の受注案件ではなく、進め方を示すための想定例です。</b>公開情報をもとに、実在の企業が特定されないよう内容を改変しています。特許の件数は実際の日本の登録特許を集計したものです。</span></p>
-    <div class="case">
-      <div class="panel p-left">
-        <h3><span class="nw">A社の技術と相性のよい</span><span class="nw">特許を絞り込み</span></h3>
-        <div class="fun">
-          <div class="row r1"><span class="lab">アルミ箔×グラビアの登録特許（全件から抽出）</span><div class="bar" style="width:100%"></div><span class="num">2,326<small>件</small></span></div>
-          <div class="dn" aria-hidden="true"><svg><use href="assets/icons.svg#down"/></svg>設備で絞る</div>
-          <div class="row r2"><span class="lab">A社の設備だけで納品できるもの</span><div class="bar" style="width:29.6%"></div><span class="num">689<small>件</small></span></div>
-          <div class="dn" aria-hidden="true"><svg><use href="assets/icons.svg#down"/></svg>工程で絞る</div>
-          <div class="row r3"><span class="lab">A社の工程で完結する製品案</span><div class="bar" style="width:3%;min-width:10px"></div><span class="num">9<small>案</small></span></div>
-        </div>
-        <div class="share">
-          <svg class="donut" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="15.9" fill="none" stroke="#ffffff" stroke-width="7"/><circle cx="21" cy="21" r="15.9" fill="none" stroke="#f28c28" stroke-width="7" stroke-dasharray="29.6 70.4" stroke-dashoffset="25" pathLength="100"/><text x="21" y="23.5" text-anchor="middle" font-size="7" font-weight="700" fill="#0f2a4a" font-family="Inter Tight,sans-serif">204</text></svg>
-          <span class="lab">689件のうち最も多かった用途</span>
-          <div class="v"><span class="num">204<small>件</small></span><span><b>電池関連</b>（外装材・集電体・キャパシタなど）</span></div>
-          <p class="note">件数は開発の活発さの目安で、市場の大きさではありません。</p>
-        </div>
+<!-- 6. 誰がやるのか -->
+<section class="sec sec-alt" id="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <p class="eyebrow">プロフィール</p>
+      <h2 class="sec-h" id="about-h">運営者について</h2>
+      <div class="prose">
+        <p class="lead">大手材料メーカーで開発職として働く技術者です。材料・プロセスの合理化、新製品の開発、特許の出願・調査・戦略まで、開発の仕事を一通り経験してきました。</p>
       </div>
-      <div class="panel">
-        <h3>お返しする内容</h3>
-        <ul class="dl">
-          <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#list"/></svg></span><b>技術の棚卸し</b><span>設備と得意技術を「刷る・焼く・塗る・貼る・守る」に整理し、強みの仮説を立てます。</span></li>
-          <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#chart"/></svg></span><b>用途別の内訳</b><span>作れる特許を用途ごとに数え、どこで開発が活発かを示します。</span></li>
-          <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#target"/></svg></span><b>製品候補と確かめる点</b><span>遮熱シートの表面材、カーボンコート集電箔など。候補は一つに決めつけず、確かめるべき点とセットでお返しします。</span></li>
-        </ul>
-        <div class="pdf">
-          <a class="btn line" href="files/kf-research-sample.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#pdf"/></svg><span><span class="nw">見本の資料を見る</span><span class="nw">（PDF・4ページ）</span></span></a>
-          <a class="btn" href="#contact">自社の場合を相談する<svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="band" id="about" aria-labelledby="about-h">
-  <div class="wrap two">
-    <div>
-      <p class="eyebrow">Profile</p>
-      <h2 id="about-h">運営者について</h2>
-      <p class="lead">大手材料メーカーで開発職として働く技術者です。材料・プロセスの合理化、新製品の開発、特許の出願・調査・戦略まで、開発の仕事を一通り経験してきました。</p>
-      <div class="why">
-        <span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#eye"/></svg></span>
-        <b>大事にしていること</b>
+      <div class="value">
+        <p class="vk">大事にしていること</p>
         <p>現場・現物・現実の「三現主義」。実際にお話を伺い、できれば現地で設備や製品を見ながら、やりたいことを一緒に形にします。</p>
       </div>
-      <p class="more"><a class="btn line" href="about/">運営者について詳しく見る<svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a></p>
+      <div class="quote">
+        <p class="qk">座右の銘</p>
+        <p class="qt">悩むことでひらめく</p>
+        <p>悩み抜いて準備を尽くしてから試作に臨むと、小さな手がかりを見逃さず次につなげられる。そんな経験から来ている言葉です。</p>
+      </div>
     </div>
-    <ul class="prof" aria-label="運営者のプロフィール">
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#briefcase"/></svg></span><span class="k">職歴</span><span class="v">大手材料メーカーの開発職。材料・プロセスの合理化、新製品の開発、特許出願・調査・戦略に従事</span></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#layers"/></svg></span><span class="k">得意な領域</span><span class="v">高分子の機能性材料、<span class="nw">ロール・ツー・ロール</span>の加工プロセス全般</span></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#cap"/></svg></span><span class="k">学位・資格</span><span class="v">修士（環境科学）、危険物取扱者（甲種）</span></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#code"/></svg></span><span class="k">分析環境</span><span class="v">Python、DuckDB／Polars による自作の特許分析基盤（日本特許 約2,047万件）</span></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#pin"/></svg></span><span class="k">拠点</span><span class="v">埼玉県（<span class="nw">関東圏は訪問、</span><span class="nw">オンラインは全国対応）</span></span></li>
-    </ul>
+    <table class="tbl prof">
+      <caption class="vh">運営者のプロフィール</caption>
+      <tbody>
+        <tr><th scope="row">職歴</th><td>大手材料メーカーの開発職。材料・プロセスの合理化、新製品の開発、特許の出願・調査・戦略に従事</td></tr>
+        <tr><th scope="row">得意な領域</th><td>高分子の機能性材料（フィルム状の製品）、<span class="nw">ロール・ツー・ロール</span>の加工プロセス全般</td></tr>
+        <tr><th scope="row">開発経験</th><td>特許の出願 3件、開発に関わった製品 4つ、プロジェクトリーダーとして進めた開発 2件</td></tr>
+        <tr><th scope="row">学位・資格</th><td>修士（環境科学）、危険物取扱者（甲種）</td></tr>
+        <tr><th scope="row">分析環境</th><td>Python、DuckDB／Polars による自作の特許分析基盤（日本特許 約2,047万件）</td></tr>
+        <tr><th scope="row">拠点</th><td>埼玉県</td></tr>
+      </tbody>
+    </table>
+    <div class="about-more"><a class="btn btn-sub btn-wide-sp" href="about/">運営者について詳しく見る</a></div>
   </div>
 </section>
 
-<!-- FLOW -->
-<section class="band bg-sky" id="flow" aria-labelledby="flow-h">
+<!-- 7. どう始めるか -->
+<section class="sec" id="flow" aria-labelledby="flow-h">
   <div class="wrap">
-    <div class="sh center">
-      <p class="eyebrow">Flow</p>
-      <h2 id="flow-h">進め方</h2>
-      <p class="lead">技術の詳細は、秘密保持契約（NDA）を結んでから伺います。</p>
+    <div class="sec-head">
+      <p class="eyebrow">進め方</p>
+      <h2 class="sec-h" id="flow-h">無料相談から、<em class="mk-b nw">5つの手順</em>で進めます</h2>
+      <p class="intro">技術の詳細は、<span class="nw">秘密保持契約（NDA）を</span><span class="nw">結んでから伺います。</span></p>
     </div>
-    <ol class="steps">
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#chat"/></svg></span><span class="s">STEP 1</span><b>無料相談</b><p>お困りごとと、求めていることを伺います。費用はかかりません。</p></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#sign"/></svg></span><span class="s">STEP 2</span><b>秘密保持契約</b><p>技術情報を伺う前に NDA を結びます。</p></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#ear"/></svg></span><span class="s">STEP 3</span><b>ヒアリング</b><p>加工技術、設備、取引先、これまでの取り組みを詳しく伺います。</p></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#proposal"/></svg></span><span class="s">STEP 4</span><b>ご提案</b><p>進め方、範囲、お見積りをご提示します。</p></li>
-      <li><span class="ic"><svg aria-hidden="true"><use href="assets/icons.svg#gear"/></svg></span><span class="s">STEP 5</span><b>実施</b><p>調査・提案・伴走を進め、節目ごとにご報告します。</p></li>
+    <ol class="flow">
+      <li><b>無料相談</b><p>お困りごとと、求めていることを伺います。費用はかかりません。</p></li>
+      <li><b>秘密保持契約</b><p>技術情報を伺う前に、<span class="nw">秘密保持契約（NDA）を</span>結びます。</p></li>
+      <li><b>ヒアリング</b><p>加工技術、設備、取引先、これまでの取り組みを詳しく伺います。</p></li>
+      <li><b>ご提案</b><p>進め方、範囲、お見積りを<span class="nw">ご提示します。</span></p></li>
+      <li><b>実施</b><p>調査・提案・伴走を進め、節目ごとにご報告します。</p></li>
     </ol>
-    <div class="mode">
-      <span><svg aria-hidden="true"><use href="assets/icons.svg#car"/></svg>関東圏は訪問、オンラインは全国対応</span>
-      <span><svg aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>その他の地域への訪問はご相談ください</span>
-    </div>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="band" id="faq" aria-labelledby="faq-h">
-  <div class="wrap two">
+<!-- 8. 不安の解消 -->
+<section class="sec sec-alt" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
     <div>
-      <p class="eyebrow">FAQ</p>
-      <h2 id="faq-h">よくある質問</h2>
-      <p class="lead">ここにないことも、無料相談でお気軽にお尋ねください。</p>
-      <p style="margin-top:24px"><a class="btn" href="#contact">無料相談を申し込む</a></p>
-      <svg class="sec-ill" viewBox="0 0 340 220" aria-hidden="true"><circle cx="300" cy="40" r="4" fill="#f28c28"/><circle cx="24" cy="190" r="6" fill="#e8f0f9"/><circle cx="318" cy="180" r="10" fill="#e8f0f9"/><path d="M30 30h170a20 20 0 0120 20v60a20 20 0 01-20 20H90l-34 26v-26H30a20 20 0 01-20-20V50a20 20 0 0120-20z" fill="#0f2a4a"/><text x="52" y="98" font-family="Inter Tight,sans-serif" font-weight="700" font-size="44" fill="#ffffff">Q</text><path d="M96 72h96M96 92h70" stroke="#9cc3ef" stroke-width="8" stroke-linecap="round"/><path d="M140 110h170a20 20 0 0120 20v50a20 20 0 01-20 20h-30v24l-30-24H140a20 20 0 01-20-20v-50a20 20 0 0120-20z" fill="#f28c28"/><text x="290" y="172" font-family="Inter Tight,sans-serif" font-weight="700" font-size="40" fill="#0f2a4a" text-anchor="middle">A</text><path d="M146 144h104M146 164h80" stroke="#fdebd7" stroke-width="8" stroke-linecap="round"/></svg>
+      <p class="eyebrow">よくある質問</p>
+      <h2 class="sec-h" id="faq-h">ご相談の前によく聞かれること</h2>
+      <p class="intro">ここにないことも、無料相談でお気軽にお尋ねください。</p>
+      <div class="btn-row pc-only"><a class="btn" href="#contact">無料で相談する</a></div>
     </div>
     <div class="faq">
-      <details open><summary>費用はどのくらいかかりますか</summary><p>無料相談でご要望を伺ってから、内容に合わせてお見積りします。無料相談だけで終わっても費用はかかりません。</p></details>
-      <details><summary>まだ何も決まっていない段階でも相談できますか</summary><p>はい。何から始めればよいか分からない、という段階からのご相談を歓迎します。どんなことが求められているかを伺うことが、最初の一歩になります。</p></details>
-      <details><summary>自社の技術情報を話すのが心配です</summary><p>技術の詳細は、秘密保持契約（NDA）を結んでから伺います。無料相談では、お話しいただける範囲で構いません。</p></details>
-      <details><summary>遠方でも依頼できますか</summary><p>はい。オンラインであれば全国対応です。訪問は関東圏で行い、その他の地域への訪問はご相談ください。</p></details>
-      <details><summary>特許の有効性の判断や出願もお願いできますか</summary><p>いいえ。弁理士ではないため、特許の有効性や権利範囲の判断、侵害の鑑定、出願の代理は行いません。これらが必要な場合は、弁理士へのご相談をおすすめします。当方は、特許を技術情報として読み、開発テーマ探しに活かすことを担当します。</p></details>
-      <details><summary>特定の分野・材料しか対応できませんか</summary><p>専門は高分子材料の開発ですが、特許の分析は分野を問わず行えます。御社の加工技術に合わせて、無料相談で対応できるかをお伝えします。</p></details>
+      <details open><summary>費用はどのくらいかかりますか</summary><p class="a">無料相談でご要望を伺ってから、内容に合わせてお見積りします。無料相談だけで終わっても、費用はかかりません。</p></details>
+      <details><summary>まだ何も決まっていない段階でも相談できますか</summary><p class="a">はい。何から始めればよいか分からない、という段階からのご相談を歓迎します。どんなことが求められているかを伺うことが、最初の一歩になります。</p></details>
+      <details><summary>自社の技術情報を話すのが心配です</summary><p class="a">技術の詳細は、秘密保持契約（NDA）を結んでから伺います。無料相談では、お話しいただける範囲で構いません。</p></details>
+      <details><summary>遠方でも依頼できますか</summary><p class="a">はい。関東圏は訪問し、その他の地域への訪問はご相談ください。オンラインであれば全国対応です。</p></details>
+      <details><summary>特許の有効性の判断や出願もお願いできますか</summary><p class="a">いいえ。弁理士ではないため、特許の有効性や権利範囲の判断、侵害の鑑定、出願の代理は行いません。これらが必要な場合は、弁理士へのご相談をおすすめします。当方は、特許を技術情報として読み、開発テーマ探しに活かすことを担当します。</p></details>
+      <details><summary>特定の分野・材料しか対応できませんか</summary><p class="a">専門は高分子材料の開発ですが、特許の分析は分野を問わず行えます。御社の加工技術に合わせて、対応できるかを無料相談でお伝えします。</p></details>
+      <div class="btn-row sp-only"><a class="btn btn-wide-sp" href="#contact">無料で相談する</a></div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-<section class="band bg-navy dots" id="contact" aria-labelledby="contact-h">
-  <div class="wrap fwrap">
-    <div class="side">
-      <p class="eyebrow">Contact</p>
-      <h2 id="contact-h">無料相談のお申し込み</h2>
-      <p>下記のフォームからお送りください。内容を確認のうえ、ご連絡します。メールでも受け付けています。</p>
-      <p class="mailline"><svg aria-hidden="true"><use href="assets/icons.svg#mail"/></svg><span><span class="nw">メール：</span><a class="nw" href="mailto:ip.dev-compass@outlook.com">ip.dev-compass@outlook.com</a></span></p>
-      <ul>
-        <li><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>相談は無料です</span></li>
-        <li><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><span class="nw">関東圏は訪問、</span><span class="nw">オンラインは全国対応</span><span class="nw">（その他の地域への訪問は</span><span class="nw">ご相談ください）</span></span></li>
-        <li><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span>技術の詳細は NDA 締結後に伺います</span></li>
+<!-- 9. 相談 -->
+<section class="sec contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow pill">無料相談</p>
+      <h2 class="sec-h" id="contact-h">無料相談のお申し込み</h2>
+      <p class="intro">フォームからお送りください。内容を確認のうえ、ご連絡します。メールでも受け付けています。</p>
+      <p class="mailline">メール：<a href="mailto:ip.dev-compass@outlook.com">ip.dev-compass@outlook.com</a></p>
+      <ul class="checks">
+        <li>相談は無料です</li>
+        <li><span><span class="nw">関東圏は訪問、</span><span class="nw">その他の地域への訪問はご相談、</span><span class="nw">オンラインは全国対応です</span></span></li>
       </ul>
     </div>
-    <form id="cf" novalidate>
+    <form class="form" id="cf" novalidate>
       <div class="row">
-        <div><label for="company">会社名<span class="req">必須</span></label><input type="text" id="company" name="company" autocomplete="organization" required></div>
-        <div><label for="name">お名前<span class="req">必須</span></label><input type="text" id="name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="company"><span class="lb">会社名</span><span class="req">必須</span></label><input type="text" id="company" name="company" autocomplete="organization" required></div>
+        <div class="fld"><label for="name"><span class="lb">お名前</span><span class="req">必須</span></label><input type="text" id="name" name="name" autocomplete="name" required></div>
       </div>
       <div class="row">
-        <div><label for="email">メールアドレス<span class="req">必須</span></label><input type="email" id="email" name="email" autocomplete="email" required></div>
-        <div><label for="tel">電話番号<span class="opt">任意</span></label><input type="tel" id="tel" name="tel" autocomplete="tel"></div>
+        <div class="fld"><label for="email"><span class="lb">メールアドレス</span><span class="req">必須</span></label><input type="email" id="email" name="email" autocomplete="email" required></div>
+        <div class="fld"><label for="tel"><span class="lb">電話番号</span><span class="opt">任意</span></label><input type="tel" id="tel" name="tel" autocomplete="tel"></div>
       </div>
-      <div><label for="msg">ご相談内容<span class="req">必須</span></label><textarea id="msg" name="msg" required placeholder="例：金属のプレス加工をしています。自社製品を持ちたいが、何を作ればよいか分からない。"></textarea></div>
+      <div class="fld"><label for="msg"><span class="lb">ご相談内容</span><span class="req">必須</span></label><textarea id="msg" name="msg" required placeholder="例：金属のプレス加工をしています。自社製品を持ちたいが、何を作ればよいか分からない。"></textarea></div>
       <fieldset>
         <legend>希望の形式</legend>
         <div class="chips">
@@ -384,35 +399,63 @@
           <label><input type="radio" name="src" id="src-other" value="その他">その他</label>
         </div>
       </fieldset>
-      <p class="note-privacy">お送りいただいた情報は、ご相談への対応にのみ使います。詳しくは<a href="privacy/">プライバシーポリシー</a>をご覧ください。</p>
+      <p class="note-privacy">お送りいただいた情報は、ご相談への対応にのみ使います。詳しくは<a class="nw" href="privacy/">プライバシーポリシー</a>をご覧ください。</p>
       <div class="status" id="status" role="status" aria-live="polite"></div>
-      <div><button class="btn lg" type="submit">無料相談を申し込む</button></div>
+      <div class="submit"><button class="btn" type="submit">無料で相談する</button></div>
+      <p class="send-note" id="send-note">送信すると、入力内容を書き込んだメールの下書きが開きます。内容を確かめて、そのまま送ってください。</p>
     </form>
   </div>
 </section>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <div><b><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="8" width="14" height="14" rx="2" fill="none" stroke="#ffffff" stroke-width="2.5"/><rect x="12" y="4" width="14" height="14" rx="2" fill="none" stroke="#f28c28" stroke-width="2.2" stroke-dasharray="6 2 1.5 2"/></svg>KF Research</b>加工メーカーの新製品開発を、特許と開発経験から支援します。</div>
-    <div>関東圏は訪問、オンラインは全国対応<br><a href="#contact">無料相談のお申し込み</a><br>メール：<a href="mailto:ip.dev-compass@outlook.com">ip.dev-compass@outlook.com</a><br><a href="privacy/">プライバシーポリシー</a></div>
-    <div class="copy">© 2026 KF Research</div>
+    <div class="ft">
+      <div>
+        <a class="logo" href="./">
+          <svg viewBox="0 0 588 118" width="140" height="28" role="img" aria-label="MI Research" focusable="false"><path fill="#1a1c21" fill-rule="evenodd" d="M0 28H90V118H0Z M11 39V107H79V39Z"/><path class="accent" fill="#e4351e" d="M51 0H123V72H97V61H112V11H62V21H51Z"/><path fill="#1a1c21" d="M158.43 94V39.4H170.05L185.96 62.96L201.87 39.4H213.42V94H202.81V56.09L185.96 80.9L169.11 56.17V94Z M225.27 94V39.4H235.96V94Z M266.38 94V39.4H286.66Q292.43 39.4 296.88 41.66Q301.32 43.92 303.82 47.86Q306.32 51.8 306.32 57.03Q306.32 62.41 303.43 66.5Q300.54 70.6 295.86 72.71L308.5 94H296.41L285.26 74.66Q284.79 74.66 284.28 74.66Q283.77 74.66 283.23 74.66H277.07V94ZM277.07 64.91H286.74Q289.16 64.91 291.07 63.89Q292.98 62.88 294.11 61.08Q295.24 59.29 295.24 57.03Q295.24 53.52 292.71 51.33Q290.17 49.15 286.19 49.15H277.07Z M332.84 94.94Q327.06 94.94 322.62 92.32Q318.17 89.71 315.64 85.11Q313.1 80.51 313.1 74.5Q313.1 68.49 315.71 63.89Q318.33 59.29 322.89 56.68Q327.45 54.06 333.38 54.06Q338.53 54.06 342.86 56.75Q347.19 59.45 349.8 64.63Q352.41 69.82 352.41 77.23H323.87Q324.26 81.13 327.22 83.43Q330.18 85.73 333.93 85.73Q337.13 85.73 339.15 84.37Q341.18 83 342.27 80.82L351.48 84.41Q349.84 87.68 347.23 90.06Q344.61 92.44 341.03 93.69Q337.44 94.94 332.84 94.94ZM324.41 69.59H341.26Q341.03 67.17 339.7 65.69Q338.37 64.2 336.58 63.5Q334.79 62.8 333.07 62.8Q331.43 62.8 329.52 63.46Q327.61 64.13 326.17 65.61Q324.72 67.09 324.41 69.59Z M373.01 94.94Q369.26 94.94 365.99 93.81Q362.71 92.67 360.21 90.53Q357.72 88.38 356.31 85.26L365.13 81.21Q366.3 83.08 368.33 84.44Q370.35 85.81 373.01 85.81Q375.58 85.81 376.98 85.07Q378.39 84.33 378.39 82.92Q378.39 81.52 377.26 80.86Q376.13 80.19 374.18 79.73L370.59 78.79Q364.97 77.31 361.74 74.07Q358.5 70.83 358.5 66.62Q358.5 60.62 362.36 57.34Q366.22 54.06 373.32 54.06Q376.98 54.06 380.14 55.16Q383.3 56.25 385.56 58.2Q387.83 60.15 388.68 62.72L380.18 66.62Q379.64 65.06 377.53 64.09Q375.42 63.11 373.32 63.11Q371.21 63.11 370.08 64.01Q368.95 64.91 368.95 66.47Q368.95 67.48 370.04 68.14Q371.13 68.81 373.16 69.27L378.23 70.52Q382.05 71.46 384.36 73.53Q386.66 75.59 387.71 78.13Q388.76 80.66 388.76 83.08Q388.76 86.59 386.69 89.28Q384.63 91.97 381.08 93.45Q377.53 94.94 373.01 94.94Z M412.4 94.94Q406.62 94.94 402.18 92.32Q397.73 89.71 395.2 85.11Q392.66 80.51 392.66 74.5Q392.66 68.49 395.27 63.89Q397.89 59.29 402.45 56.68Q407.01 54.06 412.94 54.06Q418.09 54.06 422.42 56.75Q426.75 59.45 429.36 64.63Q431.97 69.82 431.97 77.23H403.43Q403.82 81.13 406.78 83.43Q409.74 85.73 413.49 85.73Q416.69 85.73 418.71 84.37Q420.74 83 421.83 80.82L431.04 84.41Q429.4 87.68 426.79 90.06Q424.17 92.44 420.59 93.69Q417 94.94 412.4 94.94ZM403.97 69.59H420.82Q420.59 67.17 419.26 65.69Q417.93 64.2 416.14 63.5Q414.35 62.8 412.63 62.8Q410.99 62.8 409.08 63.46Q407.17 64.13 405.73 65.61Q404.28 67.09 403.97 69.59Z M450.62 94.94Q443.6 94.94 439.74 91.82Q435.87 88.7 435.87 83Q435.87 76.76 440.05 73.6Q444.22 70.44 451.79 70.44H460.99Q460.44 66.86 458.73 64.94Q457.01 63.03 453.81 63.03Q451.32 63.03 449.29 64.13Q447.26 65.22 445.86 67.48L436.81 64.36Q437.9 61.86 440.01 59.48Q442.11 57.11 445.51 55.59Q448.9 54.06 453.81 54.06Q459.74 54.06 463.68 56.33Q467.62 58.59 469.53 62.68Q471.44 66.78 471.36 72.39L471.13 94H461.54L461.38 89.48Q459.9 92.13 457.21 93.53Q454.52 94.94 450.62 94.94ZM452.33 86.36Q454.83 86.36 456.86 85.19Q458.88 84.02 460.05 82.14Q461.22 80.27 461.22 78.24V78.09H455.37Q450.3 78.09 448.35 79.3Q446.4 80.51 446.4 82.69Q446.4 84.41 447.96 85.38Q449.52 86.36 452.33 86.36Z M479.55 94V55H489.85V62.18Q492.27 58.51 495.97 56.68Q499.68 54.84 503.66 54.84V64.83Q500.07 64.83 496.91 65.69Q493.75 66.54 491.8 68.49Q489.85 70.44 489.85 73.49V94Z M527.91 94.94Q521.83 94.94 517.07 92.32Q512.31 89.71 509.66 85.07Q507.01 80.43 507.01 74.5Q507.01 68.49 509.66 63.89Q512.31 59.29 516.99 56.68Q521.67 54.06 527.76 54.06Q533.61 54.06 538.44 56.95Q543.28 59.84 545.46 65.3L535.79 68.73Q534.7 66.47 532.4 65.1Q530.1 63.74 527.29 63.74Q524.4 63.74 522.22 65.1Q520.04 66.47 518.79 68.88Q517.54 71.3 517.54 74.5Q517.54 77.7 518.79 80.08Q520.04 82.46 522.3 83.86Q524.56 85.26 527.45 85.26Q530.25 85.26 532.56 83.78Q534.86 82.3 535.95 79.88L545.7 83.31Q543.44 88.85 538.64 91.89Q533.84 94.94 527.91 94.94Z M551.78 94V39.4H562.08V59.99Q564.03 57.11 566.91 55.59Q569.8 54.06 573.39 54.06Q578.07 54.06 581.31 55.94Q584.54 57.81 586.26 61.75Q587.97 65.69 587.97 71.93V94H577.68V74.03Q577.68 70.05 576.74 67.87Q575.81 65.69 574.17 64.71Q572.53 63.74 570.35 63.74Q566.37 63.66 564.22 66.15Q562.08 68.65 562.08 73.56V94Z"/></svg>
+        </a>
+        <p class="foot-lead"><span class="nw">加工メーカーの新製品開発を、</span><span class="nw">特許と開発経験から支援します。</span></p>
+      </div>
+      <div>
+        <h2>このページ</h2>
+        <ul>
+          <li><a href="#service">できること</a></li>
+          <li><a href="#case">モデルケース（想定例）</a></li>
+          <li><a href="#flow">進め方</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>お問い合わせ</h2>
+        <ul>
+          <li><a href="#contact">無料相談のお申し込み</a></li>
+          <li><a href="mailto:ip.dev-compass@outlook.com">ip.dev-compass@outlook.com</a></li>
+          <li><a href="about/">運営者について</a></li>
+          <li><a href="privacy/">プライバシーポリシー</a></li>
+        </ul>
+        <p class="area-s"><span class="nw">関東圏は訪問、</span><span class="nw">その他の地域への訪問はご相談、</span><span class="nw">オンラインは全国対応</span></p>
+      </div>
+    </div>
+    <p class="copy">© 2026 MI Research</p>
   </div>
 </footer>
 
 <script>
-// フォームの送信先。Formspree などのURLを入れると、そこへ送信します。空のときはメールソフトを開きます。
+// フォームの送信先。Formspree などのURLを入れると、そこへ送信します。空のときはメールソフトの下書きを開きます。
 const FORM_ENDPOINT = '';
 const MAIL_TO = 'ip.dev-compass@outlook.com';
 {
   const f = document.getElementById('cf');
   const st = document.getElementById('status');
+  if (FORM_ENDPOINT) document.getElementById('send-note').hidden = true;
+  const labelOf = el => { const l = f.querySelector('label[for="' + el.id + '"] .lb'); return l ? l.textContent : el.name; };
   f.addEventListener('submit', e => {
     e.preventDefault();
     const miss = [...f.querySelectorAll('[required]')].filter(el => !el.value.trim());
     const em = document.getElementById('email');
     if (miss.length) {
-      st.textContent = '未入力の必須項目があります：' + miss.map(el => f.querySelector('label[for="' + el.id + '"]').firstChild.textContent).join('、');
+      st.textContent = '未入力の必須項目があります：' + miss.map(labelOf).join('、');
       st.classList.add('show');
       miss[0].focus();
       return;
