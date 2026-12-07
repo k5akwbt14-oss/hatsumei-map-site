@@ -1,7 +1,7 @@
-/* MI Research 共通スクリプト（mi.css と組で使う。古いページは site.js のまま）
+/* MI Research 共通スクリプト（mi.css と組で使う。全ページ共通）
    1) 見出し・ボタン・短いラベルだけを文節に近い単位で折り返す（本文の段落は対象外）。
       「ひらがな（または句読点）の直後に漢字・カタカナ・英数字が来る位置」に <wbr> を入れ、
-      .ph（word-break:keep-all）を付ける。仕組みは site.js と同じ。
+      .ph（word-break:keep-all）を付ける。
    2) スマホ幅のメニュー開閉。
    JS が無くても内容は読める（メニューは開いた状態で並ぶ）。 */
 (function () {
@@ -50,7 +50,7 @@
     }
   }
   /* 文節で折る対象（見出し・ボタン・短いラベル・引用） */
-  var TARGET = 'h1,h2,h3,.eyebrow,.tag,.btn,.checks li,.fact .k,.fact .n,.trio .t,.worries li,.solve .big,.solve .big2,.step .res,.out .ttl,.out .ol,.cands b,.cands .chk,.docs dt,.bars .lb,.fun .lab,.fun .dn,.pg-list .c,.quote .qt,.flow b,summary,.cta-band .t,.doc figcaption .ttl,.case-note b,.form label,.form legend,.gnav a';
+  var TARGET = 'h1,h2,h3,.eyebrow,.tag,.btn,.checks li,.fact .k,.fact .n,.trio .t,.worries li,.solve .big,.solve .big2,.step .res,.out .ttl,.out .ol,.cands b,.cands .chk,.docs dt,.bars .lb,.fun .lab,.fun .dn,.pg-list .c,.quote .qt,.flow b,summary,.cta-band .t,.doc figcaption .ttl,.case-note b,.form label,.form legend,.gnav a,.pull,.motto .qt,.tl b,.vals dt,.kw li,.tags li,.qa dt,.prof-h';
   function run() {
     var els = document.querySelectorAll(TARGET);
     for (var i = 0; i < els.length; i++) { walk(els[i]); els[i].classList.add('ph'); }

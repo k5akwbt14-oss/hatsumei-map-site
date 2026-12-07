@@ -16,12 +16,10 @@
   --ink:#202226;--sub:#4a4a4a;
   --pri:#2563c9;--pri-dark:#1d4fa3;--pri-ink:#2158b8;--tint:#eaf1fd;
   --stage:#ffdb22;--hl:#ffe066;--cream:#fffbea;
-  --logo-ink:#1a1c21;--logo-accent:#e4351e;   /* ロゴの差し色。青にするなら var(--pri) */
+  --logo-ink:#1a1c21;--logo-accent:#e4351e;   /* ロゴの差し色（赤に決定 2026-12） */
   --hd-h:64px;
   --r:12px;
 }
-/* 確認用（?logo=a2 で差し色を主色の青にする）。差し色が決まったら消す */
-[data-logo=a2]{--logo-accent:var(--pri)}
 
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:calc(var(--hd-h) + 16px);-webkit-text-size-adjust:100%}
@@ -426,3 +424,141 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
   .ft ul{display:flex;flex-wrap:wrap;column-gap:24px}
   .site-footer{padding:40px 0 24px}
 }
+
+/* ======================================================================
+   下層ページ（運営者について・プライバシーポリシー・404）
+   トップにない部品名だけを使う（トップの見た目は変えない）。
+   ====================================================================== */
+/* 今いるページ（下層のメニューで「運営者について」など） */
+.gnav a[aria-current="page"]{color:var(--pri-ink);font-weight:700;box-shadow:inset 0 -3px 0 var(--pri)}
+@media(max-width:1023px){.gnav a[aria-current="page"]{box-shadow:inset 4px 0 0 var(--pri);padding-left:14px}}
+.ft ul a[aria-current="page"]{color:var(--pri-ink);font-weight:700}
+
+/* ページの頭（淡いグレーの面。トップのヒーローと同じ地） */
+.page-head{background:var(--bg2);border-bottom:1px solid var(--line);padding:8px 0 48px}
+@media(min-width:900px){.page-head{padding:16px 0 64px}}
+.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;font-size:14px;color:var(--sub);margin-bottom:16px}
+.crumb a{display:inline-flex;align-items:center;min-height:44px}
+.crumb li+li::before{content:"›";margin-right:8px}
+.page-head h1{font-size:clamp(28px,2vw + 18px,40px);letter-spacing:.01em}
+.page-head .lead{margin-top:20px;color:var(--sub);max-width:38em}
+.ph-grid{display:grid;gap:32px}
+@media(min-width:900px){.ph-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);column-gap:56px;align-items:start}}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.kw li{font-size:14px;font-weight:700;line-height:1.5;padding:6px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.prof-h{font-size:15px;font-weight:700;color:var(--pri-ink);margin-bottom:8px}
+@media(min-width:900px){.prof-box{padding-top:8px}}
+.facts-num .v{font-size:36px}
+.facts-num .v small{font-size:16px}
+@media(min-width:900px){.facts-num .fact{padding:12px 24px 16px}}
+
+/* 左に見出し、右に本文の2列 */
+.two{display:grid;gap:24px}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);column-gap:56px;align-items:start}}
+.two .sec-head{margin-bottom:0}
+/* 引用（青の縦線。本文より大きく） */
+.pull{font-size:clamp(20px,1vw + 15px,24px);font-weight:700;line-height:1.7;border-left:4px solid var(--pri);padding:2px 0 2px 20px;margin-bottom:24px;max-width:22em}
+
+/* 専門性（白いカード3枚） */
+.cards3{display:grid;gap:16px}
+@media(min-width:900px){.cards3{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+.xp{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+@media(min-width:900px){.xp{padding:28px}}
+.xp h3{font-size:19px;margin-bottom:12px}
+.xp p{line-height:1.85}
+.xp .note{margin-top:12px}
+.ticks li{position:relative;padding-left:20px;line-height:1.75}
+.ticks li+li{margin-top:8px}
+.ticks li::before{content:"";position:absolute;left:2px;top:.68em;width:8px;height:8px;border-radius:50%;background:var(--pri)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags li{font-size:15px;font-weight:700;line-height:1.6;padding:4px 12px;border-radius:6px;background:var(--tint)}
+.xp .bignum{font-size:32px;font-weight:700;line-height:1.3;color:var(--pri-ink);font-feature-settings:"tnum";margin-bottom:8px}
+.xp .bignum small{font-size:16px;margin-left:2px}
+.xp .bignum .k{display:block;font-size:14px;color:var(--sub)}
+
+/* 経歴（縦の年表。年は書かない） */
+.tl li{position:relative;padding:0 0 28px 36px}
+.tl li::before{content:"";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:50%;border:3px solid var(--pri);background:var(--bg);box-sizing:border-box}
+.tl li::after{content:"";position:absolute;left:8px;top:28px;bottom:2px;width:2px;background:var(--line)}
+.tl li:last-child{padding-bottom:0}
+.tl li:last-child::after{display:none}
+.tl li.now::before{background:var(--pri)}
+.tl b{display:block;font-size:18px;line-height:1.6}
+.tl .d{display:block;color:var(--sub);margin-top:4px;max-width:36em}
+
+/* 開発の進め方（STEP の番号はトップの「できること」と同じ見せ方） */
+.way{display:grid;gap:16px}
+@media(min-width:900px){.way{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+.way li{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--pri);border-radius:var(--r);padding:24px}
+.way .no{font-size:32px;font-weight:700;line-height:1;color:var(--pri-ink);font-feature-settings:"tnum";margin-bottom:12px}
+.way .no small{display:block;font-size:13px;letter-spacing:.08em;margin-bottom:4px}
+.way h3{font-size:20px}
+.way p:last-child{margin-top:8px;color:var(--sub);line-height:1.85}
+
+/* 大切にしていること（左に言葉、右に説明の行） */
+.vals{margin:0}
+.vals div{display:grid;gap:4px;padding:20px 0;border-bottom:1px solid var(--line)}
+.vals div:first-child{border-top:1px solid var(--line)}
+@media(min-width:900px){.vals div{grid-template-columns:13em minmax(0,1fr);column-gap:40px;padding:24px 0}}
+.vals dt{font-size:20px;font-weight:700;line-height:1.5}
+.vals dd{margin:0;max-width:38em}
+
+/* 人となり（座右の銘は黄の面。このページの黄の面はここだけ。文字は黒系 #202226） */
+.motto{background:var(--stage);border-radius:var(--r);padding:24px;margin-top:24px}
+@media(min-width:900px){.motto{padding:32px}}
+.motto .qk{font-size:14px;font-weight:700}
+.motto .qt{font-size:clamp(24px,1.4vw + 18px,32px);font-weight:700;line-height:1.4;margin-top:4px}
+.motto .qd{margin-top:12px;line-height:1.85}
+.qa{margin:0}
+.qa div{padding:16px 0;border-bottom:1px solid var(--line)}
+.qa div:first-child{padding-top:0}
+.qa div:last-child{border-bottom:0}
+.qa dt{font-size:15px;font-weight:700;color:var(--pri-ink)}
+.qa dd{margin:4px 0 0;max-width:38em}
+
+/* ページ末の相談 */
+.sec-end{padding-top:0}
+.cta-end .t{font-size:clamp(20px,1vw + 15px,24px);line-height:1.5}
+.cta-end .s{max-width:34em}
+.cta-end .mailline{margin-top:4px}
+.cta-end .btns{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:520px){.cta-end .btns{width:100%}.cta-end .btns .btn{width:100%}}
+
+/* プライバシーポリシー（読み物。1行は約38字まで） */
+.legal{max-width:38em}
+.legal>p:first-child{font-size:inherit}
+.legal h2{font-size:20px;margin-top:48px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.legal h2:first-of-type{margin-top:40px}
+.legal p,.legal ul{margin-top:16px}
+.legal ul li{position:relative;padding-left:20px}
+.legal ul li+li{margin-top:4px}
+.legal ul li::before{content:"";position:absolute;left:2px;top:.75em;width:6px;height:6px;border-radius:50%;background:var(--ink)}
+.legal .date{margin-top:48px;color:var(--sub);font-size:15px}
+.legal .mail a{display:inline-flex;align-items:center;min-height:44px;word-break:break-all}
+
+/* 404 */
+.nf{background:var(--bg2);padding:48px 0 80px;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.nf{padding:96px 0 128px}}
+.nf h1{font-size:clamp(28px,2vw + 18px,40px)}
+.nf .lead{margin-top:16px;color:var(--sub);max-width:38em}
+.nf .btn-row{margin-top:32px}
+@media(max-width:520px){.nf .btn{width:100%}}
+.nf-links{display:flex;flex-wrap:wrap;column-gap:24px;margin-top:24px;font-size:15px}
+.nf-links a{display:inline-flex;align-items:center;min-height:44px}
+
+@media(max-width:899px){
+  .xp,.way li{padding:20px}
+  .vals dt{font-size:19px}
+  .tl li{padding-bottom:24px}
+}
+@media(max-width:899px){
+  .kw li{font-size:13px;padding:4px 10px}
+  .facts-num .fact{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:12px 20px}
+  .facts-num .fact .k{font-size:15px;color:var(--ink)}
+  .facts-num .v{font-size:28px;flex:none}
+  .way .no{display:flex;align-items:baseline;gap:8px;font-size:28px;margin-bottom:8px}
+  .way .no small{display:inline;margin:0}
+}
+.xp p,.ticks,.motto .qd,.cta-end .s{max-width:38em}
+.sec-legal{padding-top:40px}@media(min-width:900px){.sec-legal{padding-top:56px}}
+@media(max-width:899px){.page-head .tag .sep{display:none}.page-head .tag .nw{display:block}}
