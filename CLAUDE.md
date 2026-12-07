@@ -11,7 +11,7 @@
 - `site/` が公開フォルダ（ビルド不要の静的HTML/CSS/JS）。このフォルダの中身がそのまま公開される。
   - `site/index.html` トップ（無料相談フォームを含む）、`site/about/` 運営者について、`site/privacy/`、`site/404.html`
   - ブランチ `mi-research` 以降: `site/assets/mi.css` 共通スタイル、`site/assets/mi.js` 改行の調整・スマホのメニュー・フォーム、`site/assets/mi-logo.svg`・`mi-mark.svg` ロゴ、`site/assets/og.png` URLを送ったときに出る画像（1200×630）、`site/files/mi-research-sample.pdf` 見本PDF（4ページ）
-  - 本番（`main`）は `mi-research` を入れるまで古い作り（`site/assets/site.css`・`site.js`・`icons.svg`、`site/files/kf-research-sample.pdf`）のまま
+  - 古い作り（`site/assets/site.css`・`site.js`・`icons.svg`、`site/files/kf-research-sample.pdf`）は 2026-12-07 の本番反映で消えた。見たいときは `git show 6aa0c04:site/...`
   - `site/_redirects` 旧サイトのURLを新サイトへ転送（`mi-research` で旧PDFのURL→新PDF の1行を追加。改行は LF にそろえる）
 - `legacy-site/` 旧サイト（Patent Compass、記事メディア）の保存。触らない。復元方法は `legacy-site/README.md`。
 - 公開は Cloudflare Pages のプロジェクト `hatsumei-map-site`。GitHub の `main` と連携し、push すると自動で本番（hatsumei-map.com と www）に反映される。ビルドコマンドなし、出力ディレクトリ `site`。
@@ -27,7 +27,7 @@
 - 製品分野はぼかす（「高分子の機能性材料（フィルム状の製品）」まで。ろ過膜・フィルターなどは書かない）。ロール・ツー・ロール全般は対応可と書いてよい。
 - 対応エリア: 関東圏は訪問、その他の地域への訪問はご相談、オンラインは全国対応。
 - 窓口はフォーム（メール下書き方式）とメールアドレスの併記。
-- サイト名は「MI Research」（2026-12-07 に本人が「KF Research」から変更）。本番（`main`）の各ページ・見本PDFのファイル名とリンクは、まだ KF Research のまま。ブランチ `mi-research` では全ページ差し替え済み（`git grep -n -i "KF Research\|kf-research" -- site` で残るのは `_redirects` の転送元1行だけ。`legacy-site/` は対象外）。
+- サイト名は「MI Research」（2026-12-07 に本人が「KF Research」から変更）。本番も全ページ・見本PDFを MI Research に差し替え済み（`git grep -n -i "KF Research\|kf-research" -- site` で残るのは `_redirects` の転送元1行だけ。`legacy-site/` は対象外）。
 - ロゴは案A（黒い線の正方形に、赤い線のかぎ形が右上で重なる）に決定（2026-12-07。案Bは黒一色の「MI」で不採用）。SVG に起こしたものが `docs/logo/`（`logo-a-mark.svg`、`logo-b-mark.svg`、横組み、文字をアウトライン化した版、タブ用の簡略版 `logo-*-icon-16.svg`、元画像 `source.webp`、見比べ `logo-compare.png`）。文字の書体は Figtree 700、黒 #1a1c21、赤 #e4351e。A の赤の部分は `class="accent"` で色を差し替えられる。
 - 受注実績があるように読める表現は使わない（例:「選ばれる理由」ではなく「お役に立てる理由」「強み」）。
 - 支援の例は実際の案件ではなく「モデルケース（想定例）」と明記する。見本PDFは実在の会社（モデルは三光アルミ）が特定されない形を保つ（所在地・従業員数・創業・売上・親会社・工場計画などは書かない）。
@@ -55,7 +55,8 @@
 
 ## 現状（2026-12-07）と次の作業
 
-- 本番（`main`）: 図面風デザインのトップ、運営者紹介ページ（/about/）、見本PDF、モデルケース（A社）が入った状態。ただし `main` には次の古い表現が残っている: 「選ばれる理由」、「支援の例」（モデルケースの明記が弱い）。次の作り直しで直す。
+- **本番（`main`）: 2026-12-07 に、本人の了承と「反映して」の指示を受けて、ブランチ `mi-research`（配色B・ロゴA・MI Research、全4ページ）を反映した。** 反映後に確認したこと: 本番の4ページが手元の内容と一致、旧PDFのURLは新PDFへ 301 転送、存在しない深いURLで 404 ページが崩れない、www は hatsumei-map.com へ転送。本番のドメインでは Cloudflare がメールアドレスを自動で保護する設定（Email Address Obfuscation）が効いていて、HTML 上のアドレスが書き換わるが、ブラウザでは正しく表示され `mailto:` も働く（確認用アドレス `*.pages.dev` では書き換わらない）。戻す必要が出たら、反映前の `main` は `6aa0c04`。
+- 反映前の本番（参考、`6aa0c04` まで）: 図面風デザインのトップ、運営者紹介ページ（/about/）、見本PDF、モデルケース（A社）が入った状態。ただし `main` には次の古い表現が残っている: 「選ばれる理由」、「支援の例」（モデルケースの明記が弱い）。次の作り直しで直す。
 - 見本PDFは `docs/pdf-source/mkpdf.py` で作った HTML（sample.html）を Chrome で A4 横に印刷して作っている（例: `python mkpdf.py` のあと `chrome --headless --print-to-pdf=sample.pdf sample.html`）。色は黒と赤。サイトの配色を変えたら、PDFの色も合わせるか本人に聞く。
 - ブランチ `redesign`: 紺とオレンジの作り直し案。本人が不採用にした。ただし次の部分は引き継ぐ: 本文の改行の直し、スマホのハンバーガーメニュー、文言の修正（「お役に立てる理由」、「数字で見る開発経験」、モデルケースの明記）、`site/assets/site.js`。
 - ブランチ `colors`（2026-12-07 に作り直し）: 配色案A〜D（`site/proto/a|b|c|d/`、トップの最初の画面と「できること」だけ。確認用 https://colors.hatsumei-map-site.pages.dev/proto/d/ など。ページ末尾に案とロゴの切り替えリンク、URL の末尾 `?logo=a2`（ロゴA・主色）`?logo=b`（ロゴB）でも切り替わる）。生成スクリプトは `docs/proto-tools/make.py`（HTML を直接直さず、これを直して `python docs/proto-tools/make.py`）、CSS は `site/proto/proto.css`。
@@ -64,7 +65,7 @@
   - 見本PDFは MI Research の表記で作り直した `site/files/mi-research-sample.pdf` を追加（`docs/pdf-source/mkpdf.py` も MI Research に変更済み）。古い `kf-research-sample.pdf` は本番で使用中なので残してある。元のPDFの書体 IPAGothic が本人PCになく、新しいPDFは Noto Sans JP 系で出ている（3・4ページで改行位置が1か所ずつ違う。内容は同じ）。
   - 撮影・実測・比較ページなどの作業物は、リポジトリの外の `..\review-colors\`（本人PCの OneDrive）にある。比較ページは `..\review-colors\compare.html`。
 - **本人の決定（2026-12-07）: 配色は案B（白×青×黄、手本はカオナビ）、ロゴは案A（黒い線の正方形＋かぎ形）。** 確認用アドレスの実画面を見たうえでの決定（ロゴは一度Bと答えたあと、Aに変更）。以後、配色の案A・C・D とロゴBは使わない。ロゴAの差し色は、本人の画像どおり赤（#e4351e）で進めている（青にする案を段階1で尋ねたが返事がなく、赤のトップページをそのまま了承された。変えるなら `mi.css` の `--logo-accent` とロゴの SVG）。
-- ブランチ `mi-research`（`colors` から分岐、2026-12-07）: 案BとロゴAで全ページを作り直した。確認用 https://mi-research.hatsumei-map-site.pages.dev/ 。**トップページ（段階1）は本人が了承済み（2026-12-07）。** **残り3ページ（段階2）も本人が了承済み（2026-12-07）。** 本番（`main`）への反映は、本人の「反映してよい」の返事を待っている。
+- ブランチ `mi-research`（`colors` から分岐、2026-12-07）: 案BとロゴAで全ページを作り直した。確認用 https://mi-research.hatsumei-map-site.pages.dev/ 。**トップページ（段階1）は本人が了承済み（2026-12-07）。** **残り3ページ（段階2）も本人が了承済み（2026-12-07）。** 同日、本番（`main`）へ反映済み。以後の変更は、新しい作業ブランチを `main` から切って行う。
   - 新しい共通CSS `site/assets/mi.css`、JS `site/assets/mi.js`（改行の調整・メニュー・フォーム）、ロゴ `site/assets/mi-logo.svg`・`mi-mark.svg`、見本ページの画像 `site/assets/img/sample-p1〜p4.jpg`、ファビコン `site/favicon.svg`（ロゴAの簡略版）。
   - 区画の順: ヒーロー（黄の台に資料の見本）＋数字 → こんな悩み → できること（STEP 1〜4、左に説明・右に「お渡しするもの」）→ モデルケース（想定例）→ お役に立てる理由 → 運営者について → 進め方 → よくある質問 → 相談フォーム。黄の面は3つまで（ヒーローの台、見本4ページの台、悩みの淡い帯）。
   - 講評の全文と撮影は、リポジトリの外の `..\review-top\`（`critique-top.md`、`shots\`、`metrics.json`）。
@@ -80,6 +81,6 @@
 - 段階2の提示時に尋ねた3点（2026-12-07）。本人の返事は「了承します」の一言で、個別の答えはなかった。上司の解釈として、提示した内容のまま（①は現状の書き方のまま、②は追記なし、③は現状の画像）で進めている。②の追記は本人がはっきり「足してよい」と言うまで入れない: ①about のプロフィール表で「現在 大手材料メーカー 開発職」と「MI Research 代表」が並び、経歴の最後が「MI Research として支援を開始」、人となりに「この仕事を始めたのも、その一つです。」、トップに「働く技術者です」がある。副業という語は無いが、勤めながらの活動と読める。元の本番にもあった書き方なので残してあるが、このままでよいか ②プライバシーポリシーに、文字の表示に Google Fonts を使っていること（閲覧時に Google のサーバーへ接続情報が送られる）を書き足すか ③og 画像はこれでよいか。
 - 本人に確認したいこと（2026-12-07、段階1の提示時。未回答のまま了承されたので現状どおりで進めている）: 支援の段階の数（サイトは4段階、見本PDFは5段階。どちらにそろえるか）／悩みの区画の「下請け加工で…」の「下請け」という語／連絡先を outlook.com のままにするか。
 - 本人に質問中（2026-12-07、未回答）: ①見本PDFの色（黒と赤）をサイトの色に合わせるか、書体は新しいもの（Noto Sans JP 系）でよいか ②写真を使うか。答えが出るまでは、PDFは黒と赤・新しい書体のまま、写真なしで進める。
-- 次にやること: 本人が「本番に反映してよい」と言ったら `mi-research` を `main` に入れる（`main` への push が本番公開。本人の明確な指示なしには行わない） → 本番の表示を確認（トップ、/about/、/privacy/、存在しないURL、旧PDFのURLの転送）。
+- 次にやること: 作り直しは完了。急ぎの作業はない。残っている任意の項目は、本人から話が出たら対応する: プライバシーポリシーへの Google Fonts の追記／iPhone の実機・Safari・Firefox での確認／スマホの長さ（トップ約14,000px、about 約8,100px）／見本PDFの色と書体／支援の段階の数（サイト4、PDF5）／「下請け」の語／連絡先のドメイン／写真の利用。`main` への push は本番公開なので、本人の明確な指示なしには行わない。
 - 配色の試作（ブランチ `colors`）に残っていた弱点（参考。全ページの作り直しで大半は解消）: PC の数字カードの高さの不ぞろい、STEP 2・3 の左側の空白、スマホの最初の画面に本文側の相談ボタンが入らない、メニューのリンクが仮。語の揺れ（サイトは「御社」、見本PDFは「貴社」）や通じにくい専門語（工程FMEA、「公知の理論式で効く因子」）は、全ページの作り直しで見直す。
 - 写真（工場や加工現場の写真素材、本人の手元や現場の写真）を使うかは本人に質問中で未回答。答えが出るまでは写真なしで成り立つ案にする。
