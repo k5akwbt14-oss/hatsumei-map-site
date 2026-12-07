@@ -11,7 +11,7 @@ for i,(n,v) in enumerate(cats):
     svg.append(f'<text x="{L-8}" y="{y+15}" font-size="11" text-anchor="end" fill="#15181b">{n}</text><rect x="{L}" y="{y+5}" width="{bw*v/mx:.1f}" height="13" fill="{col}"/><text x="{L+bw*v/mx+5:.1f}" y="{y+15}" font-size="11" fill="#15181b">{v}</text>')
 svg.append('</svg>')
 chart="".join(svg)
-html=f'''<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>支援の見本｜KF Research</title>
+html=f'''<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>支援の見本｜MI Research</title>
 <style>
 @page{{size:A4 landscape;margin:0}}
 *{{box-sizing:border-box}}
@@ -50,7 +50,7 @@ li+li{{margin-top:3px}}
 </style></head><body>
 
 <section class="pg">
-  <div class="hd"><span><b>KF Research</b>　支援の見本</span><span class="s">想定例<b>（架空の依頼主）</b></span></div>
+  <div class="hd"><span><b>MI Research</b>　支援の見本</span><span class="s">想定例<b>（架空の依頼主）</b></span></div>
   <p class="note" style="margin:0 0 6px">支援の見本</p>
   <h1>アルミ箔を加工する中小メーカーの<br>「次に作るもの」を、特許から探す</h1>
   <p style="margin-top:12px;max-width:62em">印刷・塗工・ラミネートの設備と技術を持ちながら、自社製品を持たない加工メーカーを想定し、どのように新製品の候補を探すかを示した見本です。この資料では、入口となる STEP1〜2 の進め方を具体的に紹介します。</p>
@@ -66,7 +66,7 @@ li+li{{margin-top:3px}}
     <b>進め方</b><span>無料相談 → 小さな調査 → ステップごとのご依頼（必要な段階だけでも可）</span>
   </div>
   <p class="note" style="margin-top:10px">※ 依頼主の「A社」は、公開情報をもとに、実在の企業が特定されないよう内容を改変した想定例です。特許の件数は、実際の日本の登録特許を集計したものです。</p>
-  <div class="ft"><span>KF Research｜加工メーカーの新製品開発支援</span><span>1 / 4</span></div>
+  <div class="ft"><span>MI Research｜加工メーカーの新製品開発支援</span><span>1 / 4</span></div>
 </section>
 
 <section class="pg">
@@ -101,7 +101,7 @@ li+li{{margin-top:3px}}
       </div>
     </div>
   </div>
-  <div class="ft"><span>KF Research｜支援の見本</span><span>2 / 4</span></div>
+  <div class="ft"><span>MI Research｜支援の見本</span><span>2 / 4</span></div>
 </section>
 
 <section class="pg">
@@ -121,7 +121,7 @@ li+li{{margin-top:3px}}
       <p class="note" style="margin-top:4px"><b style="color:#d8261c">■</b> 電池関連（外装材・集電体・全般・キャパシタ）は計204件で最大の塊。次いで包装（パウチ・蓋材・PTP）。件数は開発の活発さの目安で、市場の大きさを表すものではありません。</p>
     </div>
   </div>
-  <div class="ft"><span>KF Research｜支援の見本</span><span>3 / 4</span></div>
+  <div class="ft"><span>MI Research｜支援の見本</span><span>3 / 4</span></div>
 </section>
 
 <section class="pg">
@@ -154,7 +154,7 @@ li+li{{margin-top:3px}}
     <span><b>まずは無料相談から。</b>関東圏は訪問、オンラインは全国対応です。</span>
     <span>https://hatsumei-map.com　／　ip.dev-compass@outlook.com</span>
   </div>
-  <div class="ft"><span>KF Research｜支援の見本</span><span>4 / 4</span></div>
+  <div class="ft"><span>MI Research｜支援の見本</span><span>4 / 4</span></div>
 </section>
 </body></html>'''
 open('sample.html','w',encoding='utf-8').write(html)

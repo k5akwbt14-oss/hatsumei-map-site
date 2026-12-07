@@ -1,6 +1,6 @@
-/* KF Research 配色比較用プロトタイプ（トップの最初の画面＋「できること」）
+/* MI Research 配色比較用プロトタイプ（トップの最初の画面＋「できること」）
    理論メモ
-   - 配色比率: 白と淡い色のベース約7割、主色は相談ボタン・リンク・STEP番号など約2.5割以下、アクセントは強調1か所程度
+   - 配色比率: 白と淡い色のベースが大半。最初の画面には手本と同じく彩度のある面を1つ置く（資料の台。文字は載せない）。主色はボタン・リンク・STEP番号に絞る
    - コントラスト: 本文・小さな文字は背景に対して 4.5:1 以上、ボタンの白文字も 4.5:1 以上
    - 本文: スマホ16px／PC17px、行間1.9、1行はおよそ35〜40字まで（max-width で制限）
    - 見出しの段階: H1 > H2 > H3 > 本文 の大きさと太さで優先順位をはっきりさせる
@@ -28,13 +28,20 @@ h1,h2,h3{margin:0;line-height:1.45;font-weight:700;text-wrap:balance;word-break:
 
 /* ヘッダー */
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;flex-wrap:wrap;gap:8px 28px;min-height:64px;padding:8px 0}
-.logo{display:flex;align-items:center;gap:10px;margin-right:auto;color:var(--ink);text-decoration:none;font-weight:700;font-size:19px;letter-spacing:.01em}
-.logo svg{flex:none}
+.hd{display:flex;align-items:center;flex-wrap:wrap;gap:8px 28px;min-height:64px;padding-top:8px;padding-bottom:8px}
+/* ロゴ: マーク高さ28px、文字はマーク高さ×0.661、間はA ×0.30・B ×0.41（ロゴ係の実測比）。色は #1a1c21 */
+.logo{display:flex;align-items:center;min-height:44px;gap:8.4px;margin-right:auto;color:#1a1c21;text-decoration:none;flex:none}
+.logo .mk{flex:none;display:block;width:29.2px;height:28px}
+.logo .mk-b{display:none;width:37px}
+.logo .lt{font-family:Figtree,"Noto Sans JP",sans-serif;font-weight:700;font-size:18.5px;line-height:1;letter-spacing:0;white-space:nowrap}
+[data-logo=b] .logo{gap:11.5px}
+[data-logo=b] .logo .mk-a{display:none}
+[data-logo=b] .logo .mk-b{display:block}
+[data-logo=a2] .logo .accent{fill:var(--pri)}
 nav{display:flex;gap:26px;font-size:15px}
 nav a{color:var(--ink);text-decoration:none;padding:8px 0}
 nav a:hover{color:var(--pri-ink);text-decoration:underline;text-underline-offset:6px}
-.hd .btn{min-height:44px;padding:0 18px;font-size:15px}
+.hd .btn{min-height:44px;padding:0 18px;font-size:15px;white-space:nowrap}
 .menu-btn{display:none}
 @media(max-width:1023px){
   .menu-btn{display:inline-flex;align-items:center;justify-content:center;order:2;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer;padding:0}
@@ -51,17 +58,24 @@ nav a:hover{color:var(--pri-ink);text-decoration:underline;text-underline-offset
   nav a{padding:13px 2px;font-size:16px;border-bottom:1px solid var(--line)}
   nav a:last-child{border-bottom:0}
 }
-@media(max-width:400px){.logo{font-size:17px}.hd{gap:8px 10px}}
+@media(max-width:400px){.logo{gap:7.2px}.logo .mk{width:25px;height:24px}.logo .mk-b{width:31.7px}.logo .lt{font-size:16px}[data-logo=b] .logo{gap:9.8px}.hd{gap:8px 8px}.hd .btn{padding:0 12px;font-size:14px}}
 
 /* ヒーロー：何者か・誰向けか・次の行動 が最初の画面で分かる。視線は Z 型（ロゴ→相談ボタン→見出し→資料→相談ボタン） */
-.hero{background:var(--bg2);padding:40px 0 48px;border-bottom:1px solid var(--line)}
+.hero{background:var(--bg2);padding:24px 0 40px;border-bottom:1px solid var(--line);overflow:clip}
 @media(min-width:900px){.hero{padding:72px 0 64px}}
-.hero-grid{display:grid;gap:36px}
-@media(min-width:900px){.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center}}
-.tag{display:inline-block;font-size:14px;font-weight:700;color:var(--pri-ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 14px;margin-bottom:18px}
+.hero-grid{display:grid;gap:20px}
+/* PC: 左に見出しと説明、右に実物の資料（Z型の視線: 見出し→資料→相談ボタン）。スマホ: 見出しのすぐ下に資料 */
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"head doc" "body doc";grid-template-rows:auto 1fr;column-gap:56px;row-gap:0}
+  .hero-head{grid-area:head;align-self:end}
+  .hero-body{grid-area:body;align-self:start}
+  .doc{grid-area:doc;align-self:center}
+}
+.tag{display:block;font-size:15px;font-weight:700;color:var(--pri-ink);margin-bottom:12px}
 .hero h1{font-size:clamp(28px,4.2vw,44px);letter-spacing:.01em}
 .hero h1 em{font-style:normal;color:var(--hl-ink);background:linear-gradient(transparent 62%,var(--hl) 62%)}
-.hero .lead{margin-top:20px;max-width:34em;color:var(--sub)}
+.hero .lead{margin-top:4px;max-width:34em;color:var(--sub)}
+@media(min-width:900px){.hero .lead{margin-top:20px}}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 @media(max-width:520px){.ctas .btn{width:100%}}
 .checks{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--sub)}
@@ -70,11 +84,20 @@ nav a:hover{color:var(--pri-ink);text-decoration:underline;text-underline-offset
 
 /* 実物の資料 */
 .doc{margin:0}
-.doc .pages{position:relative;padding:0 0 18% 0}
-.doc .pages img{border:1px solid var(--line);border-radius:4px;box-shadow:0 10px 30px rgba(20,30,40,.12);background:#fff}
-.doc .pages .p2{width:86%}
-.doc .pages .p3{width:72%;position:absolute;right:0;bottom:0}
-.doc figcaption{margin-top:14px;font-size:14px;color:var(--sub);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+/* 資料の台: 主色系の面（手本の最初の画面にある彩度のある面の役）。文字は載せない。押すとPDFが開く */
+.doc .pages{display:block;position:relative;background:var(--stage);border-radius:12px;padding:16px}
+.doc .pages img{border-radius:3px;box-shadow:0 8px 24px rgba(10,20,30,.22);background:#fff}
+.doc .pages .p1{position:relative;z-index:1;width:100%}
+.doc .pages .p3{display:none}
+.doc .pages:hover .p1{transform:translateY(-2px)}
+@media(min-width:900px){
+  /* 右端は画面の端まで伸ばす（PCのみ） */
+  .doc .pages{--bleed:max(40px,calc((100vw - 1160px) / 2 + 40px));margin-right:calc(-1 * var(--bleed));border-radius:16px 0 0 16px;padding:40px var(--bleed) 40px 36px}
+  .doc .pages .p3{display:block;position:absolute;top:40px;right:var(--bleed);width:66%}
+  .doc .pages .p1{width:90%;margin-top:13%}
+}
+.doc figcaption{margin-top:12px;font-size:14px;color:var(--sub);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.doc figcaption .fnote{flex-basis:100%;font-size:13px;line-height:1.6;color:var(--sub)}
 .doc figcaption b{color:var(--ink)}
 .badge{display:inline-block;font-size:12px;font-weight:700;line-height:1;padding:5px 8px;border-radius:4px;background:var(--badge);color:var(--badge-ink);vertical-align:2px}
 
@@ -86,43 +109,63 @@ nav a:hover{color:var(--pri-ink);text-decoration:underline;text-underline-offset
 .fact .v{font-size:28px;font-weight:700;line-height:1.3;color:var(--ink);font-feature-settings:"tnum"}
 .fact .v small{font-size:15px;margin-left:2px}
 .fact .v .ar{font-size:18px;color:var(--sub);margin:0 4px}
-.fact .n{font-size:13px;color:var(--sub);line-height:1.6;margin-top:2px}
+.fact .n{font-size:14px;color:var(--sub);line-height:1.6;margin-top:2px}
+.trio{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:2px}
+.trio li{display:grid;grid-template-columns:3.4em 1fr;align-items:baseline;gap:8px}
+.trio .v{font-size:24px;text-align:right}
+.trio .v small{font-size:14px}
+.trio .t{font-size:14px;color:var(--sub);line-height:1.5}
 
 /* セクション */
-.sec{padding:64px 0}
+.sec{padding:64px 0;background:var(--sec2)}
 @media(min-width:900px){.sec{padding:96px 0}}
 .eyebrow{font-size:14px;font-weight:700;color:var(--pri-ink);margin-bottom:8px}
-.sec h2{font-size:clamp(24px,3vw,32px)}
-.sec .intro{margin-top:14px;color:var(--sub);max-width:36em}
+.sec h2{font-size:clamp(24px,3vw,32px);color:var(--h2)}
+.sec .intro{margin-top:14px;color:var(--sub);max-width:40em}
 .steps{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:20px;counter-reset:s}
-@media(min-width:900px){.steps{grid-template-columns:1fr 1fr;gap:24px}}
+/* PC: 1段に1 STEP。左に説明、右にお渡しするもの（カードの中に空白を残さない・読む順を1本に） */
+@media(min-width:900px){
+  .steps{grid-template-columns:1fr;gap:16px}
+  .step{display:grid !important;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:auto auto 1fr;column-gap:40px;align-items:start}
+  .step .no,.step h3,.step .d{grid-column:1}
+  .step .out{grid-column:2;grid-row:1 / span 3;padding-top:0}
+}
 .step{border:1px solid var(--line);border-radius:12px;padding:24px;background:var(--bg);display:flex;flex-direction:column}
 @media(min-width:900px){.step{padding:28px 32px}}
 .step .no{font-size:14px;font-weight:700;color:var(--pri-ink);letter-spacing:.04em}
 .step h3{font-size:20px;margin-top:2px}
 .step .d{margin-top:10px;color:var(--sub);font-size:15px;line-height:1.85}
 .out{padding-top:18px}
-.out .ol{font-size:13px;font-weight:700;color:var(--sub);margin-bottom:8px;display:flex;align-items:center;gap:8px}
-.out .box{background:var(--bg2);border-radius:8px;padding:14px 16px;font-size:14px;line-height:1.7}
+.out .ol{font-size:14px;font-weight:700;color:var(--sub);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.out .box{background:var(--bg2);border-radius:8px;padding:14px 16px;font-size:15px;line-height:1.7}
+@media(max-width:899px){.step{padding:20px 16px}.out .box{padding:12px}}
 .out .ttl{font-weight:700;color:var(--ink);margin-bottom:8px}
 /* 棚卸し表 */
-.mini-t{width:100%;border-collapse:collapse;font-size:13px;background:var(--bg)}
+.mini-t{width:100%;border-collapse:collapse;font-size:14px;background:var(--bg)}
 .mini-t th,.mini-t td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;font-weight:400}
-.mini-t th{width:4.5em;font-weight:700;background:var(--tint);color:var(--ink);white-space:nowrap}
+.mini-t th{width:3.6em;font-weight:700;background:var(--tint);color:var(--ink);white-space:nowrap}
 /* 棒グラフ（実データ） */
 .bars{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.bars li{display:grid;grid-template-columns:8.5em 1fr 2.4em;gap:8px;align-items:center;font-size:13px}
+.bars li{display:grid;grid-template-columns:11.5em 1fr 2.6em;gap:8px;align-items:center;font-size:14px;line-height:1.5}
+@media(max-width:520px){.bars li{grid-template-columns:1fr 2.6em;gap:0 8px}.bars li>span:first-child{grid-column:1 / -1}}
+.mini-t td,.bars li>span:first-child,.cands .chk,.trio .t{word-break:auto-phrase}
 .bars .bar{height:12px;border-radius:2px;background:var(--pri)}
 .bars .num{text-align:right;font-feature-settings:"tnum";font-weight:700}
-.src{font-size:12px;color:var(--sub);margin-top:8px;line-height:1.6}
-.cands{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.cands li{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 10px;font-size:13px}
-.cands li b{display:block;font-size:14px}
+.src{font-size:13px;color:var(--sub);margin-top:8px;line-height:1.6}
+.cands{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.cands li{border-bottom:1px solid var(--line);padding:8px 0;font-size:14px}
+.cands li:first-child{padding-top:0}
+.cands li:last-child{border-bottom:0;padding-bottom:0}
+.cands li b{display:block;font-size:15px}
+.cands .chk{display:block;color:var(--sub);font-size:14px;line-height:1.6;margin-top:2px}
 .docs{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.docs li{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px}
+.docs li{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:14px}
 .cta-row{margin-top:40px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;background:var(--tint);border-radius:12px;padding:24px}
 @media(min-width:900px){.cta-row{padding:28px 36px}}
 .cta-row p{font-weight:700;font-size:18px}
 .cta-row p small{display:block;font-weight:400;font-size:14px;color:var(--sub)}
 @media(max-width:520px){.cta-row .btn{width:100%}}
 .proto-note{font-size:13px;color:var(--sub);text-align:center;padding:24px 20px 40px;border-top:1px solid var(--line)}
+.hd .btn .bs{display:none}
+/* 320px幅: 余白を詰めて1行に収める。ロゴBは幅が広く収まらないので、ヘッダーのボタンだけ「無料相談」にする */
+@media(max-width:340px){.hd{gap:8px 4px}.hd .btn{padding:0 4px;font-size:13px}[data-logo=b] .hd .btn .bl{display:none}[data-logo=b] .hd .btn .bs{display:inline}[data-logo=b] .hd .btn{padding:0 10px}}
