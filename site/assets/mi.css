@@ -366,8 +366,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .tbl.price .st{display:block;font-size:13px;font-weight:400;color:var(--sub)}
 .tbl.price td{white-space:nowrap;color:var(--ink)}
 .tbl.price .yen{display:block;font-weight:700;font-feature-settings:"tnum"}
-.tbl.price .sp{display:block;font-size:13px;color:var(--sub)}
-.faq .a .pnote{font-size:14px;line-height:1.7}
 .tbl.price .st{white-space:nowrap}
 @media(max-width:520px){.tbl.price{margin-left:-30px;width:calc(100% + 30px)}.tbl.price th,.tbl.price td{padding:8px 10px}}
 
