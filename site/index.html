@@ -374,10 +374,20 @@
       <p class="mailline">メール：<a href="mailto:ip.dev-compass@outlook.com">ip.dev-compass@outlook.com</a></p>
       <ul class="checks">
         <li>相談は無料です</li>
+        <li><span><span class="nw">2営業日以内に返信します。</span><span class="nw">打合せの日時はご相談ください。</span></span></li>
         <li><span><span class="nw">関東圏は訪問、</span><span class="nw">その他の地域への訪問はご相談、</span><span class="nw">オンラインは全国対応です</span></span></li>
       </ul>
     </div>
+    <!-- GOOGLE_FORM_URL（ページ末尾のスクリプト）に値を入れると、下のフォームの代わりにこちらが表示されます -->
+    <div class="form gform" id="gform" hidden>
+      <p class="gf-t">相談フォーム（Googleフォーム）で受け付けています</p>
+      <p class="gf-d">ボタンを押すと、新しいタブでフォームが開きます。入力は数分で終わります。</p>
+      <div class="submit"><a class="btn" id="gform-link" href="#contact" target="_blank" rel="noopener">相談フォームを開く</a></div>
+      <p class="form-alt">フォームが開かない場合は、<a href="mailto:ip.dev-compass@outlook.com">ip.dev-compass@outlook.com</a> へメールでご連絡ください。</p>
+      <p class="note-privacy">お送りいただいた情報は、ご相談への対応にのみ使います。詳しくは<a class="nw" href="privacy/">プライバシーポリシー</a>をご覧ください。</p>
+    </div>
     <form class="form" id="cf" novalidate>
+      <p class="form-alt">送信できない場合は、<a href="mailto:ip.dev-compass@outlook.com">ip.dev-compass@outlook.com</a> へメールでご連絡ください。</p>
       <div class="row">
         <div class="fld"><label for="company"><span class="lb">会社名</span><span class="req">必須</span></label><input type="text" id="company" name="company" autocomplete="organization" required></div>
         <div class="fld"><label for="name"><span class="lb">お名前</span><span class="req">必須</span></label><input type="text" id="name" name="name" autocomplete="name" required></div>
@@ -450,6 +460,14 @@
 // フォームの送信先。Formspree などのURLを入れると、そこへ送信します。空のときはメールソフトの下書きを開きます。
 const FORM_ENDPOINT = '';
 const MAIL_TO = 'ip.dev-compass@outlook.com';
+// 相談フォーム（Googleフォーム）のURL。ここに https://docs.google.com/forms/... または https://forms.gle/... を入れると、
+// 相談の区画が「相談フォームを開く」ボタン＋メールアドレスに切り替わります。空のときは、下のメール下書き方式のフォームを表示します。
+const GOOGLE_FORM_URL = '';
+if (GOOGLE_FORM_URL) {
+  document.getElementById('cf').hidden = true;
+  document.getElementById('gform').hidden = false;
+  document.getElementById('gform-link').href = GOOGLE_FORM_URL;
+}
 {
   const f = document.getElementById('cf');
   const st = document.getElementById('status');

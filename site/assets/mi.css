@@ -388,6 +388,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .status{display:none;margin-top:16px;padding:12px 16px;border-radius:8px;background:#fff7d6;border:1px solid #e2c044;font-size:15px;line-height:1.7}
 .status.show{display:block}
 .form .submit{margin-top:24px}
+.form-alt{margin-bottom:20px;padding:12px 16px;border-radius:8px;background:var(--tint);border:1px solid var(--line);font-size:15px;line-height:1.7}
+.form-alt a{font-weight:700;word-break:break-all}
+.gform .form-alt{margin:20px 0 0}
+.gf-t{font-weight:700;font-size:18px;line-height:1.6}
+.gf-d{margin-top:8px;color:var(--sub);font-size:15px;line-height:1.7}
+.gform .submit{margin-top:20px}
 @media(max-width:520px){.form .submit .btn{width:100%}}
 
 /* ---------- フッター（淡いグレー。濃い帯は使わない） ---------- */
