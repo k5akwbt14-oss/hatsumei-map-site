@@ -368,7 +368,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .tbl.price .yen{display:block;font-weight:700;font-feature-settings:"tnum"}
 .tbl.price .sp{display:block;font-size:13px;color:var(--sub)}
 .faq .a .pnote{font-size:14px;line-height:1.7}
-@media(max-width:520px){.tbl.price th,.tbl.price td{padding:8px 10px}}
+.tbl.price .st{white-space:nowrap}
+@media(max-width:520px){.tbl.price{margin-left:-30px;width:calc(100% + 30px)}.tbl.price th,.tbl.price td{padding:8px 10px}}
 
 /* ---------- 相談フォーム ---------- */
 .contact{background:var(--tint)}
@@ -402,7 +403,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .status.show{display:block}
 .form .submit{margin-top:24px}
 .form-alt{margin-bottom:20px;padding:12px 16px;border-radius:8px;background:var(--tint);border:1px solid var(--line);font-size:15px;line-height:1.7}
-.form-alt a{font-weight:700;word-break:break-all}
+.form-alt a{display:block;font-weight:700;word-break:break-all}
 .gform .form-alt{margin:20px 0 0}
 .gf-t{font-weight:700;font-size:18px;line-height:1.6}
 .gf-d{margin-top:8px;color:var(--sub);font-size:15px;line-height:1.7}

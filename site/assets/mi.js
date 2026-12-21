@@ -50,7 +50,7 @@
     }
   }
   /* 文節で折る対象（見出し・ボタン・短いラベル・引用） */
-  var TARGET = 'h1,h2,h3,.eyebrow,.tag,.btn,.checks li,.fact .k,.fact .n,.trio .t,.worries li,.solve .big,.solve .big2,.step .res,.out .ttl,.out .ol,.cands b,.cands .chk,.docs dt,.bars .lb,.fun .lab,.fun .dn,.pg-list .c,.quote .qt,.flow b,summary,.cta-band .t,.doc figcaption .ttl,.case-note b,.form label,.form legend,.gnav a,.pull,.motto .qt,.tl b,.vals dt,.kw li,.tags li,.qa dt,.prof-h,.newcomer .nk';
+  var TARGET = 'h1,h2,h3,.eyebrow,.tag,.btn,.checks li,.fact .k,.fact .n,.trio .t,.worries li,.solve .big,.solve .big2,.step .res,.out .ttl,.out .ol,.cands b,.cands .chk,.docs dt,.bars .lb,.fun .lab,.fun .dn,.pg-list .c,.quote .qt,.flow b,summary,.cta-band .t,.doc figcaption .ttl,.case-note b,.form label,.form legend,.gnav a,.pull,.motto .qt,.tl b,.vals dt,.kw li,.tags li,.qa dt,.prof-h,.newcomer .nk,.gf-t';
   function run() {
     var els = document.querySelectorAll(TARGET);
     for (var i = 0; i < els.length; i++) { walk(els[i]); els[i].classList.add('ph'); }
