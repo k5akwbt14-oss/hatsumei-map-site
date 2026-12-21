@@ -309,6 +309,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .reason .big-k small{font-size:16px;margin-left:2px}
 .reason h3{font-size:18px;margin-top:12px}
 .reason p{margin-top:8px;color:var(--sub);font-size:16px;line-height:1.85}
+.newcomer{margin-top:24px;background:var(--tint);border-radius:var(--r);padding:20px 24px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline}
+.newcomer .nk{font-weight:700;color:var(--pri-ink);font-size:17px}
+.newcomer p{line-height:1.8}
 
 /* ---------- 運営者について ---------- */
 .about-grid{display:grid;gap:32px}
@@ -356,6 +359,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .faq summary::after{content:"";position:absolute;right:20px;top:50%;width:10px;height:10px;border-right:2px solid var(--pri-ink);border-bottom:2px solid var(--pri-ink);transform:translateY(-70%) rotate(45deg)}
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .faq .a{padding:0 20px 20px 50px;color:var(--sub);font-size:16px;line-height:1.85}
+.faq div.a p+*{margin-top:12px}
+.tbl.price{font-size:15px;line-height:1.6}
+.tbl.price th[scope=row]{white-space:normal;background:var(--bg)}
+.tbl.price thead th{white-space:normal;font-size:14px}
+.tbl.price .st{display:block;font-size:13px;font-weight:400;color:var(--sub)}
+.tbl.price td{white-space:nowrap;color:var(--ink)}
+.tbl.price .yen{display:block;font-weight:700;font-feature-settings:"tnum"}
+.tbl.price .sp{display:block;font-size:13px;color:var(--sub)}
+.faq .a .pnote{font-size:14px;line-height:1.7}
+@media(max-width:520px){.tbl.price th,.tbl.price td{padding:8px 10px}}
 
 /* ---------- 相談フォーム ---------- */
 .contact{background:var(--tint)}
